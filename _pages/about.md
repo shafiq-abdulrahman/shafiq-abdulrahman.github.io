@@ -480,23 +480,21 @@ redirect_from:
 ========================================================= -->
 <section class="ab-section">
   <div class="ab-section-head">
-    <div class="ab-section-kicker">About</div>
     <h2 class="ab-section-title">A little about me</h2>
   </div>
 
   <p>
     Officially I’m <strong>Abdul Rahman</strong>, also known as
     <strong>Shafiq</strong>, and I often go by <strong>A.B.</strong>
-    <em>(/eɪ biː/)</em> — pick your favorite.
+    <em>(/eɪ biː/)</em> . pick your favorite.
   </p>
 
   <p>
     I am a PhD researcher in Applied Mathematics at the
     <a href="https://www.uh.edu/" target="_blank">University of Houston</a>.
     My mathematical background spans dynamical systems, probability, stochastic
-    analysis, mathematical biology, statistics, and mathematical finance.
-    I am especially interested in using mathematics and computation to understand
-    complex biological systems, particularly the brain.
+    analysis, statistics, machine learning and mathematical finance.
+    I am especially interested in using mathematics and computation to understand the brain.
   </p>
 
   <p>
@@ -509,8 +507,8 @@ redirect_from:
 
   <p>
     Outside academics, I enjoy painting, photography, soccer, chess, fitness,
-    and thought-provoking films. I am always happy to connect with people interested
-    in mathematics, neuroscience, computation, or interdisciplinary research.
+    and thought-provoking movies. I am always happy to connect with people interested
+    in mathematics, neuroscience, computation, or interdisciplinary research :)
   </p>
 
 </section>
