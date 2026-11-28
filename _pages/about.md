@@ -502,7 +502,7 @@ redirect_from:
 
   <p>
     Outside academics, I enjoy painting , photography ,fitness, football , chess, and watching movies that make me think or laugh (, but my brain deserves a break sometimes too!)
-    Always happy to connect, exchange ideas, or collaborate , especially if you’re into mathematics, tech, finance, neuro or interesting problems worth thinking about:)
+    Always happy to connect, exchange ideas, or collaborate , especially if you’re into math, tech, finance, neuro or interesting problems worth thinking about:)
   </p>
 
 </section>
