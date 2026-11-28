@@ -489,7 +489,7 @@ redirect_from:
   </p>
 
   <p>
-  I’m an applied mathematics and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations and neural data analysis. I enjoy applying mathematics to understand how the brain works. 
+  I’m an applied math and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations and neural data analysis. I enjoy applying mathematics to understand how the brain works. 
   </p>
 
   <p>
