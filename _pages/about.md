@@ -484,17 +484,12 @@ redirect_from:
   </div>
 
   <p>
-    Officially I’m <strong>Abdul Rahman</strong>, also known as
-    <strong>Shafiq</strong>, and I often go by <strong>A.B.</strong>
-    <em>(/eɪ biː/)</em> . pick your favorite.
+    Hi! I’m <strong>Abdul Rahman</strong>, a.k.a  <strong>Shafiq</strong>, and I often go by <strong>A.B.</strong>
+    <em>(/eɪ biː/)</em> . (whatever sticks 😄).  I'm glad you're taking the time to read this rather than simply scrolling past. 
   </p>
 
   <p>
-    I am a PhD researcher in Applied Mathematics at the
-    <a href="https://www.uh.edu/" target="_blank">University of Houston</a>.
-    My mathematical background spans dynamical systems, probability, stochastic
-    analysis, statistics, machine learning and mathematical finance.
-    I am especially interested in using mathematics and computation to understand the brain.
+  I’m an applied mathematics and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations and neural data analysis. I enjoy applying mathematics to understand how the brain works. 
   </p>
 
   <p>
@@ -506,12 +501,16 @@ redirect_from:
   </p>
 
   <p>
-    Outside academics, I enjoy painting, photography, soccer, chess, fitness,
-    and thought-provoking movies. I am always happy to connect with people interested
-    in mathematics, neuroscience, computation, or interdisciplinary research :)
+    Outside academics, I enjoy painting , photography ,fitness, football , chess, and watching movies that make me think or laugh (sometimes both).
+    Always happy to connect, exchange ideas, or collaborate , especially if you’re into mathematics, tech, finance,neuro or interesting problems worth thinking about.
   </p>
 
 </section>
+
+
+
+
+
 
 <!-- =========================================================
      ACADEMIC BACKGROUND
