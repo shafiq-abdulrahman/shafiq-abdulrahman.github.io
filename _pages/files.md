@@ -477,7 +477,7 @@ body{
       rel="noopener"
     >
       <img
-        src="{{ '/images/cats.png' | relative_url }}"
+        src="{{ '/images/pcaimage.png' | relative_url }}"
         alt="pca Notes"
       >
 
