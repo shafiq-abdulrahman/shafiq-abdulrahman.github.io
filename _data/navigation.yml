@@ -67,9 +67,9 @@ main:
     url: /archives/
 
  
-  - title: "Contact"
-    url: /contact/
- 
+  # - title: "Contact"
+  #   url: /contact/
+ # 
 
 
   # - title: "Project"
