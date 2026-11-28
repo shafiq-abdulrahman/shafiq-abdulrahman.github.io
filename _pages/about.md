@@ -779,7 +779,7 @@ redirect_from:
   <div class="ab-details-body">
     <ul>
       <li>
-        <a href="https://drive.google.com/file/d/1qENdg9ZravFvvTaBSDhjnZkzPVPE1wqh/view?usp=sharing"
+        <a href="https://drive.google.com/file/d/1KkIPecSBJa8i_NeCkTnuej2UcAHOcUbr/view?usp=sharing"
            target="_blank"
            rel="noopener noreferrer">
           <b>Curriculum Vitae</b>
