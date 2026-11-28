@@ -470,6 +470,22 @@ body{
       </div>
     </a>
 
+        <a
+      class="note-card"
+      href="https://uofh-my.sharepoint.com/:b:/g/personal/arahmans_cougarnet_uh_edu/IQDoKHgGpsotQ68lLZXDPwgoASW3sk8A2yD3gj9inCpx4RA?e=1yxyrG"
+      target="_blank"
+      rel="noopener"
+    >
+      <img
+        src="{{ '/images/cats.png' | relative_url }}"
+        alt="Bayesian Statistics Notes"
+      >
+
+      <div class="note-info">
+        <h3>Bayesian Statistics</h3>
+      </div>
+    </a>
+
   </div>
 </section>
 
