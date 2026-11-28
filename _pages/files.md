@@ -472,17 +472,17 @@ body{
 
         <a
       class="note-card"
-      href="https://uofh-my.sharepoint.com/:b:/g/personal/arahmans_cougarnet_uh_edu/IQDoKHgGpsotQ68lLZXDPwgoASW3sk8A2yD3gj9inCpx4RA?e=1yxyrG"
+      href="https://uofh-my.sharepoint.com/:b:/g/personal/arahmans_cougarnet_uh_edu/IQDzqrzxwbfTSYBk6JGWCOGlAYH2B0jCP4Z9-aEppq_q-Zw?e=0lzuG6"
       target="_blank"
       rel="noopener"
     >
       <img
         src="{{ '/images/cats.png' | relative_url }}"
-        alt="Bayesian Statistics Notes"
+        alt="pca Notes"
       >
 
       <div class="note-info">
-        <h3>Bayesian Statistics</h3>
+        <h3>Principal Component Analysis</h3>
       </div>
     </a>
 
