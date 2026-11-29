@@ -797,7 +797,7 @@ redirect_from:
 </details>
 
 <div class="ab-top-image">
-  <img src="/images/membership1.png" alt="Shafiq Abdul Rahman">
+  <img src="/images/mem2.png" alt="Shafiq Abdul Rahman">
 </div>
 
 </section>
