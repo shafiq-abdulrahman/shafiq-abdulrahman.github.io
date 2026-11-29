@@ -243,6 +243,218 @@ redirect_from:
   margin-bottom: 0;
 }
 
+/* =========================================================
+   RESEARCH — MINIMAL ACADEMIC STYLE
+========================================================= */
+
+.ab-research {
+  --research-text: #263442;
+  --research-muted: #687581;
+  --research-accent: #356578;
+  --research-border: #e4e8ec;
+
+  font-family: "Inter", "Segoe UI", sans-serif;
+  margin-top: 48px;
+}
+
+
+/* Section heading */
+
+.ab-research-head {
+  margin-bottom: 28px;
+}
+
+.ab-research-kicker {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--research-accent);
+  margin-bottom: 10px;
+}
+
+.ab-research-head h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  line-height: 1.35;
+  color: var(--research-text);
+  margin: 0 0 12px;
+}
+
+.ab-research-head p {
+  font-size: 14px;
+  line-height: 1.85;
+  color: var(--research-muted);
+  max-width: 680px;
+  margin: 0;
+}
+
+
+/* Research grid */
+
+.ab-research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin: 24px 0;
+}
+
+
+/* Individual research item */
+
+.ab-research-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 8px;
+
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--research-border);
+
+  transition: transform 0.2s ease;
+}
+
+.ab-research-item:hover {
+  transform: translateY(-3px);
+}
+
+
+/* Research illustrations */
+
+.ab-research-icon {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+
+  object-fit: contain;
+  object-position: center;
+
+  filter: saturate(0.72);
+  transition: filter 0.25s ease;
+}
+
+.ab-research-item:hover .ab-research-icon {
+  filter: saturate(1);
+}
+
+
+/* Research card typography */
+
+.ab-research-content {
+  min-width: 0;
+}
+
+.ab-research-content h3 {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--research-text);
+  margin: 0 0 5px;
+}
+
+.ab-research-content p {
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--research-muted);
+  margin: 0;
+}
+
+
+/* Currently exploring */
+
+.ab-desk {
+  margin-top: 24px;
+  padding: 14px 0 14px 16px;
+  border-left: 2px solid #8ca5b0;
+}
+
+.ab-desk-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #687581;
+  margin-bottom: 6px;
+}
+
+.ab-desk p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #566471;
+  margin: 0;
+}
+
+
+/* Project note */
+
+.ab-project-note {
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  color: #687581;
+  margin-top: 16px;
+}
+
+
+/* Coursework */
+
+.ab-coursework {
+  margin-top: 28px;
+  padding: 16px 0;
+}
+
+.ab-coursework h4 {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--research-accent);
+  margin: 0 0 8px;
+}
+
+.ab-coursework p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--research-muted);
+  margin: 0;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+  .ab-research-grid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .ab-research-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .ab-research-item {
+    padding: 16px 4px;
+    gap: 16px;
+  }
+
+  .ab-research-content h3 {
+    font-size: 14px;
+  }
+
+  .ab-research {
+    margin-top: 32px;
+  }
+}
+  
 /* ---------- Collapsible sections ---------- */
 
 .ab-home details {
