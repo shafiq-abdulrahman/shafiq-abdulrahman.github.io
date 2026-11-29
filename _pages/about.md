@@ -33,9 +33,12 @@ redirect_from:
 .ab-home .ab-top-image img { display: block; width: 100%; height: auto; border-radius: 0; }
 .ab-home .ab-hero { padding: 0 0 25px; }
 .ab-home .ab-title {
-  margin: 0 0 8px;
-  font: 600 clamp(1.85rem, 3.5vw, 2.65rem)/1.22 var(--ab-serif);
-  letter-spacing: -0.025em;
+  margin: 0 0 4px;
+  font-family: var(--ab-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
   color: var(--ab-ink);
   border: 0;
   padding: 0;
@@ -73,23 +76,12 @@ redirect_from:
   padding: 0;
   margin: 0 0 8px;
 }
-.ab-home .ab-title {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: -0.02em;
-  color: #202b36;
-  margin: 0 0 4px;
-  padding: 0;
-  border: 0;
-}
 
 .ab-home .ab-research-subtitle {
-  font-family: "Segoe UI", sans-serif;
+  font-family: var(--ab-sans);
   font-size: 0.95rem;
   font-weight: 500;
-  color: #245c75;
+  color: var(--ab-accent);
   letter-spacing: 0.01em;
   margin: 0 0 12px;
 }
@@ -145,11 +137,98 @@ redirect_from:
 }
 .ab-home .ab-note p { margin: 0; color: var(--ab-muted); font-size: 0.84rem; line-height: 1.7; }
 
-/* Optional collapsible content elsewhere within the homepage */
+/* Biography */
+.ab-home .ab-about p {
+  color: var(--ab-ink);
+  font-size: 0.94rem;
+  line-height: 1.8;
+  margin: 0 0 14px;
+}
+.ab-home .ab-about p:last-child { margin-bottom: 0; }
+
+/* Academic journey */
+.ab-home .ab-timeline { display: grid; gap: 24px; }
+.ab-home .ab-timeline-item {
+  border-left: 2px solid var(--ab-rule);
+  padding: 0 0 0 18px;
+}
+.ab-home .ab-timeline-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ab-ink);
+  line-height: 1.45;
+}
+.ab-home .ab-timeline-meta {
+  color: var(--ab-accent);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 3px 0 9px;
+}
+.ab-home .ab-timeline-item ul {
+  color: var(--ab-muted);
+  padding-left: 1.2em;
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+.ab-home .ab-timeline-item li + li { margin-top: 4px; }
+
+/* Professional highlights — native, accessible collapsible sections */
 .ab-home details { border-bottom: 1px solid var(--ab-rule); margin: 0; }
-.ab-home summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
-.ab-home .ab-details-body { padding: 0 0 12px 16px; font-size: 0.9rem; }
-.ab-home .ab-details-body ul { margin-bottom: 0; }
+.ab-home summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  color: var(--ab-ink);
+  font-size: 0.94rem;
+  font-weight: 600;
+  list-style: none;
+}
+.ab-home summary::-webkit-details-marker { display: none; }
+.ab-home summary::after {
+  content: "+";
+  color: var(--ab-accent);
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.ab-home details[open] > summary::after { content: "−"; }
+.ab-home summary:hover { color: var(--ab-accent); }
+.ab-home .ab-details-body {
+  padding: 0 0 18px 12px;
+  color: var(--ab-muted);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.ab-home .ab-details-body ul { margin: 0; padding-left: 1.25em; }
+.ab-home .ab-details-body li + li { margin-top: 6px; }
+.ab-home .ab-details-body li ul { margin-top: 6px; }
+.ab-home .ab-details-body .ab-detail-group {
+  font: 600 0.78rem/1.5 var(--ab-sans);
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  color: var(--ab-accent);
+  margin: 4px 0 10px;
+  padding: 0;
+  border: 0;
+}
+.ab-home .ab-details-body ul + .ab-detail-group {
+  border-top: 1px solid var(--ab-rule);
+  margin-top: 18px;
+  padding-top: 13px;
+}
+.ab-home .ab-membership-banner { margin: 28px 0 0; }
+.ab-home .ab-membership-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
 
 /* Responsive layout */
 @media (max-width: 720px) {
@@ -188,7 +267,7 @@ redirect_from:
     <div class="ab-section-head">
       <h2 class="ab-section-title" id="ab-research-title">Research Interests</h2>
       <p class="ab-section-note">
-        My research interests connect mathematical modelling with neural computation,  population-level representations, and data-driven analysis.
+        My research interests connect mathematical modelling with neural computation, population-level representations, and data-driven analysis.
       </p>
     </div>
 
@@ -229,80 +308,53 @@ redirect_from:
         <p>Neural representation &middot; Cognitive Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
       <div class="ab-note">
-        <h3>Coursework's completed</h3>
+        <h3>Completed coursework</h3>
         <p>Cognitive Neuroscience (PSYC) &middot; Neuroscience (BIOL) &middot; Probability &middot; Statistics &middot; Bayesian Statistics &middot; Numerical Analysis &middot; Math in Data Science</p>
       </div>
     </div>
   </section>
-</div>
-
-{% raw %}
-<script>
-(function () {
-  const el = document.getElementById("typewriter");
-  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const text = el.textContent.trim();
-  el.textContent = "";
-  el.classList.add("is-typing");
-  let i = 0;
-  function type() {
-    if (i < text.length) {
-      el.textContent += text.charAt(i++);
-      setTimeout(type, 28);
-    }
-  }
-  type();
-})();
-</script>
-{% endraw %}
-
 
 <!-- =========================================================
      ABOUT
 ========================================================= -->
-<section class="ab-section">
+<section class="ab-section ab-about" aria-labelledby="ab-about-title">
   <div class="ab-section-head">
-    <h2 class="ab-section-title">A little about me</h2>
+    <h2 class="ab-section-title" id="ab-about-title">A little about me</h2>
   </div>
 
   <p>
-    Hi! I’m <strong>Abdul Rahman</strong>, a.k.a  <strong>Shafiq</strong>, and I often go by <strong>A.B.</strong>
-    <em>(/eɪ biː/)</em> . (whatever sticks 😄).  I'm glad you're taking the time to read this rather than simply scrolling past. 
+    Hi! I’m <strong>Abdul Rahman</strong>, a.k.a. <strong>Shafiq</strong>, and I often go by <strong>A.B.</strong>
+    <em>(/eɪ biː/)</em> (whatever sticks 😄).  I'm glad you're taking the time to read this rather than simply scrolling past. 
   </p>
 
   <p>
-  I’m an applied math and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations and neural data analysis. I enjoy applying mathematics to understand how the brain works. 
+  I’m an applied mathematics and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations, and neural data analysis. I enjoy applying mathematics to understand how the brain works. 
   </p>
 
   <p>
     Before beginning my PhD, I completed an M.Sc. in Mathematics at
-    <a href="https://www.iitm.ac.in/" target="_blank">IIT Madras</a>.
+    <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a>.
     My earlier research interests included limit-order-book modelling, stochastic
     processes, machine learning, agent-based simulation, reinforcement learning,
     and time-series methods in financial markets.
   </p>
 
   <p>
-    Outside academics, I enjoy painting , photography ,fitness, football , chess, and watching movies that make me think or laugh (, but my brain deserves a break sometimes too!)
-    Always happy to connect, exchange ideas, or collaborate , especially if you’re into math, tech, finance, neuro or interesting problems worth thinking about:)
+    Outside academia, I enjoy painting, photography, fitness, football, chess, and watching movies that make me think or laugh (but my brain deserves a break sometimes too!).
+  </p>
+  <p>
+    Always happy to connect, exchange ideas, or collaborate, especially if you’re into math, tech, finance, neuro, or interesting problems worth thinking about :)
   </p>
 
 </section>
-
-
-
-
-
 
 <!-- =========================================================
      ACADEMIC BACKGROUND
 ========================================================= -->
 
-<section class="ab-section">
-
+<section class="ab-section" aria-labelledby="ab-academic-title">
   <div class="ab-section-head">
-    <div class="ab-section-kicker">Background</div>
-    <h2 class="ab-section-title">Academic journey</h2>
+    <h2 class="ab-section-title" id="ab-academic-title">Academic journey</h2>
   </div>
 
   <div class="ab-timeline">
@@ -338,11 +390,9 @@ redirect_from:
      PROFESSIONAL DETAILS
 ========================================================= -->
 
-<section class="ab-section">
-
+<section class="ab-section" aria-labelledby="ab-professional-title">
   <div class="ab-section-head">
-    <div class="ab-section-kicker">More</div>
-    <h2 class="ab-section-title">Professional highlights</h2>
+    <h2 class="ab-section-title" id="ab-professional-title">Professional highlights</h2>
   </div>
 
   <details>
@@ -364,27 +414,15 @@ redirect_from:
   </details>
 
   <details>
-    <summary>Honors & Awards</summary>
+    <summary>Honors &amp; Awards</summary>
     <div class="ab-details-body">
+      <h3 class="ab-detail-group">PhD</h3>
       <ul>
-        <li style="list-style: none; margin: 0.5rem 0 0.8rem -1.2rem;">
-        <strong style="color: #1e90ff;">PhD</strong>
-       </li>
         <li><b>2026:</b> NSM Alumni Association (Eckhard Pfeifer/Carolyn Farb) Scholarship, University of Houston Alumni Association Foundation (UHAAF), 2026–2027 Academic Year</li>
-        <!-- ===================== DIVIDER ===================== -->
 
-      <li style="list-style: none; margin: 1.4rem 0 1rem -1.2rem;">
-        <div style="
-          border-top: 1px solid #d8d8d8;
-          padding-top: 0.8rem;
-          font-size: 0.85rem;
-          font-weight: 700;
-          color: #777;
-          letter-spacing: 0.03em;
-        ">
-          Master's & Undergraduate
-        </div>
-      </li>
+      </ul>
+      <h3 class="ab-detail-group">Master's &amp; Undergraduate</h3>
+      <ul>
         <li><b>2025:</b> Qualified CSIR NET, JRF — Eligible to be Assistant Professor in India</li>
         <li><b>2024:</b> Qualified Graduate Aptitude Test in Engineering (GATE)</li>
         <li><b>2022:</b> All India Rank 196 in IIT-JAM (among 12,716 mathematics aspirants)</li>
@@ -392,32 +430,16 @@ redirect_from:
         <li><b>2018:</b> District Runner, Mathematics Model Exam, CSI College of Engineering, Nilgiris, India</li>
         <li><b>2018:</b> Rank 1, Young Ramanujam of School Award, Dhanish Ahmed Institute of Engineering, Coimbatore</li>
         <li><b>2016:</b> Nilgiri District Achiever, Tamil Nadu School Associations</li>
-        <li><b>2016:</b> Kaitlyn Jeyaraj & Bryan Wood Cash Award for Centum in Mathematics</li>
+        <li><b>2016:</b> Kaitlyn Jeyaraj &amp; Bryan Wood Cash Award for Centum in Mathematics</li>
       </ul>
     </div>
   </details>
 
   <details>
-    <summary>Talks & Presentations</summary>
+    <summary>Talks &amp; Presentations</summary>
     <div class="ab-details-body">
+      <h3 class="ab-detail-group">Master's &amp; Undergraduate</h3>
       <ul>
-        <li style="list-style: none; margin: 0.5rem 0 0.8rem -1.2rem;">
-        <strong style="color: #1e90ff;">PhD</strong>
-      </li>
-        <!-- ===================== DIVIDER ===================== -->
-
-      <li style="list-style: none; margin: 1.4rem 0 1rem -1.2rem;">
-        <div style="
-          border-top: 1px solid #d8d8d8;
-          padding-top: 0.8rem;
-          font-size: 0.85rem;
-          font-weight: 700;
-          color: #777;
-          letter-spacing: 0.03em;
-        ">
-          Master's & Undergraduate
-        </div>
-      </li>
         <li><b>June 2024:</b> Contributory lectures on “Gaussian Functions, Errors and Stirling’s Approximations” — Summer Workshop on Pure Mathematics</li>
         <li><b>April 2024:</b> Presented “Itô's Rule” proof under Prof. Neelesh Upadhye, IIT Madras — Mathematical Finance</li>
         <li><b>Feb 2024:</b> Presented approximation of a class of functions by simple functions using convolution and measure theory under Prof. Barun Sarkar, IIT Madras</li>
@@ -428,44 +450,23 @@ redirect_from:
     </div>
   </details>
 
-
 <details>
-  <summary>Workshops & Conferences</summary>
+  <summary>Workshops &amp; Conferences</summary>
 
   <div class="ab-details-body">
-    <ul>
-
-      <!-- ===================== PhD ===================== -->
-
-      <li style="list-style: none; margin: 0.5rem 0 0.8rem -1.2rem;">
-        <strong style="color: #1e90ff;">PhD</strong>
-      </li>
+    <h3 class="ab-detail-group">PhD</h3>
+      <ul>
        <li>
-        <b>2026:</b> Probabilistic Inference in Neuroscience ,Workshop at NITMB , Chicago (Nov 2-4)
+        <b>2026:</b> Probabilistic Inference in Neuroscience — Workshop at NITMB, Chicago (Nov 2–4)
       </li>
       <li>
         <b>2026:</b> Summer School on Stochastic Dynamics and Persistence in Biology,
-        Texas A&M (Jun 21–27)
+        Texas A&amp;M (Jun 21–27)
       </li>
 
-
-      <!-- ===================== DIVIDER ===================== -->
-
-      <li style="list-style: none; margin: 1.4rem 0 1rem -1.2rem;">
-        <div style="
-          border-top: 1px solid #d8d8d8;
-          padding-top: 0.8rem;
-          font-size: 0.85rem;
-          font-weight: 700;
-          color: #777;
-          letter-spacing: 0.03em;
-        ">
-          Master's & Undergraduate
-        </div>
-      </li>
-
-
-      <!-- ===================== MASTER'S / UNDERGRAD ===================== -->
+      </ul>
+      <h3 class="ab-detail-group">Master's &amp; Undergraduate</h3>
+      <ul>
 
       <li>
         <b>2024:</b> Mini Course on Markov Chains by Prof. Manjunath Krishnapur,
@@ -478,8 +479,8 @@ redirect_from:
       </li>
 
       <li>
-        <b>2024:</b> International Conference on Stochastic Calculus & Applications
-        to Finance — King’s College London & IIT Madras
+        <b>2024:</b> International Conference on Stochastic Calculus &amp; Applications
+        to Finance — King’s College London &amp; IIT Madras
       </li>
 
       <li>
@@ -488,17 +489,17 @@ redirect_from:
       </li>
 
       <li>
-        <b>2024:</b> Python in Finance & Open Range Breakout Strategy Workshop —
+        <b>2024:</b> Python in Finance &amp; Open Range Breakout Strategy Workshop —
         StockGro at IIT Madras
       </li>
 
       <li>
-        <b>2024:</b> Statistical Modeling & Quant Challenge —
+        <b>2024:</b> Statistical Modeling &amp; Quant Challenge —
         Millennium Investment Management, IIT Madras
       </li>
 
       <li>
-        <b>2024:</b> Advanced Training School on PDEs & MATLAB —
+        <b>2024:</b> Advanced Training School on PDEs &amp; MATLAB —
         K. J. Somaiya College, Mumbai
       </li>
 
@@ -509,7 +510,7 @@ redirect_from:
 
       <li>
         <b>2023:</b> MTTS Programme — Linear Algebra, Complex Analysis,
-        Topology, Module & Ring Theory, IIT Madras
+        Topology, Module &amp; Ring Theory, IIT Madras
       </li>
 
       <li>
@@ -532,7 +533,7 @@ redirect_from:
       </li>
 
       <li>
-        <b>2021:</b> KLA Workshop on AI & HPC in Semiconductor Manufacturing —
+        <b>2021:</b> KLA Workshop on AI &amp; HPC in Semiconductor Manufacturing —
         IIT Madras
       </li>
 
@@ -542,7 +543,7 @@ redirect_from:
       </li>
 
       <li>
-        <b>2020:</b> Vedic Mathematics & Foundations —
+        <b>2020:</b> Vedic Mathematics &amp; Foundations —
         Government Arts College, Coimbatore
       </li>
     </ul>
@@ -550,21 +551,21 @@ redirect_from:
 </details>
 
   <details>
-    <summary>Entrepreneurial & Extracurricular Activities</summary>
+    <summary>Entrepreneurial &amp; Extracurricular Activities</summary>
     <div class="ab-details-body">
       <ul>
-        <li><b>Professional Coaching — Theory & Thought:</b> Guided thinking and mentorship in Mathematics and Statistics for graduate learners (Jun 2025–Present)</li>
-        <li><b>Organizer & Initiator:</b> Weekly Student Seminar Series, Department of Mathematics, IIT Madras (Nov 2023–May 2024)</li>
+        <li><b>Professional Coaching — Theory &amp; Thought:</b> Guided thinking and mentorship in Mathematics and Statistics for graduate learners (Jun 2025–Present)</li>
+        <li><b>Organizer &amp; Initiator:</b> Weekly Student Seminar Series, Department of Mathematics, IIT Madras (Nov 2023–May 2024)</li>
         <li><b>Student Chief Coordinator:</b> MTTS Programme, IIT Madras (May 2023) — Facilitated 150+ students</li>
         <li><b>Super Coordinator:</b> FORAYS 23, IIT Madras (Feb 2023) — Annual mathematics fest</li>
-        <li><b>Founder:</b> SMART CART OFFICIAL — Online art & craft studio (Jan 2019–Jun 2025)</li>
-        <li><b>Photographer:</b> EYES OF ABDUL — Photography & videography portfolio</li>
+        <li><b>Founder:</b> SMART CART OFFICIAL — Online art &amp; craft studio (Jan 2019–Jun 2025)</li>
+        <li><b>Photographer:</b> EYES OF ABDUL — Photography &amp; videography portfolio</li>
       </ul>
     </div>
   </details>
 
   <details>
-  <summary>CV / Resume (Updated Fall 26)</summary>
+  <summary>CV / Resume (Updated Fall 2026)</summary>
   <div class="ab-details-body">
     <ul>
       <li>
@@ -578,10 +579,32 @@ redirect_from:
   </div>
 </details>
 
-<div class="ab-top-image">
-  <img src="/images/mem2.png" alt="Shafiq Abdul Rahman">
+<div class="ab-membership-banner">
+  <img src="{{ '/images/mem2.png' | relative_url }}"
+       alt="Professional societies and research communities of interest"
+       loading="lazy">
 </div>
 
 </section>
 
 </div>
+
+{% raw %}
+<script>
+(function () {
+  const el = document.getElementById("typewriter");
+  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const text = el.textContent.trim();
+  el.textContent = "";
+  el.classList.add("is-typing");
+  let i = 0;
+  function type() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i++);
+      setTimeout(type, 28);
+    }
+  }
+  type();
+})();
+</script>
+{% endraw %}
