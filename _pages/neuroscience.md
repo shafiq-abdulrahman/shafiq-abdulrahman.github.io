@@ -1015,65 +1015,123 @@ author_profile: true
        CONFERENCES
   ====================================================== -->
 
-  <div class="resource-panel" id="conferences" role="tabpanel" aria-labelledby="resource-tab-conferences" hidden>
-    <h3>Major Conferences</h3>
-    <div class="resource-grid">
-     <a class="resource-card"
-         href="https://www.cosyne.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎤</span>
-        <div>
-          <strong>COSYNE</strong>
-          <p>Computational and Systems Neuroscience.</p>
-        </div>
-      </a>
-      <a class="resource-card"
-         href="https://ccneuro.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎤</span>
-        <div>
-          <strong>CCN</strong>
-          <p>Cognitive Computational Neuroscience.</p>
-        </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.cnsorg.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎤</span>
-        <div>
-          <strong>CNS</strong>
-          <p>Annual Computational Neuroscience Meeting.</p>
-        </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.sfn.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
-        <div>
-          <strong>Society for Neuroscience</strong>
-          <p>SfN annual neuroscience meeting.</p>
-        </div>
-      </a>
-      <a class="resource-card"
-         href="https://neurips.cc/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🤖</span>
-        <div>
-          <strong>NeurIPS</strong>
-          <p>Neural information processing systems.</p>
-        </div>
-      </a>
-      <a class="resource-card"
-         href="https://bernstein-network.de/en/bernstein-conference/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🇩🇪</span>
-        <div>
-          <strong>Bernstein Conference</strong>
-          <p>Computational neuroscience conference.</p>
-        </div>
-      </a>
+
+<div class="resource-panel" id="conferences" role="tabpanel"
+     aria-labelledby="resource-tab-conferences" hidden>
+
+  <h3>Major Conferences</h3>
+
+  <div class="resource-grid">
+
+    <a class="resource-card"
+       href="https://www.cosyne.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🎤</span>
+      <div>
+        <strong>COSYNE</strong>
+        <p>Computational and Systems Neuroscience.</p>
+        <small>COSYNE, Inc.</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://www.cnsorg.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🎤</span>
+      <div>
+        <strong>CNS</strong>
+        <p>Annual Computational Neuroscience Meeting.</p>
+        <small>Organization for Computational Neurosciences (OCNS)</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://ccneuro.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🎤</span>
+      <div>
+        <strong>CCN</strong>
+        <p>Cognitive Computational Neuroscience.</p>
+        <small>International CCN Community</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://icmns.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">📐</span>
+      <div>
+        <strong>ICMNS</strong>
+        <p>International Conference on Mathematical Neuroscience.</p>
+        <small>Founded through Inria, France</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://bernstein-network.de/en/bernstein-conference/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🎤</span>
+      <div>
+        <strong>Bernstein Conference</strong>
+        <p>Computational and Theoretical Neuroscience.</p>
+        <small>Bernstein Network, Germany</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://www.sfn.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🧠</span>
+      <div>
+        <strong>SfN – Neuroscience</strong>
+        <p>Annual international neuroscience meeting.</p>
+        <small>Society for Neuroscience, USA</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://www.lakeconferences.org/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">🎤</span>
+      <div>
+        <strong>Lake Conference</strong>
+        <p>Neural Coding and Dynamics.</p>
+        <small>Allen Institute &amp; Circuit Neuroscience Basel</small>
+      </div>
+    </a>
+
+    <a class="resource-card"
+       href="https://smb.org/Annual-SMB-Meetings"
+       target="_blank" rel="noopener noreferrer">
+      <span class="resource-icon">📐</span>
+      <div>
+        <strong>SMB Annual Meeting</strong>
+        <p>Mathematical Biology and Neuroscience.</p>
+        <small>Society for Mathematical Biology</small>
+      </div>
+    </a>
+
+    <div class="resource-card">
+      <span class="resource-icon">🤖</span>
+      <div>
+        <strong>AI &amp; Machine Learning Conferences</strong>
+        <p>NeuroAI, neural networks and representation learning.</p>
+        <small>
+          <a href="https://neurips.cc/"
+             target="_blank" rel="noopener noreferrer">NeurIPS</a>
+          &middot;
+          <a href="https://icml.cc/"
+             target="_blank" rel="noopener noreferrer">ICML</a>
+          &middot;
+          <a href="https://iclr.cc/"
+             target="_blank" rel="noopener noreferrer">ICLR</a>
+        </small>
+      </div>
     </div>
+
   </div>
+</div>
+
 
 
 
