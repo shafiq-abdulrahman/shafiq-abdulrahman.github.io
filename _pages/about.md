@@ -400,6 +400,138 @@ redirect_from:
   </div>
 </section>
 
+
+<!-- Currently exploring -->
+
+<div class="ab-desk">
+  <span class="ab-desk-label">On my desk right now</span>
+  <p>
+    Neural Representation · Cognitive Neuroscience ·
+    Artem's Neuro Playlist · Brain Facts (SfN)
+  </p>
+</div>
+
+<div class="ab-project-note">
+  Explore my current work in the Projects section →
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     RESEARCH
+========================================================= -->
+
+<section class="ab-section ab-research">
+
+  <div class="ab-research-head">
+    <span class="ab-research-kicker">Research Interests</span>
+
+    <h2>Questions I am interested in</h2>
+
+    <p>
+      My research interests connect mathematical modelling
+      with neural computation, population-level
+      representations, and data-driven analysis.
+    </p>
+  </div>
+
+
+  <div class="ab-research-grid">
+
+    <!-- Neural Representation -->
+
+    <article class="ab-research-item">
+
+      <img src="n1.png"
+           alt="Neural population representation"
+           class="ab-research-icon"
+           loading="lazy">
+
+      <div class="ab-research-content">
+        <h3>Neural Representation</h3>
+        <p>Population-level representations</p>
+      </div>
+
+    </article>
+
+
+    <!-- Neural Dynamics -->
+
+    <article class="ab-research-item">
+
+      <img src="n2.png"
+           alt="Nonlinear dynamical systems"
+           class="ab-research-icon"
+           loading="lazy">
+
+      <div class="ab-research-content">
+        <h3>Neural Dynamics</h3>
+        <p>Neural circuit modelling</p>
+      </div>
+
+    </article>
+
+
+    <!-- Neural Data Analysis -->
+
+    <article class="ab-research-item">
+
+      <img src="n3.png"
+           alt="Neural data analysis"
+           class="ab-research-icon"
+           loading="lazy">
+
+      <div class="ab-research-content">
+        <h3>Neural Data Analysis</h3>
+        <p>Bayesian inference and statistics</p>
+      </div>
+
+    </article>
+
+
+    <!-- Machine Learning and AI -->
+
+    <article class="ab-research-item">
+
+      <img src="n4.png"
+           alt="Artificial neural network"
+           class="ab-research-icon"
+           loading="lazy">
+
+      <div class="ab-research-content">
+        <h3>Machine Learning &amp; AI</h3>
+        <p>Artificial intelligence and neural computation</p>
+      </div>
+
+    </article>
+
+  </div>
+
+
+  <!-- Coursework -->
+
+  <div class="ab-coursework">
+
+    <h4>Coursework</h4>
+
+    <p>
+      Cognitive Neuroscience (PSYC) ·
+      Neuroscience (BIOL) ·
+      Probability ·
+      Statistics ·
+      Bayesian Statistics ·
+      Numerical Analysis ·
+      Math in Data Science
+    </p>
+
+  </div>
+
+</section>
+
+
 {% raw %}
 <script>
 (function () {
