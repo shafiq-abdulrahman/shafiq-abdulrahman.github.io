@@ -10,10 +10,10 @@ redirect_from:
 <style>
 /* Homepage — scoped to avoid changing the surrounding Jekyll theme */
 .ab-home {
-  --ab-ink: #24313d;
-  --ab-muted: #5d6975;
-  --ab-accent: #326577;
-  --ab-rule: #dce3e8;
+  --ab-ink: #202b36;
+  --ab-muted: #465565;
+  --ab-accent: #245c75;
+  --ab-rule: #d4dce3;
   --ab-serif: Georgia, "Times New Roman", serif;
   --ab-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ab-ink);
@@ -34,14 +34,29 @@ redirect_from:
 .ab-home .ab-hero { padding: 0 0 25px; }
 .ab-home .ab-title {
   margin: 0 0 8px;
-  font: 500 clamp(1.65rem, 3.3vw, 2.35rem)/1.22 var(--ab-serif);
+  font: 600 clamp(1.85rem, 3.5vw, 2.65rem)/1.22 var(--ab-serif);
   letter-spacing: -0.025em;
   color: var(--ab-ink);
   border: 0;
   padding: 0;
 }
-.ab-home .ab-subtitle { margin: 0 0 12px; color: var(--ab-muted); font-size: 0.91rem; }
-.ab-home .ab-project-note { margin: 0; font-size: 0.83rem; color: var(--ab-muted); }
+.ab-home .ab-subtitle { margin: 0 0 12px; color: var(--ab-muted); font-size: 0.98rem; }
+
+/* Typewriter: visible fallback and reduced-motion support */
+.ab-home #typewriter-container { margin: 16px 0 0; min-height: 1.6em; }
+.ab-home #typewriter {
+  font: 500 0.86rem/1.6 "Courier New", monospace;
+  color: var(--ab-accent);
+}
+.ab-home #typewriter.is-typing::after {
+  content: "|";
+  margin-left: 2px;
+  animation: ab-cursor 1.1s step-end infinite;
+}
+@keyframes ab-cursor { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .ab-home #typewriter.is-typing::after { animation: none; }
+}
 
 /* Research */
 .ab-home .ab-section {
@@ -88,19 +103,19 @@ redirect_from:
 .ab-home .ab-research-content { min-width: 0; }
 .ab-home .ab-research-content h3 {
   color: var(--ab-ink);
-  font: 600 0.91rem/1.4 var(--ab-sans);
+  font: 700 0.96rem/1.4 var(--ab-sans);
   margin: 0 0 4px;
   padding: 0;
   border: 0;
 }
-.ab-home .ab-research-content p { font-size: 0.8rem; line-height: 1.55; color: var(--ab-muted); margin: 0; }
+.ab-home .ab-research-content p { font-size: 0.85rem; line-height: 1.6; color: var(--ab-muted); margin: 0; }
 
 /* Quiet supporting information */
 .ab-home .ab-notes { display: grid; gap: 17px; margin: 24px 0 0; }
 .ab-home .ab-note { display: grid; grid-template-columns: 126px minmax(0, 1fr); gap: 12px; align-items: baseline; }
 .ab-home .ab-note h3 {
   color: var(--ab-accent);
-  font: 600 0.74rem/1.5 var(--ab-sans);
+  font: 700 0.76rem/1.5 var(--ab-sans);
   letter-spacing: 0.035em;
   text-transform: uppercase;
   margin: 0;
@@ -124,12 +139,8 @@ redirect_from:
   .ab-home .ab-note { grid-template-columns: 1fr; gap: 4px; }
   .ab-home .ab-research-icon { width: 72px; height: 64px; flex-basis: 72px; }
 }
-@media (prefers-color-scheme: dark) {
-  .ab-home { --ab-ink: #e2e8ef; --ab-muted: #adb9c5; --ab-accent: #8bbdcc; --ab-rule: #3c4855; }
-}
-/* Respect explicit light/dark settings when the surrounding theme provides them. */
-[data-theme="light"] .ab-home { --ab-ink: #24313d; --ab-muted: #5d6975; --ab-accent: #326577; --ab-rule: #dce3e8; }
-[data-theme="dark"] .ab-home { --ab-ink: #e2e8ef; --ab-muted: #adb9c5; --ab-accent: #8bbdcc; --ab-rule: #3c4855; }
+/* Keep readable dark text on the site's white background.
+   Do not infer the website theme from the OS color scheme. */
 </style>
 
 <div class="ab-home">
@@ -142,7 +153,9 @@ redirect_from:
     <p class="ab-subtitle">
       PhD researcher at <a href="https://www.math.uh.edu/~josic/" target="_blank" rel="noopener noreferrer">Dr. Krešo's lab</a>, University of Houston
     </p>
-    <p class="ab-project-note">Explore my current work in the Projects section &rarr;</p>
+    <div id="typewriter-container">
+      <div id="typewriter">Check out my current projects in the Projects section...</div>
+    </div>
   </section>
 
   <section class="ab-section" aria-labelledby="ab-research-title">
@@ -156,28 +169,28 @@ redirect_from:
 
     <div class="ab-research-grid">
       <article class="ab-research-item">
-        <img src="{{ '/images/n1.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <img src="{{ '/images/n4.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Neural Representation</h3>
           <p>Population-level representations</p>
         </div>
       </article>
       <article class="ab-research-item">
-        <img src="{{ '/images/n2.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <img src="{{ '/images/n3.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Neural Dynamics</h3>
           <p>Neural circuit modelling and stochastic processes</p>
         </div>
       </article>
       <article class="ab-research-item">
-        <img src="{{ '/images/n3.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <img src="{{ '/images/n2.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Neural Data Analysis</h3>
           <p>Bayesian inference and statistics</p>
         </div>
       </article>
       <article class="ab-research-item">
-        <img src="{{ '/images/n4.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <img src="{{ '/images/n1.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Machine Learning &amp; AI</h3>
           <p>Artificial intelligence and neural computation</p>
@@ -197,6 +210,27 @@ redirect_from:
     </div>
   </section>
 </div>
+
+{% raw %}
+<script>
+(function () {
+  const el = document.getElementById("typewriter");
+  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const text = el.textContent.trim();
+  el.textContent = "";
+  el.classList.add("is-typing");
+  let i = 0;
+  function type() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i++);
+      setTimeout(type, 28);
+    }
+  }
+  type();
+})();
+</script>
+{% endraw %}
+
 
 <!-- =========================================================
      ABOUT
