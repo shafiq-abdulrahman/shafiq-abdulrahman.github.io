@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: #"Shafiq Abdul Rahman"
+title: ""
 author_profile: true
 redirect_from:
   - /about/
@@ -8,817 +8,196 @@ redirect_from:
 ---
 
 <style>
-/* =========================================================
-   SHAFIQ ABDUL RAHMAN — HOMEPAGE
-   Scoped styles so they do not interfere with the site theme
-========================================================= */
-
+/* Homepage — scoped to avoid changing the surrounding Jekyll theme */
 .ab-home {
-  --ab-accent: #2f80ed;
-  --ab-accent-2: #7b61ff;
-  --ab-text: #1f2937;
-  --ab-muted: #667085;
-  --ab-card: #ffffff;
-  --ab-border: rgba(47,128,237,0.14);
-  --ab-soft: rgba(47,128,237,0.06);
-
-  color: var(--ab-text);
-  line-height: 1.7;
-}
-
-.ab-home * {
-  box-sizing: border-box;
-}
-
-.ab-top-image {
-  margin: 0 0 22px 0;
-}
-
-.ab-top-image img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0;
-}
-
-/* ---------- Hero ---------- */
-
-.ab-hero {
-  padding: 24px 0 28px 0;
-}
-
-.ab-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 18px;
-  align-items: center;
-}
-
-.ab-eyebrow {
-  display: inline-block;
-  margin-bottom: 10px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--ab-accent);
-}
-
-.ab-title {
-  margin: 0;
-  font-size: clamp(1.85rem, 3.4vw, 2.75rem);
-  line-height: 1.10;
-  letter-spacing: -0.035em;
-  font-weight: 800;
-}
-
-.ab-subtitle {
-  margin: 14px 0 8px 0;
-  font-size: clamp(0.92rem, 1.5vw, 1.05rem);
-  color: var(--ab-muted);
-  font-weight: 500;
-}
-
-.ab-focus {
-  margin-top: 18px;
-  font-size: 0.90rem;
-}
-
-.ab-focus strong {
-  color: var(--ab-accent);
-}
-
-.ab-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.ab-tag {
-  display: inline-block;
-  padding: 7px 11px;
-  border-radius: 999px;
-  background: var(--ab-soft);
-  border: 1px solid var(--ab-border);
-  font-size: 0.84rem;
-  font-weight: 600;
-}
-
-.ab-hero-photo {
-  width: 100%;
-  max-width: 280px;
-  justify-self: center;
-  border-radius: 22px;
-  box-shadow: 0 18px 45px rgba(0,0,0,0.12);
-  display: block;
-}
-
-.ab-current {
-  margin-top: 28px;
-  padding: 14px 16px;
-  border-left: 4px solid var(--ab-accent);
-  border-radius: 10px;
-  background: var(--ab-soft);
-}
-
-.ab-current-label {
-  font-weight: 700;
-  color: var(--ab-accent);
-}
-
-/* ---------- Sections ---------- */
-
-.ab-section {
-  margin-top: 42px;
-}
-
-.ab-section-head {
-  margin-bottom: 20px;
-}
-
-.ab-section-kicker {
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--ab-accent);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.ab-section-title {
-  margin: 3px 0 5px 0;
-  font-size: clamp(1.28rem, 2vw, 1.65rem);
-  line-height: 1.18;
-  letter-spacing: -0.02em;
-}
-
-.ab-section-note {
-  margin: 0;
-  color: var(--ab-muted);
-  max-width: 760px;
-}
-
-/* ---------- Research cards ---------- */
-
-.ab-grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.ab-card {
-  padding: 17px;
-  border: 1px solid var(--ab-border);
-  border-radius: 16px;
-  background: var(--ab-card);
-  box-shadow: 0 8px 22px rgba(0,0,0,0.045);
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
-}
-
-.ab-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
-}
-
-.ab-card-icon {
-  font-size: 1.6rem;
-  margin-bottom: 10px;
-}
-
-.ab-card h3 {
-  margin: 0 0 8px 0;
-  font-size: 0.98rem;
-}
-
-.ab-card p {
-  margin: 0;
-  color: var(--ab-muted);
+  --ab-ink: #24313d;
+  --ab-muted: #5d6975;
+  --ab-accent: #326577;
+  --ab-rule: #dce3e8;
+  --ab-serif: Georgia, "Times New Roman", serif;
+  --ab-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ab-ink);
+  font-family: var(--ab-sans);
   font-size: 0.94rem;
+  line-height: 1.75;
+}
+.ab-home *, .ab-home *::before, .ab-home *::after { box-sizing: border-box; }
+.ab-home a { color: var(--ab-accent); text-underline-offset: 3px; }
+.ab-home a:focus-visible, .ab-home summary:focus-visible {
+  outline: 2px solid var(--ab-accent);
+  outline-offset: 4px;
 }
 
-/* ---------- Current research ---------- */
-
-.ab-project {
-  padding: 22px;
-  border-radius: 18px;
-  border: 1px solid var(--ab-border);
-  background:
-    linear-gradient(135deg, rgba(47,128,237,0.06), rgba(123,97,255,0.04));
+/* Banner and introduction */
+.ab-home .ab-top-image { margin: 0 0 26px; }
+.ab-home .ab-top-image img { display: block; width: 100%; height: auto; border-radius: 0; }
+.ab-home .ab-hero { padding: 0 0 25px; }
+.ab-home .ab-title {
+  margin: 0 0 8px;
+  font: 500 clamp(1.65rem, 3.3vw, 2.35rem)/1.22 var(--ab-serif);
+  letter-spacing: -0.025em;
+  color: var(--ab-ink);
+  border: 0;
+  padding: 0;
 }
+.ab-home .ab-subtitle { margin: 0 0 12px; color: var(--ab-muted); font-size: 0.91rem; }
+.ab-home .ab-project-note { margin: 0; font-size: 0.83rem; color: var(--ab-muted); }
 
-.ab-project h3 {
-  margin-top: 0;
-  margin-bottom: 8px;
+/* Research */
+.ab-home .ab-section {
+  border-top: 1px solid var(--ab-rule);
+  margin: 0 0 30px;
+  padding: 26px 0 0;
 }
-
-.ab-project p {
-  margin-bottom: 0;
-}
-
-/* ---------- Background timeline ---------- */
-
-.ab-timeline {
-  display: grid;
-  gap: 14px;
-}
-
-.ab-timeline-item {
-  padding: 16px 18px;
-  border-left: 3px solid var(--ab-accent);
-  background: rgba(127,127,127,0.045);
-  border-radius: 0 12px 12px 0;
-}
-
-.ab-timeline-title {
-  font-weight: 700;
-}
-
-.ab-timeline-meta {
-  color: var(--ab-muted);
-  font-size: 0.92rem;
-  margin-top: 2px;
-}
-
-.ab-timeline-item ul {
-  margin-bottom: 0;
-}
-
-/* =========================================================
-   RESEARCH — MINIMAL ACADEMIC STYLE
-========================================================= */
-
-.ab-research {
-  --research-text: #263442;
-  --research-muted: #687581;
-  --research-accent: #356578;
-  --research-border: #e4e8ec;
-
-  font-family: "Inter", "Segoe UI", sans-serif;
-  margin-top: 48px;
-}
-
-
-/* Section heading */
-
-.ab-research-head {
-  margin-bottom: 28px;
-}
-
-.ab-research-kicker {
-  display: block;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--research-accent);
-  margin-bottom: 10px;
-}
-
-.ab-research-head h2 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(24px, 3vw, 30px);
-  font-weight: 500;
-  letter-spacing: -0.7px;
-  line-height: 1.35;
-  color: var(--research-text);
-  margin: 0 0 12px;
-}
-
-.ab-research-head p {
-  font-size: 14px;
-  line-height: 1.85;
-  color: var(--research-muted);
-  max-width: 680px;
-  margin: 0;
-}
-
-
-/* Research grid */
-
-.ab-research-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 24px;
-  margin: 24px 0;
-}
-
-
-/* Individual research item */
-
-.ab-research-item {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding: 20px 8px;
-
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid var(--research-border);
-
-  transition: transform 0.2s ease;
-}
-
-.ab-research-item:hover {
-  transform: translateY(-3px);
-}
-
-
-/* Research illustrations */
-
-.ab-research-icon {
-  width: 90px;
-  height: 90px;
-  flex-shrink: 0;
-
-  object-fit: contain;
-  object-position: center;
-
-  filter: saturate(0.72);
-  transition: filter 0.25s ease;
-}
-
-.ab-research-item:hover .ab-research-icon {
-  filter: saturate(1);
-}
-
-
-/* Research card typography */
-
-.ab-research-content {
-  min-width: 0;
-}
-
-.ab-research-content h3 {
-  font-family: "Inter", "Segoe UI", sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--research-text);
-  margin: 0 0 5px;
-}
-
-.ab-research-content p {
-  font-size: 12.5px;
-  font-weight: 400;
-  line-height: 1.65;
-  color: var(--research-muted);
-  margin: 0;
-}
-
-
-/* Currently exploring */
-
-.ab-desk {
-  margin-top: 24px;
-  padding: 14px 0 14px 16px;
-  border-left: 2px solid #8ca5b0;
-}
-
-.ab-desk-label {
-  display: block;
-  font-size: 10px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #687581;
-  margin-bottom: 6px;
-}
-
-.ab-desk p {
-  font-size: 13px;
-  line-height: 1.8;
-  color: #566471;
-  margin: 0;
-}
-
-
-/* Project note */
-
-.ab-project-note {
-  font-family: Georgia, serif;
-  font-size: 13px;
-  font-style: italic;
-  color: #687581;
-  margin-top: 16px;
-}
-
-
-/* Coursework */
-
-.ab-coursework {
-  margin-top: 28px;
-  padding: 16px 0;
-}
-
-.ab-coursework h4 {
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--research-accent);
+.ab-home .ab-section-head { margin: 0 0 14px; }
+.ab-home .ab-section-title {
+  font: 500 clamp(1.35rem, 2.5vw, 1.7rem)/1.3 var(--ab-serif);
+  letter-spacing: -0.02em;
+  color: var(--ab-ink);
+  border: 0;
+  padding: 0;
   margin: 0 0 8px;
 }
-
-.ab-coursework p {
-  font-size: 13px;
-  line-height: 1.9;
-  color: var(--research-muted);
+.ab-home .ab-section-note { margin: 0; color: var(--ab-muted); max-width: 70ch; font-size: 0.9rem; }
+.ab-home .ab-research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 24px;
+  margin: 10px 0 0;
+}
+.ab-home .ab-research-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--ab-rule);
+}
+.ab-home .ab-research-icon {
+  display: block;
+  width: 86px;
+  height: 76px;
+  flex: 0 0 86px;
+  object-fit: contain;
+  object-position: center;
+  filter: saturate(0.72);
+  border-radius: 5px;
+  background: #fff;
   margin: 0;
 }
-
-
-/* Mobile responsiveness */
-
-@media (max-width: 600px) {
-
-  .ab-research-grid {
-    grid-template-columns: 1fr;
-    gap: 4px;
-  }
-
-  .ab-research-icon {
-    width: 72px;
-    height: 72px;
-  }
-
-  .ab-research-item {
-    padding: 16px 4px;
-    gap: 16px;
-  }
-
-  .ab-research-content h3 {
-    font-size: 14px;
-  }
-
-  .ab-research {
-    margin-top: 32px;
-  }
-}
-  
-/* ---------- Collapsible sections ---------- */
-
-.ab-home details {
-  margin: 12px 0;
-  border: 1px solid var(--ab-border);
-  border-radius: 12px;
-  background: var(--ab-card);
-  overflow: hidden;
-}
-
-.ab-home summary {
-  cursor: pointer;
-  padding: 14px 16px;
-  font-weight: 700;
-  list-style: none;
-}
-
-.ab-home summary::-webkit-details-marker {
-  display: none;
-}
-
-.ab-home summary::after {
-  content: "+";
-  float: right;
-  color: var(--ab-accent);
-  font-size: 1.2rem;
-}
-
-.ab-home details[open] summary::after {
-  content: "–";
-}
-
-.ab-details-body {
-  padding: 0 18px 16px 18px;
-  color: var(--ab-text);
-}
-
-  .ab-divider {
+.ab-home .ab-research-content { min-width: 0; }
+.ab-home .ab-research-content h3 {
+  color: var(--ab-ink);
+  font: 600 0.91rem/1.4 var(--ab-sans);
+  margin: 0 0 4px;
+  padding: 0;
   border: 0;
-  height: 1px;
-  background: #dce3ea;
-  margin: 24px 0;
 }
+.ab-home .ab-research-content p { font-size: 0.8rem; line-height: 1.55; color: var(--ab-muted); margin: 0; }
 
-
-.ab-details-body ul {
-  margin-bottom: 0;
-}
-
-/* ---------- Typewriter ---------- */
-
-#typewriter-container {
-  margin-top: 20px;
-  opacity: 0;
-  transition: opacity 0.5s ease-in;
-}
-
-#typewriter {
-  font-family: "Courier New", monospace;
-  font-size: 0.82rem;
-  font-weight: 500;
+/* Quiet supporting information */
+.ab-home .ab-notes { display: grid; gap: 17px; margin: 24px 0 0; }
+.ab-home .ab-note { display: grid; grid-template-columns: 126px minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.ab-home .ab-note h3 {
   color: var(--ab-accent);
+  font: 600 0.74rem/1.5 var(--ab-sans);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
+.ab-home .ab-note p { margin: 0; color: var(--ab-muted); font-size: 0.84rem; line-height: 1.7; }
 
-#typewriter::after {
-  content: "|";
-  animation: blink 1.2s infinite;
+/* Optional collapsible content elsewhere within the homepage */
+.ab-home details { border-bottom: 1px solid var(--ab-rule); margin: 0; }
+.ab-home summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+.ab-home .ab-details-body { padding: 0 0 12px 16px; font-size: 0.9rem; }
+.ab-home .ab-details-body ul { margin-bottom: 0; }
+
+/* Responsive layout */
+@media (max-width: 720px) {
+  .ab-home .ab-research-grid { grid-template-columns: 1fr; }
+  .ab-home .ab-research-item { padding: 14px 0; }
 }
-
-@keyframes blink {
-  0%, 50% { opacity: 1; }
-  51%, 100% { opacity: 0; }
+@media (max-width: 480px) {
+  .ab-home .ab-note { grid-template-columns: 1fr; gap: 4px; }
+  .ab-home .ab-research-icon { width: 72px; height: 64px; flex-basis: 72px; }
 }
-
-/* ---------- Responsive ---------- */
-
-@media (max-width: 820px) {
-  .ab-hero-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .ab-hero-photo {
-    max-width: 220px;
-    justify-self: start;
-  }
-
-  .ab-grid-3 {
-    grid-template-columns: 1fr;
-  }
+@media (prefers-color-scheme: dark) {
+  .ab-home { --ab-ink: #e2e8ef; --ab-muted: #adb9c5; --ab-accent: #8bbdcc; --ab-rule: #3c4855; }
 }
-
+/* Respect explicit light/dark settings when the surrounding theme provides them. */
+[data-theme="light"] .ab-home { --ab-ink: #24313d; --ab-muted: #5d6975; --ab-accent: #326577; --ab-rule: #dce3e8; }
+[data-theme="dark"] .ab-home { --ab-ink: #e2e8ef; --ab-muted: #adb9c5; --ab-accent: #8bbdcc; --ab-rule: #3c4855; }
 </style>
 
 <div class="ab-home">
+  <div class="ab-top-image">
+    <img src="{{ '/images/789.png' | relative_url }}" alt="Shafiq Abdul Rahman">
+  </div>
 
-<!-- =========================================================
-     HERO
-========================================================= -->
+  <section class="ab-hero" aria-labelledby="ab-intro-title">
+    <h1 class="ab-title" id="ab-intro-title">Applied Mathematics &times; Neuroscience</h1>
+    <p class="ab-subtitle">
+      PhD researcher at <a href="https://www.math.uh.edu/~josic/" target="_blank" rel="noopener noreferrer">Dr. Krešo's lab</a>, University of Houston
+    </p>
+    <p class="ab-project-note">Explore my current work in the Projects section &rarr;</p>
+  </section>
 
-<div class="ab-top-image">
-  <img src="/images/789.png" alt="Shafiq Abdul Rahman">
-</div>
-
-<section class="ab-hero">
-
-  <div class="ab-hero-grid">
-    <div class="ab-intro">
-
-      <span class="ab-eyebrow">
-        Applied Mathematics × Neuroscience
-      </span>
-
-      <p class="ab-subtitle">
-        PhD researcher at
-        <a href="https://www.math.uh.edu/~josic/"
-           target="_blank"
-           rel="noopener">Dr. Krešo's lab</a>,
-        University of Houston
+  <section class="ab-section" aria-labelledby="ab-research-title">
+    <div class="ab-section-head">
+      <h2 class="ab-section-title" id="ab-research-title">Research Interests</h2>
+      <p class="ab-section-note">
+        My research interests connect mathematical modelling with neural computation,
+        population-level representations, and data-driven analysis.
       </p>
-
-
-      <!-- Research areas -->
-    <div class="ab-tags">
-      <span class="ab-tag">Computational Neuroscience</span>
-      <span class="ab-tag">Neural Representation</span>
-      <span class="ab-tag">Neural Dynamics</span>
-      <span class="ab-tag">Bayesian Inference</span>
-      <span class="ab-tag">Neural Data Analysis</span>
-      <span class="ab-tag">Machine Learning</span>
-      <span class="ab-tag">Artificial Intelligence</span>
     </div>
 
+    <div class="ab-research-grid">
+      <article class="ab-research-item">
+        <img src="{{ '/images/n1.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <div class="ab-research-content">
+          <h3>Neural Representation</h3>
+          <p>Population-level representations</p>
+        </div>
+      </article>
+      <article class="ab-research-item">
+        <img src="{{ '/images/n2.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <div class="ab-research-content">
+          <h3>Neural Dynamics</h3>
+          <p>Neural circuit modelling and stochastic processes</p>
+        </div>
+      </article>
+      <article class="ab-research-item">
+        <img src="{{ '/images/n3.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <div class="ab-research-content">
+          <h3>Neural Data Analysis</h3>
+          <p>Bayesian inference and statistics</p>
+        </div>
+      </article>
+      <article class="ab-research-item">
+        <img src="{{ '/images/n4.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
+        <div class="ab-research-content">
+          <h3>Machine Learning &amp; AI</h3>
+          <p>Artificial intelligence and neural computation</p>
+        </div>
+      </article>
+    </div>
 
-      <!-- Typewriter -->
-
-      <div id="typewriter-container">
-        <div id="typewriter"></div>
+    <div class="ab-notes">
+      <div class="ab-note">
+        <h3>On my desk</h3>
+        <p>Neural representation &middot; Cognitive Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
-
-
-      <!-- Small divider -->
-
-      <hr class="ab-divider">
-
-
-      <!-- Research description -->
-      <div class="ab-current">
-        <span class="ab-current-label">
-          On my desk right now →
-        </span>
-        Neural representation ·
-        Cognitive Neuroscience · Artem's Neuro playlist · Brain facts SfN book 
+      <div class="ab-note">
+        <h3>Coursework</h3>
+        <p>Cognitive Neuroscience (PSYC) &middot; Neuroscience (BIOL) &middot; Probability &middot; Statistics &middot; Bayesian Statistics &middot; Numerical Analysis &middot; Math in Data Science</p>
       </div>
     </div>
-  </div>
-</section>
-
-
-<!-- Currently exploring -->
-
-<div class="ab-desk">
-  <span class="ab-desk-label">On my desk right now</span>
-  <p>
-    Neural Representation · Cognitive Neuroscience ·
-    Artem's Neuro Playlist · Brain Facts (SfN)
-  </p>
+  </section>
 </div>
 
-<div class="ab-project-note">
-  Explore my current work in the Projects section →
-</div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- =========================================================
-     RESEARCH
-========================================================= -->
-
-<section class="ab-section ab-research">
-
-  <div class="ab-research-head">
-    <span class="ab-research-kicker">Research Interests</span>
-
-    <h2>Questions I am interested in</h2>
-
-    <p>
-      My research interests connect mathematical modelling
-      with neural computation, population-level
-      representations, and data-driven analysis.
-    </p>
-  </div>
-
-
-  <div class="ab-research-grid">
-
-    <!-- Neural Representation -->
-
-    <article class="ab-research-item">
-
-      <img src="n1.png"
-           alt="Neural population representation"
-           class="ab-research-icon"
-           loading="lazy">
-
-      <div class="ab-research-content">
-        <h3>Neural Representation</h3>
-        <p>Population-level representations</p>
-      </div>
-
-    </article>
-
-
-    <!-- Neural Dynamics -->
-
-    <article class="ab-research-item">
-
-      <img src="n2.png"
-           alt="Nonlinear dynamical systems"
-           class="ab-research-icon"
-           loading="lazy">
-
-      <div class="ab-research-content">
-        <h3>Neural Dynamics</h3>
-        <p>Neural circuit modelling</p>
-      </div>
-
-    </article>
-
-
-    <!-- Neural Data Analysis -->
-
-    <article class="ab-research-item">
-
-      <img src="n3.png"
-           alt="Neural data analysis"
-           class="ab-research-icon"
-           loading="lazy">
-
-      <div class="ab-research-content">
-        <h3>Neural Data Analysis</h3>
-        <p>Bayesian inference and statistics</p>
-      </div>
-
-    </article>
-
-
-    <!-- Machine Learning and AI -->
-
-    <article class="ab-research-item">
-
-      <img src="n4.png"
-           alt="Artificial neural network"
-           class="ab-research-icon"
-           loading="lazy">
-
-      <div class="ab-research-content">
-        <h3>Machine Learning &amp; AI</h3>
-        <p>Artificial intelligence and neural computation</p>
-      </div>
-
-    </article>
-
-  </div>
-
-
-  <!-- Coursework -->
-
-  <div class="ab-coursework">
-
-    <h4>Coursework</h4>
-
-    <p>
-      Cognitive Neuroscience (PSYC) ·
-      Neuroscience (BIOL) ·
-      Probability ·
-      Statistics ·
-      Bayesian Statistics ·
-      Numerical Analysis ·
-      Math in Data Science
-    </p>
-
-  </div>
-
-</section>
-
-
-{% raw %}
-<script>
-(function () {
-  const text = "Check out my current projects in the Project section....";
-  const el = document.getElementById("typewriter");
-  const container = document.getElementById("typewriter-container");
-  if (!el || !container) return;
-  let i = 0;
-  function type() {
-    if (i < text.length) {
-      el.textContent += text.charAt(i);
-      i++;
-      setTimeout(type, 28);
-    }
-  }
-
-  container.style.opacity = 1;
-  type();
-})();
-</script>
-{% endraw %}
-
-<!-- =========================================================
-     RESEARCH
-========================================================= -->
-
-<section class="ab-section">
-  <div class="ab-section-head">
-    <div class="ab-section-kicker">Research</div>
-    <h2 class="ab-section-title">Questions I am interested in</h2>
-    <p class="ab-section-note">
-      My research interests connect mathematical modelling with neural computation,
-      population-level representations, and data-driven analysis.
-    </p>
-  </div>
-  <div class="ab-grid-3">
-    <div class="ab-card">
-      <h3>Neural Representation</h3>
-    </div>
-    <div class="ab-card">
-      <h3>Neural Circuit Modelling</h3>
-    </div>
-    <div class="ab-card">
-      <h3>Neural Data Analysis</h3>
-    </div>
-     </div>
-    <div class="ab-current">
-        <span class="ab-current-label">
-         Coursework :
-        </span>
-        Cognitive Neuroscience (PSYC) · Neuroscience (BIOL) ·
-        Probability · Statistics · Bayesian Statistics · Numerical Analysis · Math in Data Science
-      </div>
-</section>
-
-<!-- =========================================================
-     CURRENT WORK
-========================================================= -->
-
-<!-- <section class="ab-section">
-  <div class="ab-section-head">
-    <div class="ab-section-kicker">Current work</div>
-    <h2 class="ab-section-title">What I am working on now</h2>
-  </div>
-  <div class="ab-project">
-    <h3>Computational neuroscience & neural representation</h3>
-    <p>
-      I am currently studying neural population representations and computational
-      approaches for analyzing how task variables are encoded in neural activity.
-      In parallel, I am developing my background in mathematical models of neural
-      circuits and nonlinear neuronal dynamics.
-    </p>
-  </div>
-
-</section> -->
 <!-- =========================================================
      ABOUT
 ========================================================= -->
