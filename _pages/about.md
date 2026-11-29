@@ -73,6 +73,27 @@ redirect_from:
   padding: 0;
   margin: 0 0 8px;
 }
+.ab-home .ab-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: #202b36;
+  margin: 0 0 4px;
+  padding: 0;
+  border: 0;
+}
+
+.ab-home .ab-research-subtitle {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #245c75;
+  letter-spacing: 0.01em;
+  margin: 0 0 12px;
+}
+  
 .ab-home .ab-section-note { margin: 0; color: var(--ab-muted); max-width: 70ch; font-size: 0.9rem; }
 .ab-home .ab-research-grid {
   display: grid;
@@ -149,7 +170,12 @@ redirect_from:
   </div>
 
   <section class="ab-hero" aria-labelledby="ab-intro-title">
-    <h1 class="ab-title" id="ab-intro-title">Applied Mathematics &times; Neuroscience</h1>
+    <h1 class="ab-title" id="ab-intro-title">
+    Applied Mathematics &times; Neuroscience
+    </h1>
+    <p class="ab-research-subtitle">
+      Theoretical and Computational Neuroscience
+    </p>
     <p class="ab-subtitle">
       PhD researcher at <a href="https://www.math.uh.edu/~josic/" target="_blank" rel="noopener noreferrer">Dr. Krešo's lab</a>, University of Houston
     </p>
@@ -162,8 +188,7 @@ redirect_from:
     <div class="ab-section-head">
       <h2 class="ab-section-title" id="ab-research-title">Research Interests</h2>
       <p class="ab-section-note">
-        My research interests connect mathematical modelling with neural computation,
-        population-level representations, and data-driven analysis.
+        My research interests connect mathematical modelling with neural computation,  population-level representations, and data-driven analysis.
       </p>
     </div>
 
@@ -200,11 +225,11 @@ redirect_from:
 
     <div class="ab-notes">
       <div class="ab-note">
-        <h3>On my desk</h3>
+        <h3>On my desk right now</h3>
         <p>Neural representation &middot; Cognitive Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
       <div class="ab-note">
-        <h3>Coursework</h3>
+        <h3>Coursework's completed</h3>
         <p>Cognitive Neuroscience (PSYC) &middot; Neuroscience (BIOL) &middot; Probability &middot; Statistics &middot; Bayesian Statistics &middot; Numerical Analysis &middot; Math in Data Science</p>
       </div>
     </div>
