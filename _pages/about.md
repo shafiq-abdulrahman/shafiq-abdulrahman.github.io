@@ -790,6 +790,10 @@ redirect_from:
   </div>
 </details>
 
+<div class="ab-top-image">
+  <img src="/images/membership.png" alt="Shafiq Abdul Rahman">
+</div>
+
 </section>
 
 </div>
