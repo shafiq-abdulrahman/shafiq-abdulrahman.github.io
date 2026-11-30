@@ -402,6 +402,7 @@ redirect_from:
         <li>Organization for Computational Neurosciences (OCNS), Student Member</li>
         <li>Society for Industrial and Applied Mathematics (SIAM), Student Member / UH Student Chapter</li>
         <li>Institute of Mathematical Statistics (IMS), Student Member</li>
+        <li>American Mathematical Society (AMS), Student Member</li>
         <li>IEEE, Graduate Student Member
           <ul>
             <li>Computational Intelligence Society</li>
