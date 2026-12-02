@@ -582,7 +582,7 @@ redirect_from:
 </details>
 
 <div class="ab-membership-banner">
-  <img src="{{ '/images/mem2.png' | relative_url }}"
+  <img src="{{ '/images/mem3.png' | relative_url }}"
        alt="Professional societies and research communities of interest"
        loading="lazy">
 </div>
