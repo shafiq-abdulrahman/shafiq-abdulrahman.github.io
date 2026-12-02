@@ -403,6 +403,7 @@ redirect_from:
         <li>Society for Industrial and Applied Mathematics (SIAM), Student Member / UH Student Chapter</li>
         <li>Institute of Mathematical Statistics (IMS), Student Member</li>
         <li>American Mathematical Society (AMS), Student Member</li>
+        <li>Society of Mathematical Biology(SMB), Student Member</li>
         <li>IEEE, Graduate Student Member
           <ul>
             <li>Computational Intelligence Society</li>
@@ -458,7 +459,7 @@ redirect_from:
     <h3 class="ab-detail-group">PhD</h3>
       <ul>
        <li>
-        <b>2026:</b> Probabilistic Inference in Neuroscience — Workshop at NITMB, Chicago (Nov 2–4)
+        <b>2026:</b> Probabilistic Inference in Neuroscience - Workshop at NITMB, Chicago (Nov 2–4)
       </li>
       <li>
         <b>2026:</b> Summer School on Stochastic Dynamics and Persistence in Biology,
@@ -476,60 +477,60 @@ redirect_from:
 
       <li>
         <b>2024:</b> International FDP on Financial Mathematics, SPDE Theory,
-        and Mathematical Modeling — VIT AP University
+        and Mathematical Modeling - VIT AP University
       </li>
 
       <li>
         <b>2024:</b> International Conference on Stochastic Calculus &amp; Applications
-        to Finance — King’s College London &amp; IIT Madras
+        to Finance - King’s College London &amp; IIT Madras
       </li>
 
       <li>
         <b>2024:</b> Workshop on Valuation of Equity Options using the
-        Black–Scholes Model — IIQF
+        Black–Scholes Model - IIQF
       </li>
 
       <li>
-        <b>2024:</b> Python in Finance &amp; Open Range Breakout Strategy Workshop —
+        <b>2024:</b> Python in Finance &amp; Open Range Breakout Strategy Workshop -
         StockGro at IIT Madras
       </li>
 
       <li>
-        <b>2024:</b> Statistical Modeling &amp; Quant Challenge —
+        <b>2024:</b> Statistical Modeling &amp; Quant Challenge -
         Millennium Investment Management, IIT Madras
       </li>
 
       <li>
-        <b>2024:</b> Advanced Training School on PDEs &amp; MATLAB —
+        <b>2024:</b> Advanced Training School on PDEs &amp; MATLAB -
         K. J. Somaiya College, Mumbai
       </li>
 
       <li>
         <b>2023:</b> One-month Summer School integrating Linear Algebra,
-        Probability, Markov Chains, and Differential Equations — IIT Madras
+        Probability, Markov Chains, and Differential Equations - IIT Madras
       </li>
 
       <li>
-        <b>2023:</b> MTTS Programme — Linear Algebra, Complex Analysis,
+        <b>2023:</b> MTTS Programme - Linear Algebra, Complex Analysis,
         Topology, Module &amp; Ring Theory, IIT Madras
       </li>
 
       <li>
-        <b>2023:</b> Mathematics In-house Symposium — IIT Madras
+        <b>2023:</b> Mathematics In-house Symposium - IIT Madras
       </li>
 
       <li>
-        <b>2022:</b> National Conference on Computational Mathematics —
+        <b>2022:</b> National Conference on Computational Mathematics -
         NIT Puducherry
       </li>
 
       <li>
-        <b>2022:</b> Workshop on Nonlinear Phenomena in Mathematical Biology —
+        <b>2022:</b> Workshop on Nonlinear Phenomena in Mathematical Biology -
         IIITM Gwalior
       </li>
 
       <li>
-        <b>2021:</b> NPTEL Modern Algebra Course —
+        <b>2021:</b> NPTEL Modern Algebra Course -
         Madurai Kamaraj University
       </li>
 
@@ -555,12 +556,12 @@ redirect_from:
     <summary>Entrepreneurial &amp; Extracurricular Activities</summary>
     <div class="ab-details-body">
       <ul>
-        <li><b>Professional Coaching — Theory &amp; Thought:</b> Guided thinking and mentorship in Mathematics and Statistics for graduate learners (Jun 2025–Present)</li>
+        <li><b>Professional Coaching - Theory &amp; Thought:</b> Guided thinking and mentorship in Mathematics and Statistics for graduate learners (Jun 2025–Present)</li>
         <li><b>Organizer &amp; Initiator:</b> Weekly Student Seminar Series, Department of Mathematics, IIT Madras (Nov 2023–May 2024)</li>
-        <li><b>Student Chief Coordinator:</b> MTTS Programme, IIT Madras (May 2023) — Facilitated 150+ students</li>
-        <li><b>Super Coordinator:</b> FORAYS 23, IIT Madras (Feb 2023) — Annual mathematics fest</li>
-        <li><b>Founder:</b> SMART CART OFFICIAL — Online art &amp; craft studio (Jan 2019–Jun 2025)</li>
-        <li><b>Photographer:</b> EYES OF ABDUL — Photography &amp; videography portfolio</li>
+        <li><b>Student Chief Coordinator:</b> MTTS Programme, IIT Madras (May 2023) Facilitated 150+ students</li>
+        <li><b>Super Coordinator:</b> FORAYS 23, IIT Madras (Feb 2023) , Annual mathematics fest</li>
+        <li><b>Founder:</b> SMART CART OFFICIAL ,Online art &amp; craft studio (Jan 2019–Jun 2025)</li>
+        <li><b>Photographer:</b> EYES OF ABDUL , Photography &amp; videography portfolio</li>
       </ul>
     </div>
   </details>
