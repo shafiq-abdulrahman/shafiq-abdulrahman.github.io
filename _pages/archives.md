@@ -12,7 +12,7 @@ author_profile: true
   <!-- HEADER -->
   <header class="archive-intro">
     <div class="archive-kicker">
-      / <span>THE PERSONAL ARCHIVE</span>
+      / <span>Fragments of learning, discovery, and life along the way.</span>
     </div>
 
     <h1>
@@ -20,7 +20,7 @@ author_profile: true
     </h1>
 
     <p class="archive-subtitle">
-      Fragments of learning, discovery, and life along the way.
+       I always remember " We live only once, live it to the finest "
     </p>
   </header>
 
