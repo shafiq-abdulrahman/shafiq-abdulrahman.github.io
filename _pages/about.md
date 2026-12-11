@@ -276,7 +276,7 @@ redirect_from:
         <img src="{{ '/images/n4.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Neural Representation</h3>
-          <p>Population-level representations</p>
+          <p>Geometry , Neural Manifolds</p>
         </div>
       </article>
       <article class="ab-research-item">
