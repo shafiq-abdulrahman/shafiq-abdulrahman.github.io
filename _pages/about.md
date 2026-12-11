@@ -245,7 +245,7 @@ redirect_from:
 
 <div class="ab-home">
   <div class="ab-top-image">
-    <img src="{{ '/images/im2.png' | relative_url }}" alt="Shafiq Abdul Rahman">
+    <img src="{{ '/images/im3.png' | relative_url }}" alt="Shafiq Abdul Rahman">
   </div>
 
   <section class="ab-hero" aria-labelledby="ab-intro-title">
