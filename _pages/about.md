@@ -305,11 +305,11 @@ redirect_from:
     <div class="ab-notes">
       <div class="ab-note">
         <h3>On my desk right now</h3>
-        <p>Neural representation &middot; Cognitive Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
+        <p>Neural representation &middot; Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
       <div class="ab-note">
         <h3>Completed coursework</h3>
-        <p>Cognitive Neuroscience (PSYC) &middot; Neuroscience (BIOL) &middot; Probability &middot; Statistics &middot; Bayesian Statistics &middot; Numerical Analysis &middot; Math in Data Science</p>
+        <p>Cognitive Neuroscience (PSYC) &middot; Probability &middot; Statistics &middot; Bayesian Statistics &middot; Numerical Analysis &middot; Math in Data Science</p>
       </div>
     </div>
   </section>
