@@ -305,7 +305,7 @@ redirect_from:
     <div class="ab-notes">
       <div class="ab-note">
         <h3>On my desk right now</h3>
-        <p>Neural representation &middot; Neuroscience &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
+        <p>Neural representation &middot; Neuroscience(BIO) &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
       <div class="ab-note">
         <h3>Completed coursework</h3>
