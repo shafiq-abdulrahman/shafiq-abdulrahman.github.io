@@ -31,7 +31,46 @@ redirect_from:
 /* Banner and introduction */
 .ab-home .ab-top-image { margin: 0 0 26px; }
 .ab-home .ab-top-image img { display: block; width: 100%; height: auto; border-radius: 0; }
-.ab-home .ab-hero { padding: 0 0 25px; }
+/* Introduction: text on the left, diagram on the right */
+.ab-home .ab-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(180px, 34%, 240px);
+  align-items: center;
+  gap: 24px;
+  padding: 0 0 25px;
+}
+.ab-home .ab-hero-text { min-width: 0; overflow-wrap: anywhere; }
+.ab-home .ab-hero-venn {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  justify-self: end;
+}
+.ab-home .ab-hero-venn img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding: 0;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.ab-home .ab-hero-venn figcaption {
+  display: block;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 0;
+  font: 400 0.72rem/1.5 var(--ab-sans);
+  color: var(--ab-muted);
+  text-align: center;
+}
 .ab-home .ab-title {
   margin: 0 0 4px;
   font-family: var(--ab-serif);
@@ -85,7 +124,7 @@ redirect_from:
   letter-spacing: 0.01em;
   margin: 0 0 12px;
 }
-  
+
 .ab-home .ab-section-note { margin: 0; color: var(--ab-muted); max-width: 70ch; font-size: 0.9rem; }
 .ab-home .ab-research-grid {
   display: grid;
@@ -232,12 +271,23 @@ redirect_from:
 
 /* Responsive layout */
 @media (max-width: 720px) {
+  .ab-home .ab-hero { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .ab-home .ab-hero-venn { max-width: 240px; justify-self: center; }
   .ab-home .ab-research-grid { grid-template-columns: 1fr; }
   .ab-home .ab-research-item { padding: 14px 0; }
 }
 @media (max-width: 480px) {
   .ab-home .ab-note { grid-template-columns: 1fr; gap: 4px; }
   .ab-home .ab-research-icon { width: 72px; height: 64px; flex-basis: 72px; }
+}
+/* The Jekyll sidebar may narrow the homepage even on desktop. */
+@supports (container-type: inline-size) {
+  .ab-home { container-type: inline-size; }
+  @container (max-width: 500px) {
+    .ab-home .ab-hero { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .ab-home .ab-hero-venn { justify-self: center; }
+    .ab-home .ab-research-grid { grid-template-columns: minmax(0, 1fr); }
+  }
 }
 /* Keep readable dark text on the site's white background.
    Do not infer the website theme from the OS color scheme. */
@@ -249,18 +299,30 @@ redirect_from:
   </div>
 
   <section class="ab-hero" aria-labelledby="ab-intro-title">
-    <h1 class="ab-title" id="ab-intro-title">
-    Applied Mathematics &times; Neuroscience
-    </h1>
-    <p class="ab-research-subtitle">
-      Theoretical and Computational Neuroscience
-    </p>
-    <p class="ab-subtitle">
-      PhD researcher at <a href="https://www.math.uh.edu/~josic/" target="_blank" rel="noopener noreferrer">Dr. Krešo's lab</a>, University of Houston
-    </p>
-    <div id="typewriter-container">
-      <div id="typewriter">Check out my current projects in the Projects section...</div>
+    <div class="ab-hero-text">
+      <h1 class="ab-title" id="ab-intro-title">
+        Applied Mathematics &times; Neuroscience
+      </h1>
+      <p class="ab-research-subtitle">
+        Theoretical and Computational Neuroscience
+      </p>
+      <p class="ab-subtitle">
+        PhD researcher at <a href="https://www.math.uh.edu/~josic/" target="_blank" rel="noopener noreferrer">Dr. Krešo's lab</a>, University of Houston
+      </p>
+      <div id="typewriter-container">
+        <div id="typewriter">Check out my current projects in the Projects section...</div>
+      </div>
     </div>
+
+    <figure class="ab-hero-venn">
+      <img src="{{ '/images/im33.png' | relative_url }}"
+           alt="Venn diagram of applied mathematics, neuroscience, and machine learning, showing theoretical neuroscience, computational neuroscience, statistical learning, and NeuroAI."
+           decoding="async">
+      <figcaption>
+        Conceptual illustration of overlapping disciplines, rather than strict boundaries.
+        Computational neuroscience also extends beyond the three-way intersection.
+      </figcaption>
+    </figure>
   </section>
 
   <section class="ab-section" aria-labelledby="ab-research-title">
@@ -276,7 +338,7 @@ redirect_from:
         <img src="{{ '/images/n4.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Neural Representation</h3>
-          <p>Geometry , Neural Manifolds</p>
+          <p>Geometry, neural manifolds</p>
         </div>
       </article>
       <article class="ab-research-item">
@@ -305,7 +367,7 @@ redirect_from:
     <div class="ab-notes">
       <div class="ab-note">
         <h3>On my desk right now</h3>
-        <p>Neural representation &middot; Neuroscience(BIO) &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
+        <p>Neural representation &middot; Neuroscience (BIO) &middot; Artem's Neuro playlist &middot; Brain Facts (SfN)</p>
       </div>
       <div class="ab-note">
         <h3>Completed coursework</h3>
@@ -403,7 +465,7 @@ redirect_from:
         <li>Society for Industrial and Applied Mathematics (SIAM), Student Member / UH Student Chapter</li>
         <li>Institute of Mathematical Statistics (IMS), Student Member</li>
         <li>American Mathematical Society (AMS), Student Member</li>
-        <li>Society of Mathematical Biology(SMB), Student Member</li>
+        <li>Society of Mathematical Biology (SMB), Student Member</li>
         <li>IEEE, Graduate Student Member
           <ul>
             <li>Computational Intelligence Society</li>
@@ -559,9 +621,9 @@ redirect_from:
         <li><b>Professional Coaching - Theory &amp; Thought:</b> Guided thinking and mentorship in Mathematics and Statistics for graduate learners (Jun 2025–Present)</li>
         <li><b>Organizer &amp; Initiator:</b> Weekly Student Seminar Series, Department of Mathematics, IIT Madras (Nov 2023–May 2024)</li>
         <li><b>Student Chief Coordinator:</b> MTTS Programme, IIT Madras (May 2023) Facilitated 150+ students</li>
-        <li><b>Super Coordinator:</b> FORAYS 23, IIT Madras (Feb 2023) , Annual mathematics fest</li>
-        <li><b>Founder:</b> SMART CART OFFICIAL ,Online art &amp; craft studio (Jan 2019–Jun 2025)</li>
-        <li><b>Photographer:</b> EYES OF ABDUL , Photography &amp; videography portfolio</li>
+        <li><b>Super Coordinator:</b> FORAYS 23, IIT Madras (Feb 2023), Annual mathematics fest</li>
+        <li><b>Founder:</b> SMART CART OFFICIAL, Online art &amp; craft studio (Jan 2019–Jun 2025)</li>
+        <li><b>Photographer:</b> EYES OF ABDUL, Photography &amp; videography portfolio</li>
       </ul>
     </div>
   </details>
@@ -604,6 +666,8 @@ redirect_from:
     if (i < text.length) {
       el.textContent += text.charAt(i++);
       setTimeout(type, 28);
+    } else {
+      el.classList.remove("is-typing");
     }
   }
   type();
