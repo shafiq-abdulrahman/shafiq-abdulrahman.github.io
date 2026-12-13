@@ -6,7 +6,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-
 <style>
 /* Homepage — scoped to avoid changing the surrounding Jekyll theme */
 .ab-home {
