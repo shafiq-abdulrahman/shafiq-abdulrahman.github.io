@@ -317,10 +317,6 @@ redirect_from:
       <img src="{{ '/images/im33.png' | relative_url }}"
            alt="Venn diagram of applied mathematics, neuroscience, and machine learning, showing theoretical neuroscience, computational neuroscience, statistical learning, and NeuroAI."
            decoding="async">
-      <figcaption>
-        Conceptual illustration of overlapping disciplines, rather than strict boundaries.
-        Computational neuroscience also extends beyond the three-way intersection.
-      </figcaption>
     </figure>
   </section>
 
