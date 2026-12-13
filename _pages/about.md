@@ -71,12 +71,12 @@ redirect_from:
   text-align: center;
 }
 .ab-home .ab-title {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-family: var(--ab-serif);
-  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
   font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: -0.02em;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
   color: var(--ab-ink);
   border: 0;
   padding: 0;
