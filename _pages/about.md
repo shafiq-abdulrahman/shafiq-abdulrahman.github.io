@@ -315,7 +315,7 @@ redirect_from:
     </div>
 
     <figure class="ab-hero-venn">
-      <img src="{{ '/images/im33.png' | relative_url }}"
+      <img src="{{ '/images/save.gif' | relative_url }}"
            alt="Venn diagram of applied mathematics, neuroscience, and machine learning, showing theoretical neuroscience, computational neuroscience, statistical learning, and NeuroAI."
            decoding="async">
     </figure>
