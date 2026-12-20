@@ -603,6 +603,43 @@ author_profile: true
       </button>
     </figure>
 
+      <!-- 24. NITMB WORKSHOP -->
+    <figure class="archive-item"
+      data-category="conferences"
+      data-title="NITMB Workshop"
+      data-meta="Chicago · 2026"
+      data-kind="image">
+
+      <button class="archive-photo" type="button"
+        aria-label="Open NITMB Workshop">
+        <img src="{{ '/images/cmas2.jpg' | relative_url }}"
+          alt="NITMB Workshop" loading="lazy" decoding="async">
+
+        <span class="archive-overlay">
+          <strong>NITMB Workshop</strong>
+          <small>Chicago · 2026</small>
+        </span>
+      </button>
+    </figure>
+      <!-- 24. NITMB WORKSHOP -->
+    <figure class="archive-item"
+      data-category="conferences"
+      data-title="NITMB Workshop"
+      data-meta="Chicago · 2026"
+      data-kind="image">
+
+      <button class="archive-photo" type="button"
+        aria-label="Open NITMB Workshop">
+        <img src="{{ '/images/cmas1.jpg' | relative_url }}"
+          alt="NITMB Workshop" loading="lazy" decoding="async">
+
+        <span class="archive-overlay">
+          <strong>NITMB Workshop</strong>
+          <small>Chicago · 2026</small>
+        </span>
+      </button>
+    </figure>
+
     <!-- 24. NITMB WORKSHOP -->
     <figure class="archive-item"
       data-category="conferences"
