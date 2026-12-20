@@ -616,8 +616,8 @@ author_profile: true
           alt="NITMB Workshop" loading="lazy" decoding="async">
 
         <span class="archive-overlay">
-          <strong>NITMB Workshop</strong>
-          <small>Chicago · 2026</small>
+          <strong>Christmas Lab meet</strong>
+          <small>Rice · 2026</small>
         </span>
       </button>
     </figure>
@@ -634,8 +634,8 @@ author_profile: true
           alt="NITMB Workshop" loading="lazy" decoding="async">
 
         <span class="archive-overlay">
-          <strong>NITMB Workshop</strong>
-          <small>Chicago · 2026</small>
+          <strong>Christmas party</strong>
+          <small>Rice village · 2026</small>
         </span>
       </button>
     </figure>
