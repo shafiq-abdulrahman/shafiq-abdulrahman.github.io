@@ -5,149 +5,45 @@ permalink: /neuroscience/
 author_profile: true
 ---
 
-<!-- Scroll-driven particle hero: scoped to the CompNeuro page. -->
-<style>
-.ab-morph { --morph-bg: #101d28; --morph-progress: 0; position: relative; margin: 0 0 2rem; }
-.ab-morph[data-ready="true"] { height: 170vh; }
-.ab-morph .ab-morph-sticky { position: relative; height: 76vh; min-height: 430px; max-height: 780px; overflow: hidden; isolation: isolate; border: 1px solid #263746; border-radius: 22px; background: var(--morph-bg); color: #e7f1f8; }
-.ab-morph[data-ready="true"] .ab-morph-sticky { position: sticky; top: 16px; }
-.ab-morph canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
-.ab-morph .ab-morph-copy { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: clamp(20px, 4vw, 52px); pointer-events: none; background: linear-gradient(180deg, rgba(16,29,40,.94), rgba(16,29,40,.20) 29%, transparent 46%, transparent 61%, rgba(16,29,40,.95) 100%); }
-.ab-morph .ab-morph-kicker { color: #8faec4; font-size: .72rem; letter-spacing: .18em; font-weight: 600; margin: 0 0 12px; }
-.ab-morph .ab-morph-copy h1 { color: #edf4f9; font-size: clamp(1.8rem, 4.6vw, 3.5rem); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; margin: 0; padding: 0; border: 0; text-wrap: balance; }
-.ab-morph .ab-morph-bottom { max-width: 700px; }
-.ab-morph .ab-morph-description { color: #d4e1ec; font-size: clamp(.85rem, 1.5vw, 1.04rem); line-height: 1.5; margin: 0 0 10px; text-wrap: balance; }
-.ab-morph .ab-morph-topics { color: #8fb9d7; font-size: clamp(.68rem, 1vw, .85rem); line-height: 1.5; margin: 0 0 10px; }
-.ab-morph .ab-morph-caption { color: #a4b9c9; font-size: .7rem; letter-spacing: .10em; margin: 0; }
-.ab-morph .ab-morph-track { position: absolute; left: 0; bottom: 0; width: 100%; height: 2px; background: #ffffff14; }
-.ab-morph .ab-morph-track span { display: block; width: 100%; height: 100%; background: #7ab7e5; transform: scaleX(0); transform-origin: left; }
-@media (max-width: 640px) {
-  .ab-morph[data-ready="true"] { height: 145vh; }
-  .ab-morph .ab-morph-sticky { height: 72vh; min-height: 365px; border-radius: 14px; }
-  .ab-morph .ab-morph-copy { padding: 20px 16px; }
-  .ab-morph .ab-morph-kicker { margin-bottom: 8px; }
-}
-@media (max-height: 480px) {
-  .ab-morph .ab-morph-sticky { min-height: 0; height: 88vh; }
-  .ab-morph[data-ready="true"] .ab-morph-sticky { top: 0; }
-  .ab-morph .ab-morph-copy { padding: 10px 16px; }
-  .ab-morph .ab-morph-copy h1 { font-size: clamp(1.3rem, 4vw, 2rem); }
-  .ab-morph .ab-morph-description, .ab-morph .ab-morph-topics { margin-bottom: 4px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .ab-morph[data-ready="true"] { height: auto; }
-  .ab-morph[data-ready="true"] .ab-morph-sticky { position: relative; top: auto; }
-  .ab-morph .ab-morph-track { display: none; }
-}
-</style>
-<section class="ab-morph" aria-labelledby="compneuro-title">
-  <div class="ab-morph-sticky">
-    <canvas class="ab-morph-canvas" aria-hidden="true"></canvas>
-    <div class="ab-morph-copy">
-      <div class="ab-morph-heading">
-        <p class="ab-morph-kicker">CURRENT RESEARCH</p>
-        <h1 id="compneuro-title">Computational Neuroscience</h1>
-      </div>
-      <div class="ab-morph-bottom">
-        <p class="ab-morph-description">Mathematical models of neural circuits, neural representation, dynamical systems, and stochastic neural computation.</p>
-        <p class="ab-morph-topics">Neural Circuits · Dynamical Systems · Neural Geometry · Modeling</p>
-        <p class="ab-morph-caption" aria-hidden="true">Scroll to explore ↓</p>
-      </div>
+<section class="compneuro-hero">
+
+  <div class="compneuro-text">
+    <p class="eyebrow">CURRENT RESEARCH</p>
+    <h1>Computational Neuroscience</h1>
+    <p class="subtitle">
+      Mathematical models of neural circuits, neural representation,
+      dynamical systems, and stochastic neural computation.
+    </p>
+    <div class="topics">
+      Neural Circuits · Dynamical Systems · Neural Geometry · Modeling
     </div>
-    <div class="ab-morph-track" aria-hidden="true"><span></span></div>
   </div>
+
+  <!-- =================================== -->
+  <!-- COMPUTATIONAL NEUROSCIENCE VIDEO -->
+  <!-- =================================== -->
+
+  <div class="neuron-container">
+
+    <video
+      class="compneuro-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-label="Computational neuroscience visualization"
+    >
+      <source
+        src="{{ '/images/cns.mp4' | relative_url }}"
+        type="video/mp4"
+      >
+      Your browser does not support HTML5 video.
+    </video>
+
+  </div>
+
 </section>
-<script>
-(() => {
-  'use strict';
-  const section = document.querySelector('.ab-morph');
-  if (!section || section.dataset.ready) return;
-  const sticky = section.querySelector('.ab-morph-sticky');
-  const canvas = section.querySelector('canvas');
-  const bar = section.querySelector('.ab-morph-track span');
-  const caption = section.querySelector('.ab-morph-caption');
-  const ctx = canvas.getContext('2d');
-  if (!ctx || typeof Path2D === 'undefined') return;
-  section.dataset.ready = 'true';
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const N = window.innerWidth < 640 ? 3400 : 7200;
-  const points = [];
-  let seed = 1981, w = 0, h = 0, queued = false;
-  const rand = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-  const clamp = x => Math.max(0,Math.min(1,x));
-  const ease = x => x*x*(3-2*x);
-  const mix = (a,b,t) => a+(b-a)*t;
-  // Stylized lateral brain outline, not anatomical scan data. Coordinates in 600 x 420 space.
-  const cortex = new Path2D('M72 218 C45 181 62 135 91 111 C105 72 153 54 190 56 C223 30 272 33 300 48 C342 28 387 47 413 67 C461 60 502 89 518 121 C551 142 558 184 543 218 C553 247 524 278 491 286 C470 315 434 325 401 314 C371 329 338 315 315 302 C280 318 241 300 214 288 C169 304 135 281 119 262 C91 260 72 243 72 218 Z');
-  const cerebellum = new Path2D('M395 292 C421 275 469 276 496 291 C518 311 504 343 478 353 C443 365 413 349 399 331 Z');
-  const stem = new Path2D('M362 288 C378 288 397 303 405 319 L393 371 C389 386 369 383 368 370 L367 336 C350 323 350 307 362 288 Z');
-  function sampleBrain() {
-    for (;;) {
-      const x = 49 + rand()*511, y = 33 + rand()*353;
-      const c = ctx.isPointInPath(cortex,x,y), ce = ctx.isPointInPath(cerebellum,x,y), st = ctx.isPointInPath(stem,x,y);
-      if (!(c || ce || st)) continue;
-      // Wavy density ridges suggest cortical folds rather than a flat silhouette.
-      const fold = Math.sin(x*.072 + 1.65*Math.sin(y*.051)) * Math.cos(y*.055 + Math.sin(x*.027));
-      const fine = Math.sin(x*.135 + y*.086 + 1.4*Math.cos(y*.073));
-      const density = c ? .29 + .48*Math.pow((fold+1)/2,2) + .20*Math.pow((fine+1)/2,4) : ce ? .37+.58*Math.pow((1+Math.sin(y*.42+x*.035))/2,3) : .48;
-      if(rand()>density) continue;
-      const nx=(x-300)/255, ny=(y-208)/255;
-      const z=(rand()*2-1)*.28*Math.sqrt(Math.max(.05,1-nx*nx*.65-ny*ny*.6));
-      return [nx,ny,z];
-    }
-  }
-  // Sampling uses an identity transform before the canvas is resized for HiDPI.
-  for(let i=0;i<N;i++){
-    const [bx,by,bz]=sampleBrain();
-    const a=rand()*Math.PI*2, r=Math.sqrt(rand());
-    points.push({sx:Math.cos(a)*r*1.55,sy:Math.sin(a)*r*.91,sz:(rand()-.5)*.9,bx,by,bz,alpha:.18+rand()*.73,size:.34+rand()*.82,phase:rand()*Math.PI*2});
-  }
-  function size(){
-    const rect=canvas.getBoundingClientRect(); w=rect.width;h=rect.height;
-    const dpr=Math.min(window.devicePixelRatio||1,2);
-    canvas.width=Math.max(1,Math.round(w*dpr));canvas.height=Math.max(1,Math.round(h*dpr));
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    requestDraw();
-  }
-  function draw(){
-    queued=false;if(!w||!h)return;
-    const bounds=section.getBoundingClientRect();
-    if(bounds.bottom<0 || bounds.top>window.innerHeight) return;
-    const top=parseFloat(getComputedStyle(sticky).top)||0;
-    const travel=Math.max(1,section.getBoundingClientRect().height-sticky.getBoundingClientRect().height);
-    const raw=reduced.matches?1:clamp((top-section.getBoundingClientRect().top)/travel);
-    const t=ease(clamp(raw/0.88));
-    section.style.setProperty("--morph-progress", String(raw));
-    bar.style.transform='scaleX('+raw+')';
-    caption.textContent=reduced.matches?'Stylized neural point cloud':raw>.88?'Population structure':raw>.35?'Emerging structure':'Scroll to explore ↓';
-    ctx.clearRect(0,0,w,h);
-    const glow=ctx.createRadialGradient(w*.5,h*.40,0,w*.5,h*.40,Math.max(w,h)*.62);
-    glow.addColorStop(0,'rgba(51,91,128,.17)');glow.addColorStop(1,'rgba(12,23,32,0)');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
-    const scale=Math.min(w*.43,h*.64), cx=w*.5, cy=h*.51;
-    const yaw=.17*(1-t)-.12*t, cos=Math.cos(yaw),sin=Math.sin(yaw);
-    // Draw in opacity groups for performance, without continuous background animation.
-    for(let k=0;k<7;k++){
-      ctx.beginPath();
-      for(const p of points){
-        if(Math.min(6,Math.floor(p.alpha*7))!==k)continue;
-        const ripple=Math.sin(p.phase+raw*4)*.055*Math.sin(Math.PI*t);
-        const x=mix(p.sx,p.bx,t)+ripple, y=mix(p.sy,p.by,t)+ripple*.5,z=mix(p.sz,p.bz,t);
-        const rx=x*cos+z*sin, rz=-x*sin+z*cos, perspective=1/(1-rz*.24);
-        const px=cx+rx*scale*perspective,py=cy+y*scale*perspective;
-        const rr=p.size*perspective*(.82+.27*t);
-        ctx.moveTo(px+rr,py);ctx.arc(px,py,rr,0,Math.PI*2);
-      }
-      ctx.fillStyle='rgba(111,174,221,'+(.15+k*.112)+')';ctx.fill();
-    }
-  }
-  function requestDraw(){if(!queued){queued=true;requestAnimationFrame(draw);}}
-  window.addEventListener('scroll',requestDraw,{passive:true});
-  window.addEventListener('resize',size,{passive:true});
-  if(typeof ResizeObserver!=='undefined')new ResizeObserver(size).observe(canvas);
-  if(reduced.addEventListener)reduced.addEventListener('change',requestDraw);
-  size();
-})();
-</script>
 
 
 
