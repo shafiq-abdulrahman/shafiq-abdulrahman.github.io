@@ -5,2129 +5,1043 @@ permalink: /neuroscience/
 author_profile: true
 ---
 
-<section class="compneuro-hero">
+<div class="cn">
 
-  <div class="compneuro-text">
-    <p class="eyebrow">CURRENT RESEARCH</p>
+<!-- ================= HERO ================= -->
+
+<section class="cn-hero">
+  <div class="cn-hero-text">
+    <p class="cn-eyebrow">CURRENT RESEARCH</p>
     <h1>Computational Neuroscience</h1>
-    <p class="subtitle">
+    <p class="cn-lead">
       Mathematical models of neural circuits, neural representation,
       dynamical systems, and stochastic neural computation.
     </p>
-    <div class="topics">
-      Neural Circuits · Dynamical Systems · Neural Geometry · Modeling
-    </div>
+    <ul class="cn-tags">
+      <li>Neural Circuits</li>
+      <li>Dynamical Systems</li>
+      <li>Neural Geometry</li>
+      <li>Modeling</li>
+    </ul>
+    <nav class="cn-jump" aria-label="On this page">
+      <a href="#learning-framework">Learning framework</a>
+      <a href="#resource-hub">Resource hub</a>
+      <a href="#ai-people">People in AI</a>
+    </nav>
   </div>
 
-  <!-- =================================== -->
-  <!-- COMPUTATIONAL NEUROSCIENCE VIDEO -->
-  <!-- =================================== -->
-
-  <div class="neuron-container">
-
-    <video
-      class="compneuro-video"
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="auto"
-      aria-label="Computational neuroscience visualization"
-    >
-      <source
-        src="{{ '/images/cns.mp4' | relative_url }}"
-        type="video/mp4"
-      >
-      Your browser does not support HTML5 video.
-    </video>
-
-  </div>
-
+  <video class="cn-video" autoplay muted loop playsinline preload="auto"
+         aria-label="Computational neuroscience visualization">
+    <source src="{{ '/images/cns.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
 </section>
 
 
+<!-- ================= LEARNING FRAMEWORK ================= -->
 
+<section class="cn-section" id="learning-framework" data-tabs>
+  <p class="cn-eyebrow">LEARNING</p>
+  <h2>Framework</h2>
 
-
-
-
-<!-- =====================================================
-     COMPUTATIONAL NEUROSCIENCE LEARNING FRAMEWORK
-     Four Umbrellas with Expandable Subsections
-====================================================== -->
-
-<section class="neuro-framework" id="learning-framework">
-
-  <div class="neuro-framework-heading">
-    <p class="neuro-framework-eyebrow">LEARNING</p>
-    <h2>Framework</h2>
+  <div class="cn-areas" role="tablist" aria-label="Computational neuroscience areas">
+    <button type="button" class="cn-area" role="tab" id="tab-dynamics" aria-controls="dynamics" aria-selected="true">Neural Dynamics &amp; Circuit Modeling</button>
+    <button type="button" class="cn-area" role="tab" id="tab-geometry" aria-controls="geometry" aria-selected="false" tabindex="-1">Neural Representations &amp; Geometry</button>
+    <button type="button" class="cn-area" role="tab" id="tab-coding" aria-controls="coding" aria-selected="false" tabindex="-1">Neural Coding &amp; Probabilistic Inference</button>
+    <button type="button" class="cn-area" role="tab" id="tab-methods" aria-controls="methods" aria-selected="false" tabindex="-1">Neural Data Analysis &amp; Machine Learning</button>
   </div>
 
-  <!-- FOUR HORIZONTAL UMBRELLA TABS -->
-  <div class="neuro-umbrella-tabs" role="tablist"
-       aria-label="Computational neuroscience areas">
-
-    <button class="neuro-tab active" type="button"
-            role="tab" id="tab-dynamics"
-            aria-selected="true" tabindex="0"
-            aria-controls="panel-dynamics"
-            data-neuro-tab="dynamics">
-      <span>Neural Dynamics &amp; Circuit Modeling</span>
-    </button>
-
-    <button class="neuro-tab" type="button"
-            role="tab" id="tab-geometry"
-            aria-selected="false" tabindex="-1"
-            aria-controls="panel-geometry"
-            data-neuro-tab="geometry">
-      <span>Neural Representations &amp; Geometry</span>
-    </button>
-
-    <button class="neuro-tab" type="button"
-            role="tab" id="tab-coding"
-            aria-selected="false" tabindex="-1"
-            aria-controls="panel-coding"
-            data-neuro-tab="coding">
-      <span>Neural Coding &amp; Probabilistic Inference</span>
-    </button>
-
-    <button class="neuro-tab" type="button"
-            role="tab" id="tab-methods"
-            aria-selected="false" tabindex="-1"
-            aria-controls="panel-methods"
-            data-neuro-tab="methods">
-      <span>Neural Data Analysis &amp; Machine Learning</span>
-    </button>
-
-  </div>
-
-  <!-- UMBRELLA 1 -->
-  <div class="neuro-panel active" id="panel-dynamics"
-       role="tabpanel" aria-labelledby="tab-dynamics">
-
+  <div class="cn-panel" id="dynamics" role="tabpanel" aria-labelledby="tab-dynamics">
     <h3>Neural Dynamics and Circuit Modeling</h3>
-    <p class="neuro-panel-description">
-      How does neural activity evolve over time, and how do
-      neural circuits generate computations?
-    </p>
-
-    <details class="neuro-topic">
-      <summary>Dynamical Systems</summary>
-      <p>ODEs, SDEs, linear and nonlinear dynamics, fixed points,
-      stability, bifurcations, oscillations, chaos.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Attractor Networks</summary>
-      <p>Point, continuous, ring, torus and bump attractors;
-      Hopfield networks.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Recurrent Neural Networks</summary>
-      <p>Vanilla RNNs, continuous-time RNNs, gated RNNs
-      (GRU/LSTM), low-rank, task-trained and spiking RNNs.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Biophysical Neuron Models</summary>
-      <p>Hodgkin–Huxley, integrate-and-fire, Izhikevich,
-      conductance-based and compartmental models.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Neural Circuit and Population Models</summary>
-      <p>Wilson–Cowan models, excitation-inhibition networks,
-      balanced networks, mean-field theory, neural mass
-      and neural field models.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Learning and Plasticity</summary>
-      <p>Hebbian learning, STDP, homeostatic plasticity,
-      reward-modulated learning and adaptation.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Advanced Dynamical Methods</summary>
-      <p>Koopman operators, dynamic mode decomposition,
-      system identification, control theory,
-      observability and controllability.</p>
-    </details>
-
+    <p class="cn-question">How does neural activity evolve over time, and how do neural circuits generate computations?</p>
+    <div class="cn-topics">
+      <details>
+        <summary>Dynamical Systems</summary>
+        <p>ODEs, SDEs, linear and nonlinear dynamics, fixed points, stability, bifurcations, oscillations, chaos.</p>
+      </details>
+      <details>
+        <summary>Attractor Networks</summary>
+        <p>Point, continuous, ring, torus and bump attractors; Hopfield networks.</p>
+      </details>
+      <details>
+        <summary>Recurrent Neural Networks</summary>
+        <p>Vanilla RNNs, continuous-time RNNs, gated RNNs (GRU/LSTM), low-rank, task-trained and spiking RNNs.</p>
+      </details>
+      <details>
+        <summary>Biophysical Neuron Models</summary>
+        <p>Hodgkin-Huxley, integrate-and-fire, Izhikevich, conductance-based and compartmental models.</p>
+      </details>
+      <details>
+        <summary>Neural Circuit and Population Models</summary>
+        <p>Wilson-Cowan models, excitation-inhibition networks, balanced networks, mean-field theory, neural mass and neural field models.</p>
+      </details>
+      <details>
+        <summary>Learning and Plasticity</summary>
+        <p>Hebbian learning, STDP, homeostatic plasticity, reward-modulated learning and adaptation.</p>
+      </details>
+      <details>
+        <summary>Advanced Dynamical Methods</summary>
+        <p>Koopman operators, dynamic mode decomposition, system identification, control theory, observability and controllability.</p>
+      </details>
+    </div>
   </div>
 
-  <!-- UMBRELLA 2 -->
-  <div class="neuro-panel" id="panel-geometry"
-       role="tabpanel" aria-labelledby="tab-geometry" hidden>
-
+  <div class="cn-panel" id="geometry" role="tabpanel" aria-labelledby="tab-geometry" hidden>
     <h3>Neural Representations and Geometry</h3>
-    <p class="neuro-panel-description">
-      How is information structured and organized in
-      neural population activity?
-    </p>
-
-    <details class="neuro-topic">
-      <summary>Neural Population Representations</summary>
-      <p>Population state spaces, mixed selectivity,
-      distributed representations and neural trajectories.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Representational Dimensionality</summary>
-      <p>Intrinsic and effective dimensionality,
-      latent representations, dimensionality expansion
-      and compression.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Neural Manifold Geometry</summary>
-      <p>Neural manifolds, differential and Riemannian geometry,
-      curvature, geodesics and manifold alignment.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Topology of Neural Activity</summary>
-      <p>Homology, cohomology, Betti numbers,
-      persistent homology and cohomology,
-      ring and torus topology.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Representational Similarity</summary>
-      <p>RSA, representational distances,
-      CCA-based alignment, cross-condition generalization
-      and invariance.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Geometry of Neural Computation</summary>
-      <p>Coding and null spaces, orthogonality,
-      rotational dynamics, manifold capacity,
-      untangling and linear separability.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>High-Dimensional Geometry</summary>
-      <p>Random projections, random matrix theory,
-      concentration of measure and geometric
-      classification theory.</p>
-    </details>
-
+    <p class="cn-question">How is information structured and organized in neural population activity?</p>
+    <div class="cn-topics">
+      <details>
+        <summary>Neural Population Representations</summary>
+        <p>Population state spaces, mixed selectivity, distributed representations and neural trajectories.</p>
+      </details>
+      <details>
+        <summary>Representational Dimensionality</summary>
+        <p>Intrinsic and effective dimensionality, latent representations, dimensionality expansion and compression.</p>
+      </details>
+      <details>
+        <summary>Neural Manifold Geometry</summary>
+        <p>Neural manifolds, differential and Riemannian geometry, curvature, geodesics and manifold alignment.</p>
+      </details>
+      <details>
+        <summary>Topology of Neural Activity</summary>
+        <p>Homology, cohomology, Betti numbers, persistent homology and cohomology, ring and torus topology.</p>
+      </details>
+      <details>
+        <summary>Representational Similarity</summary>
+        <p>RSA, representational distances, CCA-based alignment, cross-condition generalization and invariance.</p>
+      </details>
+      <details>
+        <summary>Geometry of Neural Computation</summary>
+        <p>Coding and null spaces, orthogonality, rotational dynamics, manifold capacity, untangling and linear separability.</p>
+      </details>
+      <details>
+        <summary>High-Dimensional Geometry</summary>
+        <p>Random projections, random matrix theory, concentration of measure and geometric classification theory.</p>
+      </details>
+    </div>
   </div>
 
-  <!-- UMBRELLA 3 -->
-  <div class="neuro-panel" id="panel-coding"
-       role="tabpanel" aria-labelledby="tab-coding" hidden>
-
+  <div class="cn-panel" id="coding" role="tabpanel" aria-labelledby="tab-coding" hidden>
     <h3>Neural Coding and Probabilistic Inference</h3>
-    <p class="neuro-panel-description">
-      How do neural systems encode, decode and use
-      information under uncertainty?
-    </p>
-
-    <details class="neuro-topic">
-      <summary>Neural Coding Principles</summary>
-      <p>Rate, temporal, population, sparse and distributed
-      coding; tuning curves and receptive fields.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Neural Encoding Models</summary>
-      <p>LN/LNP models, GLMs, Poisson and point-process
-      encoding, spike-history models.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Neural Decoding</summary>
-      <p>Bayesian, maximum-likelihood, MAP,
-      linear and population decoding.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Information Theory</summary>
-      <p>Entropy, mutual information, Fisher information,
-      Cramér–Rao bounds and efficient coding.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Bayesian and Probabilistic Inference</summary>
-      <p>Bayesian estimation, graphical models,
-      variational inference, sampling and predictive coding.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Probabilistic Neural Representations</summary>
-      <p>Probabilistic population codes (PPCs),
-      distributed distributional codes (DDCs),
-      sampling-based codes, uncertainty and
-      posterior representations.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Sequential Inference and Decision-Making</summary>
-      <p>HMMs, Kalman and particle filters,
-      drift-diffusion models, evidence accumulation
-      and POMDPs.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Normative Neural Computation</summary>
-      <p>Efficient coding, information bottleneck,
-      optimal estimation, Bayesian decision theory
-      and active inference.</p>
-    </details>
-
+    <p class="cn-question">How do neural systems encode, decode and use information under uncertainty?</p>
+    <div class="cn-topics">
+      <details>
+        <summary>Neural Coding Principles</summary>
+        <p>Rate, temporal, population, sparse and distributed coding; tuning curves and receptive fields.</p>
+      </details>
+      <details>
+        <summary>Neural Encoding Models</summary>
+        <p>LN/LNP models, GLMs, Poisson and point-process encoding, spike-history models.</p>
+      </details>
+      <details>
+        <summary>Neural Decoding</summary>
+        <p>Bayesian, maximum-likelihood, MAP, linear and population decoding.</p>
+      </details>
+      <details>
+        <summary>Information Theory</summary>
+        <p>Entropy, mutual information, Fisher information, Cramér-Rao bounds and efficient coding.</p>
+      </details>
+      <details>
+        <summary>Bayesian and Probabilistic Inference</summary>
+        <p>Bayesian estimation, graphical models, variational inference, sampling and predictive coding.</p>
+      </details>
+      <details>
+        <summary>Probabilistic Neural Representations</summary>
+        <p>Probabilistic population codes (PPCs), distributed distributional codes (DDCs), sampling-based codes, uncertainty and posterior representations.</p>
+      </details>
+      <details>
+        <summary>Sequential Inference and Decision-Making</summary>
+        <p>HMMs, Kalman and particle filters, drift-diffusion models, evidence accumulation and POMDPs.</p>
+      </details>
+      <details>
+        <summary>Normative Neural Computation</summary>
+        <p>Efficient coding, information bottleneck, optimal estimation, Bayesian decision theory and active inference.</p>
+      </details>
+    </div>
   </div>
 
-  <!-- UMBRELLA 4 -->
-  <div class="neuro-panel" id="panel-methods"
-       role="tabpanel" aria-labelledby="tab-methods" hidden>
-
+  <div class="cn-panel" id="methods" role="tabpanel" aria-labelledby="tab-methods" hidden>
     <h3>Neural Data Analysis and Machine Learning Methods</h3>
-    <p class="neuro-panel-description">
-      Mathematical, statistical and computational tools
-      for analyzing, modeling and predicting neural activity.
-    </p>
-
-    <details class="neuro-topic">
-      <summary>Probability and Statistical Methods</summary>
-      <p>Probability distributions, MLE/MAP,
-      hypothesis testing, bootstrap, permutation tests
-      and cross-validation.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Spike-Train and Neural Data Analysis</summary>
-      <p>PSTHs, firing rates, spike-count statistics,
-      Fano factor, correlations and spike sorting.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Dimensionality Reduction</summary>
-      <p>PCA/SVD, FA/GPFA, ICA, LDA, CCA,
-      dPCA, jPCA, t-SNE and UMAP.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Statistical Machine Learning</summary>
-      <p>Regression, GLMs, SVMs, random forests,
-      Gaussian processes, clustering and classifiers.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Deep Learning Methods</summary>
-      <p>Feedforward networks, CNNs, RNNs, transformers,
-      autoencoders and generative models.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Neural Signal Processing</summary>
-      <p>Fourier and wavelet analysis, filtering,
-      spectral analysis, EEG, LFP, MEG
-      and calcium imaging.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Time-Series and Latent-State Modeling</summary>
-      <p>State-space models, HMMs, Kalman filters,
-      latent dynamics and system identification.</p>
-    </details>
-
-    <details class="neuro-topic">
-      <summary>Optimization and Scientific Computing</summary>
-      <p>Gradient methods, backpropagation,
-      regularization, numerical methods,
-      Python/MATLAB and reproducibility.</p>
-    </details>
-
+    <p class="cn-question">Mathematical, statistical and computational tools for analyzing, modeling and predicting neural activity.</p>
+    <div class="cn-topics">
+      <details>
+        <summary>Probability and Statistical Methods</summary>
+        <p>Probability distributions, MLE/MAP, hypothesis testing, bootstrap, permutation tests and cross-validation.</p>
+      </details>
+      <details>
+        <summary>Spike-Train and Neural Data Analysis</summary>
+        <p>PSTHs, firing rates, spike-count statistics, Fano factor, correlations and spike sorting.</p>
+      </details>
+      <details>
+        <summary>Dimensionality Reduction</summary>
+        <p>PCA/SVD, FA/GPFA, ICA, LDA, CCA, dPCA, jPCA, t-SNE and UMAP.</p>
+      </details>
+      <details>
+        <summary>Statistical Machine Learning</summary>
+        <p>Regression, GLMs, SVMs, random forests, Gaussian processes, clustering and classifiers.</p>
+      </details>
+      <details>
+        <summary>Deep Learning Methods</summary>
+        <p>Feedforward networks, CNNs, RNNs, transformers, autoencoders and generative models.</p>
+      </details>
+      <details>
+        <summary>Neural Signal Processing</summary>
+        <p>Fourier and wavelet analysis, filtering, spectral analysis, EEG, LFP, MEG and calcium imaging.</p>
+      </details>
+      <details>
+        <summary>Time-Series and Latent-State Modeling</summary>
+        <p>State-space models, HMMs, Kalman filters, latent dynamics and system identification.</p>
+      </details>
+      <details>
+        <summary>Optimization and Scientific Computing</summary>
+        <p>Gradient methods, backpropagation, regularization, numerical methods, Python/MATLAB and reproducibility.</p>
+      </details>
+    </div>
   </div>
 
-  <p class="neuro-framework-note">
-    A flexible learning framework for theoretical and
-    computational neuroscience. Topics may overlap across areas.
-  </p>
-
+  <p class="cn-note">A flexible learning framework for theoretical and computational neuroscience. Topics may overlap across areas.</p>
 </section>
 
-<!-- =====================================================
-     STYLES
-====================================================== -->
 
-<style>
-/* Independent dark-themed learning framework */
-.neuro-framework {
-  margin: 3rem 0;
-  padding: clamp(22px, 3.5vw, 48px);
-  border: 1px solid #263241;
-  border-radius: 22px;
-  background: #090f19;
-  color: #eaf0f7;
-  font-family: inherit;
-  color-scheme: dark;
-}
-.neuro-framework-heading { margin-bottom: 24px; }
-.neuro-framework-eyebrow {
-  margin: 0 0 7px; color: #8ea3b8; font-size: .76rem;
-  font-weight: 700; letter-spacing: .14em;
-}
-.neuro-framework-heading h2 {
-  margin: 0 0 10px; color: #f5f8fc; font-size: clamp(1.5rem, 3vw, 2rem);
-}
-.neuro-framework-heading > p:last-child {
-  margin: 0; color: #a5b1c0; font-size: .95rem; line-height: 1.65;
-}
-/* Compact horizontal pill tabs, matching the teaching portfolio */
-.neuro-framework .neuro-umbrella-tabs {
-  display: flex; flex-wrap: wrap; gap: 9px;
-  margin: 0 0 26px; padding: 0;
-}
-.neuro-framework .neuro-tab {
-  display: inline-flex; flex: 0 1 auto; align-items: center;
-  justify-content: center; width: auto; min-height: 43px;
-  margin: 0; padding: 10px 17px;
-  border: 1px solid #344153; border-radius: 999px;
-  background: #111a27; color: #b7c4d3;
-  font-family: inherit; font-size: .86rem; font-weight: 500; line-height: 1.35; text-align: center;
-  cursor: pointer; box-shadow: none;
-  transition: background .18s ease, border-color .18s ease, color .18s ease;
-}
-.neuro-framework .neuro-tab:hover {
-  background: #192738; color: #fff; border-color: #278fa3;
-  transform: none;
-}
-.neuro-framework .neuro-tab.active,
-.neuro-framework .neuro-tab[aria-selected="true"] {
-  background: #118b9e; border-color: #118b9e;
-  color: #fff; box-shadow: none;
-}
-.neuro-framework .neuro-tab:focus-visible,
-.neuro-framework .neuro-topic summary:focus-visible {
-  outline: 2px solid #4fd4e5; outline-offset: 3px;
-}
-/* Keep the learning panels independent of resource hub panels */
-.neuro-framework .neuro-panel {
-  display: none; padding: clamp(16px, 2.2vw, 28px);
-  border: 1px solid #273443; border-radius: 16px;
-  background: #0d1520; color: #eaf0f7;
-}
-.neuro-framework .neuro-panel.active:not([hidden]) { display: block; }
-.neuro-framework .neuro-panel[hidden] { display: none !important; }
-.neuro-framework .neuro-panel h3 {
-  margin: 0 0 9px; color: #f4f7fb;
-  font-size: clamp(1.08rem, 2vw, 1.35rem);
-}
-.neuro-framework .neuro-panel-description {
-  margin: 0 0 22px; color: #aab6c6;
-  opacity: 1; font-size: .92rem; line-height: 1.65;
-}
-.neuro-framework .neuro-topic {
-  margin: 0 0 9px; overflow: hidden;
-  border: 1px solid #293849; border-radius: 10px;
-  background: #111b28; color: #e8eef7;
-}
-.neuro-framework .neuro-topic summary {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 12px; padding: 14px 17px; list-style: none;
-  cursor: pointer; color: #eaf0f7;
-  font-size: .92rem; font-weight: 600; line-height: 1.5;
-}
-.neuro-framework .neuro-topic summary::-webkit-details-marker { display: none; }
-.neuro-framework .neuro-topic summary::after {
-  content: "+"; color: #52c7d8; font-size: 1.25rem;
-  font-weight: 400; flex-shrink: 0;
-}
-.neuro-framework .neuro-topic[open] summary::after { content: "−"; }
-.neuro-framework .neuro-topic summary:hover { background: #182637; }
-.neuro-framework .neuro-topic[open] { border-color: #258da2; }
-.neuro-framework .neuro-topic p {
-  margin: 0; padding: 0 17px 16px; color: #b6c3d2;
-  opacity: 1; font-size: .9rem; line-height: 1.7;
-}
-.neuro-framework .neuro-framework-note {
-  margin: 18px 0 0; color: #92a1b3;
-  opacity: 1; font-size: .8rem; font-style: italic;
-}
-@media (max-width: 640px) {
-  .neuro-framework .neuro-umbrella-tabs { gap: 8px; }
-  .neuro-framework .neuro-tab { padding: 9px 13px; font-size: .8rem; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .neuro-framework .neuro-tab { transition: none; }
-}
-</style>
+<!-- ================= RESOURCE HUB ================= -->
 
-<!-- =====================================================
-     TAB FUNCTIONALITY
-====================================================== -->
+<section class="cn-section" id="resource-hub" data-tabs>
+  <p class="cn-eyebrow">LEARNING &amp; RESEARCH</p>
+  <h2>🧠 Computational Neuroscience Resource Hub</h2>
 
-<script>
-(function () {
-  function initializeNeuroFramework() {
-    const framework = document.getElementById("learning-framework");
-    if (!framework) return;
-
-    const tabs = Array.from(
-      framework.querySelectorAll("[data-neuro-tab]")
-    );
-
-    const panels = Array.from(
-      framework.querySelectorAll('[role="tabpanel"]')
-    );
-
-    function activateTab(tab, moveFocus) {
-      const targetId = "panel-" + tab.dataset.neuroTab;
-
-      tabs.forEach(function (item) {
-        const selected = item === tab;
-        item.classList.toggle("active", selected);
-        item.setAttribute("aria-selected", String(selected));
-        item.tabIndex = selected ? 0 : -1;
-      });
-
-      panels.forEach(function (panel) {
-        const selected = panel.id === targetId;
-        panel.hidden = !selected;
-        panel.classList.toggle("active", selected);
-      });
-
-      if (moveFocus) tab.focus();
-    }
-
-    tabs.forEach(function (tab, index) {
-      tab.addEventListener("click", function () {
-        activateTab(tab, false);
-      });
-
-      tab.addEventListener("keydown", function (event) {
-        let nextIndex;
-
-        if (event.key === "ArrowRight") {
-          nextIndex = (index + 1) % tabs.length;
-        } else if (event.key === "ArrowLeft") {
-          nextIndex = (index - 1 + tabs.length) % tabs.length;
-        } else if (event.key === "Home") {
-          nextIndex = 0;
-        } else if (event.key === "End") {
-          nextIndex = tabs.length - 1;
-        } else {
-          return;
-        }
-
-        event.preventDefault();
-        activateTab(tabs[nextIndex], true);
-      });
-    });
-
-    if (tabs.length) activateTab(tabs[0], false);
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener(
-      "DOMContentLoaded",
-      initializeNeuroFramework
-    );
-  } else {
-    initializeNeuroFramework();
-  }
-})();
-</script>
-
-
-
-
-
-
-
-
-
-
-<!-- =========================================================
-     COMPUTATIONAL NEUROSCIENCE RESOURCE HUB
-========================================================= -->
-
-<section class="neuro-resources">
-
-  <div class="resource-heading">
-    <p class="resource-eyebrow">LEARNING &amp; RESEARCH</p>
-    <h2>🧠 Computational Neuroscience Resource Hub</h2>
+  <div class="cn-tabs" role="tablist" aria-label="Research resources">
+    <button type="button" class="cn-tab" role="tab" id="tab-learning" aria-controls="learning" aria-selected="true">📘 Learning</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-books" aria-controls="books" aria-selected="false" tabindex="-1">📝 Books</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-institutes" aria-controls="institutes" aria-selected="false" tabindex="-1">🏛 Institutes</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-conferences" aria-controls="conferences" aria-selected="false" tabindex="-1">🎤 Conferences</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-people" aria-controls="people" aria-selected="false" tabindex="-1">🧠 People</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-ai-people" aria-controls="ai-people" aria-selected="false" tabindex="-1">🤖 People in AI</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-tools" aria-controls="tools" aria-selected="false" tabindex="-1">💻 Tools</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-datasets" aria-controls="datasets" aria-selected="false" tabindex="-1">📊 Data</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-media" aria-controls="media" aria-selected="false" tabindex="-1">🎧 Media</button>
+    <button type="button" class="cn-tab" role="tab" id="tab-more-resources" aria-controls="more-resources" aria-selected="false" tabindex="-1">🔗 More</button>
   </div>
 
 
-<!-- =====================================================
-     TAB BUTTONS
-====================================================== -->
-
-<div class="neuro-tabs" role="tablist" aria-label="Research resources">
-
-  <button type="button" class="resource-tab active" data-tab="learning" role="tab" id="resource-tab-learning" aria-controls="learning" aria-selected="true">
-    📘 Learning
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="books" role="tab" id="resource-tab-books" aria-controls="books" aria-selected="false" tabindex="-1">
-    📝 Books
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="institutes" role="tab" id="resource-tab-institutes" aria-controls="institutes" aria-selected="false" tabindex="-1">
-    🏛 Institutes
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="conferences" role="tab" id="resource-tab-conferences" aria-controls="conferences" aria-selected="false" tabindex="-1">
-    🎤 Conferences
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="people" role="tab" id="resource-tab-people" aria-controls="people" aria-selected="false" tabindex="-1">
-    🧠 People
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="ai-people" role="tab" id="resource-tab-ai-people" aria-controls="ai-people" aria-selected="false" tabindex="-1">
-    🤖 People in AI
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="tools" role="tab" id="resource-tab-tools" aria-controls="tools" aria-selected="false" tabindex="-1">
-    💻 Tools
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="datasets" role="tab" id="resource-tab-datasets" aria-controls="datasets" aria-selected="false" tabindex="-1">
-    📊 Data
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="media" role="tab" id="resource-tab-media" aria-controls="media" aria-selected="false" tabindex="-1">
-    🎧 Media
-  </button>
-
-  <button type="button" class="resource-tab" data-tab="more-resources" role="tab" id="resource-tab-more-resources" aria-controls="more-resources" aria-selected="false" tabindex="-1">
-    🔗 More
-  </button>
-
-</div>
-
-
-<!-- =====================================================
-     LEARNING
-====================================================== -->
-
-<div class="resource-panel active" id="learning" role="tabpanel" aria-labelledby="resource-tab-learning">
-
-  <h3>Courses &amp; Learning Resources</h3>
-
-  <div class="resource-grid">
-
-    <a class="resource-card"
-       href="https://compneuro.neuromatch.io/tutorials/intro.html"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">📘</span>
-
-      <div>
-        <strong>Neuromatch Computational Neuroscience</strong>
-        <p>
-          Tutorials, prerequisite material and computational neuroscience
-          course videos.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://neural-reckoning.org/comp-neuro-resources.html"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🎓</span>
-
-      <div>
-        <strong>Dan Goodman's (Neural Reckoning) Resources</strong>
-        <p>
-          Collection of resources and links for computational neuroscience.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://lcnwww.epfl.ch/gerstner/NeuronalDynamics-MOOCall.html"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🎓</span>
-
-      <div>
-        <strong>EPFL (Gerstner) Neuronal Dynamics Course</strong>
-        <p>
-          Full computational neuroscience course from the
-          Laboratory of Computational Neuroscience.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://www.cambridge.org/core/books/handson-network-machine-learning-with-python/9735741A096973A9C963E930BBAF5368"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🐍</span>
-
-      <div>
-        <strong>Network Machine Learning with Python</strong>
-        <p>
-          Networks, machine learning and Python.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://kordinglab.com/resources/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🤖</span>
-
-      <div>
-        <strong>Kording Lab (Penn) Resources</strong>
-        <p>
-          Collection of resources and links for computational neuroscience.
-        </p>
-      </div>
-
-    </a>
-
-  </div>
-
-</div>
-
-
-<!-- =====================================================
-     BOOKS
-====================================================== -->
-
-<div class="resource-panel" id="books" role="tabpanel" aria-labelledby="resource-tab-books" hidden>
-
-  <h3>Textbooks</h3>
-
-  <div class="resource-grid">
-
-    <a class="resource-card"
-       href="https://mitpress.mit.edu/9780262541855/theoretical-neuroscience/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🧠</span>
-
-      <div>
-        <strong>Theoretical Neuroscience</strong>
-        <p>
-          Peter Dayan &amp; L. F. Abbott — neural coding, biophysics,
-          networks, learning and plasticity.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://neuronaldynamics.epfl.ch/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">⚡</span>
-
-      <div>
-        <strong>Neuronal Dynamics</strong>
-        <p>
-          Gerstner, Kistler, Naud &amp; Paninski — neurons, networks,
-          neural coding and dynamics.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://www.routledge.com/Theoretical-Neuroscience-Understanding-Cognition/Wang/p/book/9781032604817"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🧩</span>
-
-      <div>
-        <strong>Theoretical Neuroscience: Understanding Cognition</strong>
-        <p>
-          Xiao-Jing Wang — neural circuits, dynamical systems,
-          cognition and decision making.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://mitpress.mit.edu/9780262548083/modeling-neural-circuits-made-simple-with-python/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🐍</span>
-
-      <div>
-        <strong>Modeling Neural Circuits Made Simple with Python</strong>
-        <p>
-          Robert Rosenbaum — mathematical and computational modeling
-          of neurons and neural circuits.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://mitpress.mit.edu/9780262013277/dynamical-systems-in-neuroscience/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">📈</span>
-
-      <div>
-        <strong>Dynamical Systems in Neuroscience</strong>
-        <p>
-          Eugene Izhikevich — nonlinear dynamics, excitability,
-          bifurcations and neuronal models.
-        </p>
-      </div>
-
-    </a>
-
-
-    <a class="resource-card"
-       href="https://mitpress.mit.edu/9780262681087/spikes/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">📊</span>
-
-      <div>
-        <strong>Spikes</strong>
-        <p>
-          Rieke, Warland, de Ruyter van Steveninck &amp; Bialek —
-          neural coding and information in spike trains.
-        </p>
-      </div>
-
-    </a>
-    <a class="resource-card"
-       href="https://fbullo.github.io/lnd/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <span class="resource-icon">🐍</span>
-
-      <div>
-        <strong>Neural Dynamics</strong>
-        <p>
-          Lectures by Francesco Bullo
-        </p>
-      </div>
-
-    </a>
-
-  </div>
-
-</div>
-
-  
-<!-- =====================================================
-     INSTITUTES
-====================================================== -->
-
-<div class="resource-panel" id="institutes" role="tabpanel" aria-labelledby="resource-tab-institutes" hidden>
-  <h3>Leading Institutes</h3>
-
-  <div class="resource-grid">
-
-    <a class="resource-card"
-       href="https://mcgovern.mit.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🏛️</span>
-      <div>
-        <strong>MIT McGovern Institute</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://pni.princeton.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎓</span>
-      <div>
-        <strong>Princeton Neuroscience Institute</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.ucl.ac.uk/life-sciences/gatsby"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🧠</span>
-      <div>
-        <strong>Gatsby Computational Neuroscience Unit - UCL</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://alleninstitute.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🔬</span>
-      <div>
-        <strong>Allen Institute</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.janelia.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🧬</span>
-      <div>
-        <strong>Janelia Research Campus</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://ctn.zuckermaninstitute.columbia.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">📐</span>
-      <div>
-        <strong>Columbia Center for Theoretical Neuroscience</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://cbs.fas.harvard.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">💡</span>
-      <div>
-        <strong>Center for Brain Science - Harvard University</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.kitp.ucsb.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">⚛️</span>
-      <div>
-        <strong>Kavli Institute for Theoretical Physics - UC Santa Barbara</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://bsi-ni.brain.riken.jp/dbtools"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">📊</span>
-      <div>
-        <strong>Laboratory for Mathematical Neuroscience - RIKEN (Historical)</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://roboti.us/lab/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🦾</span>
-      <div>
-        <strong>Movement Control Laboratory - UC San Diego (Historical)</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://redwood.berkeley.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🌲</span>
-      <div>
-        <strong>Redwood Center for Theoretical Neuroscience - UC Berkeley</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://sccn.ucsd.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">〰️</span>
-      <div>
-        <strong>Swartz Center for Computational Neuroscience - UC San Diego</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://inc.ucsd.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🔗</span>
-      <div>
-        <strong>Institute for Neural Computation - UC San Diego</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.simonsfoundation.org/flatiron/computational-neuroscience/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🧮</span>
-      <div>
-        <strong>Flatiron Institute - Center for Computational Neuroscience</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://seunglab.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🕸️</span>
-      <div>
-        <strong>Seung Lab - Princeton University</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://fietelab.mit.edu/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🧭</span>
-      <div>
-        <strong>Fiete Lab - MIT</strong>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://compneuroweb.com/labs.html"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🌐</span>
-      <div>
-        <strong>Computational Neuroscience on the Web - Laboratory Directory</strong>
-      </div>
-    </a>
-    <a class="resource-card"
-       href="https://www.nitmb.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🔢</span>
-      <div>
-        <strong>NITMB - National Institute for Theory and Mathematics in Biology</strong>
-      </div>
-    </a>
-  </div>
-</div>
-
-
-
-  <!-- =====================================================
-       CONFERENCES
-  ====================================================== -->
-
-
-<div class="resource-panel" id="conferences" role="tabpanel"
-     aria-labelledby="resource-tab-conferences" hidden>
-
-  <h3>Major Conferences</h3>
-
-  <div class="resource-grid">
-
-    <a class="resource-card"
-       href="https://www.cosyne.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎤</span>
-      <div>
-        <strong>COSYNE</strong>
-        <p>Computational and Systems Neuroscience.</p>
-        <small>COSYNE, Inc.</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.cnsorg.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎤</span>
-      <div>
-        <strong>CNS</strong>
-        <p>Annual Computational Neuroscience Meeting.</p>
-        <small>Organization for Computational Neurosciences (OCNS)</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://ccneuro.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎤</span>
-      <div>
-        <strong>CCN</strong>
-        <p>Cognitive Computational Neuroscience.</p>
-        <small>International CCN Community</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://icmns.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">📐</span>
-      <div>
-        <strong>ICMNS</strong>
-        <p>International Conference on Mathematical Neuroscience.</p>
-        <small>Founded through Inria, France</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://bernstein-network.de/en/bernstein-conference/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎤</span>
-      <div>
-        <strong>Bernstein Conference</strong>
-        <p>Computational and Theoretical Neuroscience.</p>
-        <small>Bernstein Network, Germany</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.sfn.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🧠</span>
-      <div>
-        <strong>SfN – Neuroscience</strong>
-        <p>Annual international neuroscience meeting.</p>
-        <small>Society for Neuroscience, USA</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://www.lakeconferences.org/"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">🎤</span>
-      <div>
-        <strong>Lake Conference</strong>
-        <p>Neural Coding and Dynamics.</p>
-        <small>Allen Institute &amp; Circuit Neuroscience Basel</small>
-      </div>
-    </a>
-
-    <a class="resource-card"
-       href="https://smb.org/Annual-SMB-Meetings"
-       target="_blank" rel="noopener noreferrer">
-      <span class="resource-icon">📐</span>
-      <div>
-        <strong>SMB Annual Meeting</strong>
-        <p>Mathematical Biology and Neuroscience.</p>
-        <small>Society for Mathematical Biology</small>
-      </div>
-    </a>
-
-    <div class="resource-card">
-      <span class="resource-icon">🤖</span>
-      <div>
-        <strong>AI &amp; Machine Learning Conferences</strong>
-        <p>NeuroAI, neural networks and representation learning.</p>
-        <small>
-          <a href="https://neurips.cc/"
-             target="_blank" rel="noopener noreferrer">NeurIPS</a>
-          &middot;
-          <a href="https://icml.cc/"
-             target="_blank" rel="noopener noreferrer">ICML</a>
-          &middot;
-          <a href="https://iclr.cc/"
-             target="_blank" rel="noopener noreferrer">ICLR</a>
-        </small>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-
-
-
-  <!-- =====================================================
-       PEOPLE
-  ====================================================== -->
-<div class="resource-panel" id="people" role="tabpanel" aria-labelledby="resource-tab-people" hidden>
-  <h3>Computational Neuroscientists</h3>
-  <div class="people-list">
-    <div class="person">
-      <a href="https://www.salk.edu/scientist/terrence-sejnowski/"
-         target="_blank" rel="noopener noreferrer"><strong>Terrence Sejnowski</strong></a>
-      <span>Salk Institute / UC San Diego </span>
-      <small>
-        Neural computation • Neural networks • Learning and memory •
-        Computational neuroscience • Brain-inspired AI
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.epfl.ch/labs/lcn/"
-         target="_blank" rel="noopener noreferrer"><strong>Wulfram Gerstner</strong></a>
-      <span>EPFL Switzerland</span>
-      <small>
-        Spiking neuron models • Synaptic plasticity • Learning rules •
-        Neural dynamics • Computational neuroscience
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.simonsfoundation.org/people/larry-abbott/"
-         target="_blank" rel="noopener noreferrer"><strong>Larry Abbott</strong></a>
-      <span>Columbia University </span>
-      <small>
-        Neural circuits • Population coding • Neural dynamics •
-        Theoretical neuroscience • Learning
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://profiles.stanford.edu/surya-ganguli"
-         target="_blank" rel="noopener noreferrer"><strong>Surya Ganguli</strong></a>
-      <span>Stanford University </span>
-      <small>
-        Neural networks • Deep learning theory • Neural population geometry •
-        High-dimensional data • Theoretical neuroscience
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://med.stanford.edu/profiles/scott-linderman"
-         target="_blank" rel="noopener noreferrer"><strong>Scott Linderman</strong></a>
-      <span>Stanford University </span>
-      <small>
-        Statistical neuroscience • Machine learning • Neural data analysis •
-        Latent dynamical systems • Bayesian modeling
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.stat.columbia.edu/~cunningham/"
-         target="_blank" rel="noopener noreferrer"><strong>John Cunningham</strong></a>
-      <span>Columbia University </span>
-      <small>
-        Computational neuroscience • Machine learning • Neural data analysis •
-        Dimensionality reduction • Neural population activity
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.gatsby.ucl.ac.uk/~pel/"
-         target="_blank" rel="noopener noreferrer"><strong>Peter Latham</strong></a>
-      <span>Gatsby, UCL </span>
-      <small>
-        Theoretical neuroscience • Neural coding • Neural computation •
-        Probabilistic inference • Network dynamics
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.gatsby.ucl.ac.uk/~maneesh"
-         target="_blank" rel="noopener noreferrer"><strong>Maneesh Sahani</strong></a>
-      <span>Gatsby, UCL</span>
-      <small>
-        Machine learning • Neural coding • Statistical neuroscience •
-        Sensory processing • Neural data analysis
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://profiles.imperial.ac.uk/c.clopath"
-         target="_blank" rel="noopener noreferrer"><strong>Claudia Clopath</strong></a>
-      <span>Imperial College London </span>
-      <small>
-        Synaptic plasticity • Learning and memory • Neural circuits •
-        Network dynamics • Computational neuroscience
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://psychology.princeton.edu/person/jonathan-pillow"
-         target="_blank" rel="noopener noreferrer"><strong>Jonathan Pillow</strong></a>
-      <span>Princeton </span>
-      <small>
-        Computational neuroscience • Neural coding • Statistical modeling •
-        Bayesian inference • Neural data analysis
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.buzsakilab.com/"
-         target="_blank" rel="noopener noreferrer"><strong>György Buzsáki</strong></a>
-      <span>NYU Grossman School of Medicine NY</span>
-      <small>
-        Neural oscillations • Hippocampus • Memory • Neural circuits •
-        Population dynamics
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://www.fil.ion.ucl.ac.uk/~karl/"
-         target="_blank" rel="noopener noreferrer"><strong>Karl Friston</strong></a>
-      <span>UCL</span>
-      <small>
-        Computational neuroscience • Predictive coding • Free-energy principle •
-        Active inference • Neuroimaging
-      </small>
-    </div>
-    <div class="person">
-      <a href="https://neural-reckoning.org/dan_goodman.html"
-         target="_blank" rel="noopener noreferrer"><strong>Dan Goodman</strong></a>
-      <span>Imperial College London (Neuromatch)</span>
-      <small>
-        Computational neuroscience • Auditory neuroscience • Neural coding •
-        Spiking neural networks • Neuromatch
-      </small>
-    </div>
-  </div>
-</div>
-
-<!-- =====================================================
-     PEOPLE IN AI
-     Interactive map. To edit it, change the lists marked
-     "EDIT HERE" in the PEOPLE IN AI script near the end
-     of this file.
-====================================================== -->
-
-<div class="resource-panel" id="ai-people" role="tabpanel" aria-labelledby="resource-tab-ai-people" hidden>
-  <h3>The People of Modern AI, and How They Connect</h3>
-  <p class="aimap-intro">
-    John Hopfield and Geoffrey Hinton pioneered neural networks; Andrew Barto and
-    Richard Sutton pioneered reinforcement learning. Their students and colleagues
-    lead to OpenAI, Anthropic and Google DeepMind. Select a box to see its
-    connections, or a name to open that person's page.
-  </p>
-
-  <div class="aimap" id="aimap">
-    <div class="aimap-bar">
-      <div class="aimap-group" role="group" aria-label="View">
-        <button type="button" data-aimap-view="map" aria-pressed="true">Map</button>
-        <button type="button" data-aimap-view="list" aria-pressed="false">Full details</button>
-      </div>
-      <div class="aimap-group aimap-zoom" role="group" aria-label="Map zoom">
-        <button type="button" data-aimap-zoom="out" aria-label="Zoom out">&minus;</button>
-        <button type="button" data-aimap-zoom="fit">Fit</button>
-        <button type="button" data-aimap-zoom="in" aria-label="Zoom in">+</button>
-        <button type="button" data-aimap-zoom="full">Full screen</button>
-      </div>
-    </div>
-
-    <ul class="aimap-key" aria-label="Color key"></ul>
-
-    <div class="aimap-mapview">
-      <div class="aimap-viewport" tabindex="0" role="region" aria-label="Map of people in AI. Scroll or drag to move around.">
-        <div class="aimap-sizer"><div class="aimap-stage"></div></div>
-      </div>
-      <div class="aimap-detail" aria-live="polite"></div>
-    </div>
-
-    <div class="aimap-list" hidden></div>
-
-    <div class="aimap-notes"></div>
-    <p class="aimap-foot"></p>
-    <noscript><p>This map needs JavaScript to be shown.</p></noscript>
-  </div>
-</div>
-
-  <!-- =====================================================
-       TOOLS
-  ====================================================== -->
-
-  <div class="resource-panel" id="tools" role="tabpanel" aria-labelledby="resource-tab-tools" hidden>
-    <h3>Simulation &amp; Computational Tools</h3>
-    <div class="resource-grid">
-      <a class="resource-card"
-         href="https://brian2.readthedocs.io/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">⚡</span>
+  <!-- COURSES & LEARNING RESOURCES -->
+
+  <div class="cn-panel" id="learning" role="tabpanel" aria-labelledby="tab-learning">
+    <h3>Courses &amp; Learning Resources</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📘</span>
         <div>
-          <strong>Brian2</strong>
+          <a class="cn-card-link" href="https://compneuro.neuromatch.io/tutorials/intro.html" target="_blank" rel="noopener noreferrer">Neuromatch Computational Neuroscience</a>
+          <p>Tutorials, prerequisite material and computational neuroscience course videos.</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎓</span>
+        <div>
+          <a class="cn-card-link" href="https://neural-reckoning.org/comp-neuro-resources.html" target="_blank" rel="noopener noreferrer">Dan Goodman's (Neural Reckoning) Resources</a>
+          <p>Collection of resources and links for computational neuroscience.</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎓</span>
+        <div>
+          <a class="cn-card-link" href="https://lcnwww.epfl.ch/gerstner/NeuronalDynamics-MOOCall.html" target="_blank" rel="noopener noreferrer">EPFL (Gerstner) Neuronal Dynamics Course</a>
+          <p>Full computational neuroscience course from the Laboratory of Computational Neuroscience.</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🐍</span>
+        <div>
+          <a class="cn-card-link" href="https://www.cambridge.org/core/books/handson-network-machine-learning-with-python/9735741A096973A9C963E930BBAF5368" target="_blank" rel="noopener noreferrer">Network Machine Learning with Python</a>
+          <p>Networks, machine learning and Python.</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🤖</span>
+        <div>
+          <a class="cn-card-link" href="https://kordinglab.com/resources/" target="_blank" rel="noopener noreferrer">Kording Lab (Penn) Resources</a>
+          <p>Collection of resources and links for computational neuroscience.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- TEXTBOOKS -->
+
+  <div class="cn-panel" id="books" role="tabpanel" aria-labelledby="tab-books" hidden>
+    <h3>Textbooks</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
+        <div>
+          <a class="cn-card-link" href="https://mitpress.mit.edu/9780262541855/theoretical-neuroscience/" target="_blank" rel="noopener noreferrer">Theoretical Neuroscience</a>
+          <p>Peter Dayan &amp; L. F. Abbott</p>
+          <small>Neural coding, biophysics, networks, learning and plasticity.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">⚡</span>
+        <div>
+          <a class="cn-card-link" href="https://neuronaldynamics.epfl.ch/" target="_blank" rel="noopener noreferrer">Neuronal Dynamics</a>
+          <p>Gerstner, Kistler, Naud &amp; Paninski</p>
+          <small>Neurons, networks, neural coding and dynamics.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧩</span>
+        <div>
+          <a class="cn-card-link" href="https://www.routledge.com/Theoretical-Neuroscience-Understanding-Cognition/Wang/p/book/9781032604817" target="_blank" rel="noopener noreferrer">Theoretical Neuroscience: Understanding Cognition</a>
+          <p>Xiao-Jing Wang</p>
+          <small>Neural circuits, dynamical systems, cognition and decision making.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🐍</span>
+        <div>
+          <a class="cn-card-link" href="https://mitpress.mit.edu/9780262548083/modeling-neural-circuits-made-simple-with-python/" target="_blank" rel="noopener noreferrer">Modeling Neural Circuits Made Simple with Python</a>
+          <p>Robert Rosenbaum</p>
+          <small>Mathematical and computational modeling of neurons and neural circuits.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📈</span>
+        <div>
+          <a class="cn-card-link" href="https://mitpress.mit.edu/9780262013277/dynamical-systems-in-neuroscience/" target="_blank" rel="noopener noreferrer">Dynamical Systems in Neuroscience</a>
+          <p>Eugene Izhikevich</p>
+          <small>Nonlinear dynamics, excitability, bifurcations and neuronal models.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📊</span>
+        <div>
+          <a class="cn-card-link" href="https://mitpress.mit.edu/9780262681087/spikes/" target="_blank" rel="noopener noreferrer">Spikes</a>
+          <p>Rieke, Warland, de Ruyter van Steveninck &amp; Bialek</p>
+          <small>Neural coding and information in spike trains.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🐍</span>
+        <div>
+          <a class="cn-card-link" href="https://fbullo.github.io/lnd/" target="_blank" rel="noopener noreferrer">Neural Dynamics</a>
+          <p>Lectures by Francesco Bullo</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- LEADING INSTITUTES -->
+
+  <div class="cn-panel" id="institutes" role="tabpanel" aria-labelledby="tab-institutes" hidden>
+    <h3>Leading Institutes</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🏛️</span>
+        <div>
+          <a class="cn-card-link" href="https://mcgovern.mit.edu/" target="_blank" rel="noopener noreferrer">MIT McGovern Institute</a>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎓</span>
+        <div>
+          <a class="cn-card-link" href="https://pni.princeton.edu/" target="_blank" rel="noopener noreferrer">Princeton Neuroscience Institute</a>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
+        <div>
+          <a class="cn-card-link" href="https://www.ucl.ac.uk/life-sciences/gatsby" target="_blank" rel="noopener noreferrer">Gatsby Computational Neuroscience Unit</a>
+          <p>UCL</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔬</span>
+        <div>
+          <a class="cn-card-link" href="https://alleninstitute.org/" target="_blank" rel="noopener noreferrer">Allen Institute</a>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧬</span>
+        <div>
+          <a class="cn-card-link" href="https://www.janelia.org/" target="_blank" rel="noopener noreferrer">Janelia Research Campus</a>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📐</span>
+        <div>
+          <a class="cn-card-link" href="https://ctn.zuckermaninstitute.columbia.edu/" target="_blank" rel="noopener noreferrer">Columbia Center for Theoretical Neuroscience</a>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">💡</span>
+        <div>
+          <a class="cn-card-link" href="https://cbs.fas.harvard.edu/" target="_blank" rel="noopener noreferrer">Center for Brain Science</a>
+          <p>Harvard University</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">⚛️</span>
+        <div>
+          <a class="cn-card-link" href="https://www.kitp.ucsb.edu/" target="_blank" rel="noopener noreferrer">Kavli Institute for Theoretical Physics</a>
+          <p>UC Santa Barbara</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📊</span>
+        <div>
+          <a class="cn-card-link" href="https://bsi-ni.brain.riken.jp/dbtools" target="_blank" rel="noopener noreferrer">Laboratory for Mathematical Neuroscience</a>
+          <p>RIKEN (Historical)</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🦾</span>
+        <div>
+          <a class="cn-card-link" href="https://roboti.us/lab/" target="_blank" rel="noopener noreferrer">Movement Control Laboratory</a>
+          <p>UC San Diego (Historical)</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🌲</span>
+        <div>
+          <a class="cn-card-link" href="https://redwood.berkeley.edu/" target="_blank" rel="noopener noreferrer">Redwood Center for Theoretical Neuroscience</a>
+          <p>UC Berkeley</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">〰️</span>
+        <div>
+          <a class="cn-card-link" href="https://sccn.ucsd.edu/" target="_blank" rel="noopener noreferrer">Swartz Center for Computational Neuroscience</a>
+          <p>UC San Diego</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔗</span>
+        <div>
+          <a class="cn-card-link" href="https://inc.ucsd.edu/" target="_blank" rel="noopener noreferrer">Institute for Neural Computation</a>
+          <p>UC San Diego</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧮</span>
+        <div>
+          <a class="cn-card-link" href="https://www.simonsfoundation.org/flatiron/computational-neuroscience/" target="_blank" rel="noopener noreferrer">Flatiron Institute</a>
+          <p>Center for Computational Neuroscience</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🕸️</span>
+        <div>
+          <a class="cn-card-link" href="https://seunglab.org/" target="_blank" rel="noopener noreferrer">Seung Lab</a>
+          <p>Princeton University</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧭</span>
+        <div>
+          <a class="cn-card-link" href="https://fietelab.mit.edu/" target="_blank" rel="noopener noreferrer">Fiete Lab</a>
+          <p>MIT</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🌐</span>
+        <div>
+          <a class="cn-card-link" href="https://compneuroweb.com/labs.html" target="_blank" rel="noopener noreferrer">Computational Neuroscience on the Web</a>
+          <p>Laboratory Directory</p>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔢</span>
+        <div>
+          <a class="cn-card-link" href="https://www.nitmb.org/" target="_blank" rel="noopener noreferrer">NITMB</a>
+          <p>National Institute for Theory and Mathematics in Biology</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- MAJOR CONFERENCES -->
+
+  <div class="cn-panel" id="conferences" role="tabpanel" aria-labelledby="tab-conferences" hidden>
+    <h3>Major Conferences</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎤</span>
+        <div>
+          <a class="cn-card-link" href="https://www.cosyne.org/" target="_blank" rel="noopener noreferrer">COSYNE</a>
+          <p>Computational and Systems Neuroscience.</p>
+          <small>COSYNE, Inc.</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎤</span>
+        <div>
+          <a class="cn-card-link" href="https://www.cnsorg.org/" target="_blank" rel="noopener noreferrer">CNS</a>
+          <p>Annual Computational Neuroscience Meeting.</p>
+          <small>Organization for Computational Neurosciences (OCNS)</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎤</span>
+        <div>
+          <a class="cn-card-link" href="https://ccneuro.org/" target="_blank" rel="noopener noreferrer">CCN</a>
+          <p>Cognitive Computational Neuroscience.</p>
+          <small>International CCN Community</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📐</span>
+        <div>
+          <a class="cn-card-link" href="https://icmns.org/" target="_blank" rel="noopener noreferrer">ICMNS</a>
+          <p>International Conference on Mathematical Neuroscience.</p>
+          <small>Founded through Inria, France</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎤</span>
+        <div>
+          <a class="cn-card-link" href="https://bernstein-network.de/en/bernstein-conference/" target="_blank" rel="noopener noreferrer">Bernstein Conference</a>
+          <p>Computational and Theoretical Neuroscience.</p>
+          <small>Bernstein Network, Germany</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
+        <div>
+          <a class="cn-card-link" href="https://www.sfn.org/" target="_blank" rel="noopener noreferrer">SfN: Neuroscience</a>
+          <p>Annual international neuroscience meeting.</p>
+          <small>Society for Neuroscience, USA</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎤</span>
+        <div>
+          <a class="cn-card-link" href="https://www.lakeconferences.org/" target="_blank" rel="noopener noreferrer">Lake Conference</a>
+          <p>Neural Coding and Dynamics.</p>
+          <small>Allen Institute &amp; Circuit Neuroscience Basel</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📐</span>
+        <div>
+          <a class="cn-card-link" href="https://smb.org/Annual-SMB-Meetings" target="_blank" rel="noopener noreferrer">SMB Annual Meeting</a>
+          <p>Mathematical Biology and Neuroscience.</p>
+          <small>Society for Mathematical Biology</small>
+        </div>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🤖</span>
+        <div>
+          <strong>AI &amp; Machine Learning Conferences</strong>
+          <p>NeuroAI, neural networks and representation learning.</p>
+          <small><a href="https://neurips.cc/" target="_blank" rel="noopener noreferrer">NeurIPS</a> &middot; <a href="https://icml.cc/" target="_blank" rel="noopener noreferrer">ICML</a> &middot; <a href="https://iclr.cc/" target="_blank" rel="noopener noreferrer">ICLR</a></small>
+        </div>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- COMPUTATIONAL NEUROSCIENTISTS -->
+
+  <div class="cn-panel" id="people" role="tabpanel" aria-labelledby="tab-people" hidden>
+    <h3>Computational Neuroscientists</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.salk.edu/scientist/terrence-sejnowski/" target="_blank" rel="noopener noreferrer">Terrence Sejnowski</a>
+          <p>Salk Institute / UC San Diego</p>
+          <ul class="cn-tags"><li>Neural computation</li><li>Neural networks</li><li>Learning and memory</li><li>Computational neuroscience</li><li>Brain-inspired AI</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.epfl.ch/labs/lcn/" target="_blank" rel="noopener noreferrer">Wulfram Gerstner</a>
+          <p>EPFL Switzerland</p>
+          <ul class="cn-tags"><li>Spiking neuron models</li><li>Synaptic plasticity</li><li>Learning rules</li><li>Neural dynamics</li><li>Computational neuroscience</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.simonsfoundation.org/people/larry-abbott/" target="_blank" rel="noopener noreferrer">Larry Abbott</a>
+          <p>Columbia University</p>
+          <ul class="cn-tags"><li>Neural circuits</li><li>Population coding</li><li>Neural dynamics</li><li>Theoretical neuroscience</li><li>Learning</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://profiles.stanford.edu/surya-ganguli" target="_blank" rel="noopener noreferrer">Surya Ganguli</a>
+          <p>Stanford University</p>
+          <ul class="cn-tags"><li>Neural networks</li><li>Deep learning theory</li><li>Neural population geometry</li><li>High-dimensional data</li><li>Theoretical neuroscience</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://med.stanford.edu/profiles/scott-linderman" target="_blank" rel="noopener noreferrer">Scott Linderman</a>
+          <p>Stanford University</p>
+          <ul class="cn-tags"><li>Statistical neuroscience</li><li>Machine learning</li><li>Neural data analysis</li><li>Latent dynamical systems</li><li>Bayesian modeling</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.stat.columbia.edu/~cunningham/" target="_blank" rel="noopener noreferrer">John Cunningham</a>
+          <p>Columbia University</p>
+          <ul class="cn-tags"><li>Computational neuroscience</li><li>Machine learning</li><li>Neural data analysis</li><li>Dimensionality reduction</li><li>Neural population activity</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.gatsby.ucl.ac.uk/~pel/" target="_blank" rel="noopener noreferrer">Peter Latham</a>
+          <p>Gatsby, UCL</p>
+          <ul class="cn-tags"><li>Theoretical neuroscience</li><li>Neural coding</li><li>Neural computation</li><li>Probabilistic inference</li><li>Network dynamics</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.gatsby.ucl.ac.uk/~maneesh" target="_blank" rel="noopener noreferrer">Maneesh Sahani</a>
+          <p>Gatsby, UCL</p>
+          <ul class="cn-tags"><li>Machine learning</li><li>Neural coding</li><li>Statistical neuroscience</li><li>Sensory processing</li><li>Neural data analysis</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://profiles.imperial.ac.uk/c.clopath" target="_blank" rel="noopener noreferrer">Claudia Clopath</a>
+          <p>Imperial College London</p>
+          <ul class="cn-tags"><li>Synaptic plasticity</li><li>Learning and memory</li><li>Neural circuits</li><li>Network dynamics</li><li>Computational neuroscience</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://psychology.princeton.edu/person/jonathan-pillow" target="_blank" rel="noopener noreferrer">Jonathan Pillow</a>
+          <p>Princeton</p>
+          <ul class="cn-tags"><li>Computational neuroscience</li><li>Neural coding</li><li>Statistical modeling</li><li>Bayesian inference</li><li>Neural data analysis</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.buzsakilab.com/" target="_blank" rel="noopener noreferrer">György Buzsáki</a>
+          <p>NYU Grossman School of Medicine NY</p>
+          <ul class="cn-tags"><li>Neural oscillations</li><li>Hippocampus</li><li>Memory</li><li>Neural circuits</li><li>Population dynamics</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://www.fil.ion.ucl.ac.uk/~karl/" target="_blank" rel="noopener noreferrer">Karl Friston</a>
+          <p>UCL</p>
+          <ul class="cn-tags"><li>Computational neuroscience</li><li>Predictive coding</li><li>Free-energy principle</li><li>Active inference</li><li>Neuroimaging</li></ul>
+        </div>
+      </article>
+      <article class="cn-card">
+        <div>
+          <a class="cn-card-link" href="https://neural-reckoning.org/dan_goodman.html" target="_blank" rel="noopener noreferrer">Dan Goodman</a>
+          <p>Imperial College London (Neuromatch)</p>
+          <ul class="cn-tags"><li>Computational neuroscience</li><li>Auditory neuroscience</li><li>Neural coding</li><li>Spiking neural networks</li><li>Neuromatch</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- THE PEOPLE OF MODERN AI, AND HOW THEY CONNECT -->
+
+  <div class="cn-panel" id="ai-people" role="tabpanel" aria-labelledby="tab-ai-people" hidden>
+    <h3>The People of Modern AI, and How They Connect</h3>
+    <p class="cn-question">
+      John Hopfield and Geoffrey Hinton pioneered neural networks; Andrew Barto and
+      Richard Sutton pioneered reinforcement learning. Their students and colleagues
+      lead to OpenAI, Anthropic and Google DeepMind.
+    </p>
+
+    <div class="aimap" id="aimap">
+      <div class="aimap-bar">
+        <div class="aimap-group" role="group" aria-label="View">
+          <button type="button" data-aimap-view="map" aria-pressed="true">Map</button>
+          <button type="button" data-aimap-view="list" aria-pressed="false">Full details</button>
+        </div>
+        <div class="aimap-group aimap-zoom" role="group" aria-label="Map zoom">
+          <button type="button" data-aimap-zoom="out" aria-label="Zoom out">&minus;</button>
+          <button type="button" data-aimap-zoom="fit">Fit</button>
+          <button type="button" data-aimap-zoom="in" aria-label="Zoom in">+</button>
+          <button type="button" data-aimap-zoom="full">Full screen</button>
+        </div>
+      </div>
+
+      <ul class="aimap-key" aria-label="Color key"></ul>
+
+      <div class="aimap-mapview">
+        <div class="aimap-viewport" tabindex="0" role="region" aria-label="Map of people in AI. Scroll or drag to move around.">
+          <div class="aimap-sizer"><div class="aimap-stage"></div></div>
+        </div>
+        <div class="aimap-detail" aria-live="polite"></div>
+      </div>
+
+      <div class="aimap-list" hidden></div>
+
+      <noscript><p>This map needs JavaScript to be shown.</p></noscript>
+    </div>
+  </div>
+
+
+  <!-- SIMULATION & COMPUTATIONAL TOOLS -->
+
+  <div class="cn-panel" id="tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+    <h3>Simulation &amp; Computational Tools</h3>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">⚡</span>
+        <div>
+          <a class="cn-card-link" href="https://brian2.readthedocs.io/" target="_blank" rel="noopener noreferrer">Brian2</a>
           <p>Spiking neural network simulator.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.neuron.yale.edu/neuron/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
         <div>
-          <strong>NEURON</strong>
+          <a class="cn-card-link" href="https://www.neuron.yale.edu/neuron/" target="_blank" rel="noopener noreferrer">NEURON</a>
           <p>Biophysical neuron simulation.</p>
         </div>
-      </a>
-     <a class="resource-card"
-         href="https://www.nest-simulator.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🔗</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔗</span>
         <div>
-          <strong>NEST Simulator</strong>
+          <a class="cn-card-link" href="https://www.nest-simulator.org/" target="_blank" rel="noopener noreferrer">NEST Simulator</a>
           <p>Large-scale spiking neural networks.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.mooseneuro.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🫎</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🫎</span>
         <div>
-          <strong>MOOSE Neuro</strong>
+          <a class="cn-card-link" href="https://www.mooseneuro.org/" target="_blank" rel="noopener noreferrer">MOOSE Neuro</a>
           <p>Multiscale neuronal and biochemical simulation.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://pytorch.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🔥</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔥</span>
         <div>
-          <strong>PyTorch</strong>
+          <a class="cn-card-link" href="https://pytorch.org/" target="_blank" rel="noopener noreferrer">PyTorch</a>
           <p>Machine learning and NeuroAI.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://jax.readthedocs.io/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">∇</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">∇</span>
         <div>
-          <strong>JAX</strong>
+          <a class="cn-card-link" href="https://jax.readthedocs.io/" target="_blank" rel="noopener noreferrer">JAX</a>
           <p>Differentiable scientific computing.</p>
         </div>
-      </a>
+      </article>
     </div>
   </div>
 
 
+  <!-- PUBLIC BRAIN DATASETS -->
 
-  <!-- =====================================================
-       DATA
-  ====================================================== -->
-
-  <div class="resource-panel" id="datasets" role="tabpanel" aria-labelledby="resource-tab-datasets" hidden>
+  <div class="cn-panel" id="datasets" role="tabpanel" aria-labelledby="tab-datasets" hidden>
     <h3>Public Brain Datasets</h3>
-    <div class="resource-grid">
-      <a class="resource-card"
-         href="https://portal.brain-map.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🗺</span>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🗺</span>
         <div>
-          <strong>Allen Brain Map</strong>
+          <a class="cn-card-link" href="https://portal.brain-map.org/" target="_blank" rel="noopener noreferrer">Allen Brain Map</a>
           <p>Open brain atlas and neuroscience datasets.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://openneuro.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
         <div>
-          <strong>OpenNeuro</strong>
+          <a class="cn-card-link" href="https://openneuro.org/" target="_blank" rel="noopener noreferrer">OpenNeuro</a>
           <p>Open neuroimaging datasets.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://about.dandiarchive.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">📊</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📊</span>
         <div>
-          <strong>DANDI Archive</strong>
+          <a class="cn-card-link" href="https://about.dandiarchive.org/" target="_blank" rel="noopener noreferrer">DANDI Archive</a>
           <p>Neurophysiology data archive.</p>
         </div>
-     </a>
-      <a class="resource-card"
-         href="https://modeldb.science/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧮</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧮</span>
         <div>
-          <strong>ModelDB</strong>
+          <a class="cn-card-link" href="https://modeldb.science/" target="_blank" rel="noopener noreferrer">ModelDB</a>
           <p>Database of computational neuroscience models.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://opensourcebrain.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
         <div>
-          <strong>Open Source Brain</strong>
+          <a class="cn-card-link" href="https://opensourcebrain.org/" target="_blank" rel="noopener noreferrer">Open Source Brain</a>
           <p>Open models, projects, tutorials and computational neuroscience resources.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://neuromorpho.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🌳</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🌳</span>
         <div>
-          <strong>NeuroMorpho.Org</strong>
+          <a class="cn-card-link" href="https://neuromorpho.org/" target="_blank" rel="noopener noreferrer">NeuroMorpho.Org</a>
           <p>Digitally reconstructed neuronal morphologies.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.ebi.ac.uk/biomodels/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧬</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧬</span>
         <div>
-          <strong>BioModels</strong>
+          <a class="cn-card-link" href="https://www.ebi.ac.uk/biomodels/" target="_blank" rel="noopener noreferrer">BioModels</a>
           <p>Repository of computational models of biological systems.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.humanconnectome.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🕸</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🕸</span>
         <div>
-          <strong>Human Connectome Project</strong>
+          <a class="cn-card-link" href="https://www.humanconnectome.org/" target="_blank" rel="noopener noreferrer">Human Connectome Project</a>
           <p>Human brain connectivity datasets.</p>
-       </div>
-      </a>
+        </div>
+      </article>
     </div>
   </div>
 
 
+  <!-- ARTICLES, PODCASTS & YOUTUBE -->
 
-  <!-- =====================================================
-       MEDIA
-  ====================================================== -->
-
-  <div class="resource-panel" id="media" role="tabpanel" aria-labelledby="resource-tab-media" hidden>
+  <div class="cn-panel" id="media" role="tabpanel" aria-labelledby="tab-media" hidden>
     <h3>Articles, Podcasts &amp; YouTube</h3>
-    <div class="resource-grid">
-      <a class="resource-card"
-         href="https://www.youtube.com/artemkirsanov"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">▶️</span>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">▶️</span>
         <div>
-          <strong>Artem Kirsanov</strong>
+          <a class="cn-card-link" href="https://www.youtube.com/artemkirsanov" target="_blank" rel="noopener noreferrer">Artem Kirsanov</a>
           <p>Computational neuroscience YouTube channel.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.thetransmitter.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">📰</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📰</span>
         <div>
-          <strong>The Transmitter</strong>
+          <a class="cn-card-link" href="https://www.thetransmitter.org/" target="_blank" rel="noopener noreferrer">The Transmitter</a>
           <p>Neuroscience news, commentary and research.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://www.brainfacts.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
         <div>
-          <strong>BrainFacts</strong>
+          <a class="cn-card-link" href="https://www.brainfacts.org/" target="_blank" rel="noopener noreferrer">BrainFacts</a>
           <p>Neuroscience education from the Society for Neuroscience.</p>
         </div>
-      </a>
-      <a class="resource-card"
-         href="https://braininspired.co/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎧</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎧</span>
         <div>
-          <strong>Brain Inspired Podcast</strong>
+          <a class="cn-card-link" href="https://braininspired.co/" target="_blank" rel="noopener noreferrer">Brain Inspired Podcast</a>
           <p>Conversations about neuroscience, AI and cognition.</p>
         </div>
-      </a>
-         <a class="resource-card"
-         href="https://www.diygenius.com/best-neuroscience-documentaries/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎧</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎧</span>
         <div>
-          <strong>Brain Documentaries</strong>
+          <a class="cn-card-link" href="https://www.diygenius.com/best-neuroscience-documentaries/" target="_blank" rel="noopener noreferrer">Brain Documentaries</a>
           <p>Videos on neuroscience, brain and cognition.</p>
         </div>
-      </a>
-        <a class="resource-card"
-         href="https://kids.frontiersin.org/articles/neuroscience-and-psychology?sort=most-popular"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧠</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧠</span>
         <div>
-          <strong>Frontiers for Young Minds</strong>
+          <a class="cn-card-link" href="https://kids.frontiersin.org/articles/neuroscience-and-psychology?sort=most-popular" target="_blank" rel="noopener noreferrer">Frontiers for Young Minds</a>
           <p>Neuroscience and psychology articles for younger readers.</p>
         </div>
-      </a>
-        <a class="resource-card"
-         href="http://www.youtube.com/@BrainPrize"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🔬</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🔬</span>
         <div>
-          <strong>Brain Prize</strong>
+          <a class="cn-card-link" href="http://www.youtube.com/@BrainPrize" target="_blank" rel="noopener noreferrer">Brain Prize</a>
           <p>Videos and lectures featuring neuroscience research and discoveries.</p>
         </div>
-      </a>
+      </article>
     </div>
   </div>
 
 
-  <!-- =====================================================
-       LABS & RESEARCH GROUPS
-  ====================================================== -->
+  <!-- MORE COMPUTATIONAL NEUROSCIENCE RESOURCES -->
 
-
-  <!-- =====================================================
-       MORE RESOURCES
-  ====================================================== -->
-
-  <div class="resource-panel" id="more-resources" role="tabpanel" aria-labelledby="resource-tab-more-resources" hidden>
+  <div class="cn-panel" id="more-resources" role="tabpanel" aria-labelledby="tab-more-resources" hidden>
     <h3>More Computational Neuroscience Resources</h3>
-    <div class="resource-grid">
-
-      <a class="resource-card"
-         href="https://compneuroweb.com/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🌐</span>
+    <div class="cn-grid">
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🌐</span>
         <div>
-          <strong>Computational Neuroscience on the Web</strong>
+          <a class="cn-card-link" href="https://compneuroweb.com/" target="_blank" rel="noopener noreferrer">Computational Neuroscience on the Web</a>
           <p>Links to labs, researchers and computational neuroscience resources.</p>
         </div>
-      </a>
-
-      <a class="resource-card"
-         href="http://compneuropapers.tumblr.com/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">📚</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📚</span>
         <div>
-          <strong>Interesting Computational Neuroscience Papers</strong>
+          <a class="cn-card-link" href="http://compneuropapers.tumblr.com/" target="_blank" rel="noopener noreferrer">Interesting Computational Neuroscience Papers</a>
           <p>A collection of papers related to computational neuroscience.</p>
         </div>
-      </a>
-
-      <a class="resource-card"
-         href="http://compneuro.uwaterloo.ca/research/theoretical-neuroscience/comments-on-theoretical-neuroscience-books.html"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">📖</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">📖</span>
         <div>
-          <strong>Comments on Theoretical Neuroscience Books</strong>
+          <a class="cn-card-link" href="http://compneuro.uwaterloo.ca/research/theoretical-neuroscience/comments-on-theoretical-neuroscience-books.html" target="_blank" rel="noopener noreferrer">Comments on Theoretical Neuroscience Books</a>
           <p>Notes and recommendations on theoretical neuroscience texts.</p>
         </div>
-      </a>
-
-      <a class="resource-card"
-         href="http://www.genesis-sim.org/cnslecs/cnslecs.html"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🎓</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🎓</span>
         <div>
-          <strong>Introductory Computational Neuroscience Lectures</strong>
+          <a class="cn-card-link" href="http://www.genesis-sim.org/cnslecs/cnslecs.html" target="_blank" rel="noopener noreferrer">Introductory Computational Neuroscience Lectures</a>
           <p>Introductory lecture material for computational neuroscience.</p>
         </div>
-      </a>
-
-      <a class="resource-card"
-         href="https://github.com/OpenSourceBrain/OSB_Documentation/blob/master/contents/Help/08_Simulators.md"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🛠️</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🛠️</span>
         <div>
-          <strong>Open Source Brain Simulator Guide</strong>
+          <a class="cn-card-link" href="https://github.com/OpenSourceBrain/OSB_Documentation/blob/master/contents/Help/08_Simulators.md" target="_blank" rel="noopener noreferrer">Open Source Brain Simulator Guide</a>
           <p>Overview of simulators used for computational neuroscience models.</p>
         </div>
-      </a>
-
-      <a class="resource-card"
-         href="https://neuroml.org/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="resource-icon">🧩</span>
+      </article>
+      <article class="cn-card">
+        <span class="cn-icon" aria-hidden="true">🧩</span>
         <div>
-          <strong>NeuroML</strong>
+          <a class="cn-card-link" href="https://neuroml.org/" target="_blank" rel="noopener noreferrer">NeuroML</a>
           <p>A model description language for computational neuroscience.</p>
         </div>
-      </a>
-
+      </article>
     </div>
   </div>
-
 </section>
 
+</div>
+
 <style>
-/* =========================
-   Hero
-========================= */
-.compneuro-hero {
-  display: grid;
-  grid-template-columns: minmax(280px, 0.85fr) minmax(350px, 1.15fr);
-  align-items: center;
-  gap: 30px;
-  min-height: 600px;
-  margin-top: 0;
-  padding: clamp(35px, 6vw, 80px) clamp(25px, 5vw, 70px);
-  overflow: hidden;
-  border: 1px solid rgba(120, 140, 255, 0.18);
-  border-radius: 22px;
-  background:
-    radial-gradient(circle at 75% 45%, rgba(78, 96, 255, 0.16), transparent 35%),
-    radial-gradient(circle at 60% 70%, rgba(0, 180, 255, 0.08), transparent 40%),
-    linear-gradient(145deg, #050a13, #080d1c 60%, #03050b);
+/* ---------- Colors: change them here ---------- */
+.cn {
+  --bg: #090d18;
+  --card: #111829;
+  --line: #27314a;
+  --text: #e8edf8;
+  --soft: #aeb9d0;
+  --accent: #9db2ff;
+  --fill: #4a63e6;
+  color: var(--text);
+  color-scheme: dark;
+}
+.cn *, .cn *::before, .cn *::after { box-sizing: border-box; }
+.cn [hidden] { display: none !important; }
+.cn h1, .cn h2, .cn h3 { border: 0; color: #fff; text-wrap: balance; }
+.cn ul { list-style: none; }
+.cn button { margin: 0; font-family: inherit; line-height: 1.35; cursor: pointer; }
+.cn a:focus-visible, .cn button:focus-visible, .cn summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 3px;
 }
 
-
-/* =========================================
-   COMPUTATIONAL NEUROSCIENCE HERO VIDEO
-========================================= */
-
-.compneuro-hero .neuron-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 0;
-  overflow: hidden;
-}
-
-.compneuro-video {
-  display: block;
-  width: 100%;
-  max-width: 650px;
-  height: auto;
-  object-fit: contain;
-  border: none;
-  background: transparent;
-  pointer-events: none;
-}
-
-/* Mobile responsiveness */
-
-@media (max-width: 768px) {
-  .compneuro-video {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-  }
-}
-
-
-  
-.compneuro-text {
-  z-index: 2;
-}
-
-.eyebrow {
-  margin-bottom: 12px;
-  color: #87a7ff;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-}
-
-.compneuro-text h1 {
-  margin-bottom: 20px;
-  color: white;
-  font-size: clamp(34px, 5vw, 60px);
-  line-height: 1.05;
-}
-
-.subtitle {
-  max-width: 520px;
-  color: rgba(235, 240, 255, 0.72);
-  font-size: 17px;
-  line-height: 1.7;
-}
-
-.topics {
-  margin-top: 25px;
-  color: #90a8ff;
-  font-size: 14px;
-  letter-spacing: 0.03em;
-}
-
-/* =========================
-   Brain graphic
-========================= */
-.neuron-container {
-  width: 100%;
-  transition: filter 0.3s ease;
-}
-
-.neuron-container:hover {
-  filter: brightness(1.18);
-}
-
-.neuron-svg,
-.brain-svg {
-  width: 100%;
-  max-width: 750px;
-  height: 100%;
-  overflow: visible;
-}
-
-.side-brain-outline {
-  fill: rgba(68, 100, 190, 0.025);
-  stroke: rgba(110, 145, 255, 0.52);
-  stroke-width: 2.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  filter: url(#brainGlow);
-  animation: brainOutlinePulse 6s ease-in-out infinite;
-}
-
-.secondary-outline {
-  stroke-width: 2;
-  opacity: 0.65;
-}
-
-.brain-connections path {
-  fill: none;
-  stroke: rgba(105, 140, 255, 0.38);
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  animation: connectionBreath 5s ease-in-out infinite;
-}
-
-.brain-nodes circle {
-  fill: #7797ff;
-  filter: url(#brainGlow);
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: nodePulse 3.8s ease-in-out infinite;
-}
-
-.brain-nodes circle:nth-child(2n) {
-  animation-delay: 0.7s;
-}
-
-.brain-nodes circle:nth-child(3n) {
-  animation-delay: 1.5s;
-}
-
-.brain-nodes circle:nth-child(5n) {
-  animation-delay: 2.1s;
-}
-
-.brain-signal {
-  fill: #8df9ff;
-  filter: url(#brainGlowStrong);
-}
-
-/* =========================
-   Research section
-========================= */
-.research-section {
-  padding: 28px 10px 10px;
-}
-
-.research-section h2 {
-  margin-bottom: 15px;
-}
-
-.research-section > p {
-  max-width: 700px;
-  line-height: 1.7;
-}
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin-top: 35px;
-}
-
-.research-card {
-  padding: 24px;
-  border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.03);
-}
-
-.research-card h3 {
-  margin-top: 0;
-  color: #4c7eff;
-}
-
-.research-card p {
-  font-size: 15px;
-  line-height: 1.6;
-}
-
-/* =========================
-   Resource hub
-========================= */
-.neuro-resources {
-  margin-top: 18px;
-  padding: clamp(25px, 5vw, 55px);
-  color: white;
-  border: 1px solid #252b3a;
+/* ---------- Sections ---------- */
+.cn-hero, .cn-section {
+  border: 1px solid var(--line);
   border-radius: 20px;
-  background: linear-gradient(145deg, #080b13, #0d111d);
+  background: var(--bg);
 }
+.cn-section { margin-top: 28px; padding: clamp(22px, 4vw, 48px); scroll-margin-top: 90px; }
+.cn-section h2 { margin: 0 0 26px; font-size: clamp(24px, 3vw, 32px); line-height: 1.25; }
+.cn-section h3 { margin: 0 0 8px; font-size: clamp(19px, 2vw, 23px); line-height: 1.3; }
+.cn .cn-eyebrow { margin: 0 0 8px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+.cn .cn-question { max-width: 760px; margin: 0 0 22px; color: var(--soft); font-size: 16px; line-height: 1.6; }
+.cn .cn-note { margin: 22px 0 0; color: var(--soft); font-size: 14px; }
 
-.resource-heading {
-  margin-bottom: 18px;
+/* ---------- Hero ---------- */
+.cn-hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center; gap: clamp(24px, 4vw, 56px);
+  padding: clamp(28px, 5vw, 68px); overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 45%, rgba(74, 99, 230, .24), transparent 46%),
+    linear-gradient(145deg, #060a14, #0b1122);
 }
-
-.resource-eyebrow {
-  margin-bottom: 6px;
-  color: #7f9cff;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.15em;
+.cn-hero h1 { margin: 0 0 18px; font-size: clamp(32px, 4.4vw, 54px); line-height: 1.08; letter-spacing: -.02em; }
+.cn .cn-lead { max-width: 520px; margin: 0 0 20px; color: #c8d1e6; font-size: 18px; line-height: 1.6; }
+.cn-video { display: block; width: 100%; height: auto; border-radius: 14px; pointer-events: none; }
+.cn-jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.cn-jump a {
+  padding: 11px 18px; border: 1px solid #46547d; border-radius: 10px;
+  color: #fff; font-size: 15px; font-weight: 600; line-height: 1.3; text-decoration: none;
+  transition: background .18s ease, border-color .18s ease;
 }
+.cn-jump a:first-child { border-color: var(--fill); background: var(--fill); }
+.cn-jump a:hover { border-color: var(--accent); background: #2b3a80; }
 
-.resource-heading h2 {
-  margin-top: 0;
-  color: white;
+/* ---------- Small tags ---------- */
+.cn .cn-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.cn .cn-tags li { margin: 0; padding: 3px 9px; border-radius: 6px; background: #1c2742; color: #c5d0ec; font-size: 13px; line-height: 1.45; }
+
+/* ---------- Framework ---------- */
+.cn-areas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 28px; }
+.cn-area {
+  min-height: 78px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--card); color: #cbd5ea; font-size: 15px; font-weight: 600; text-align: left;
+  transition: background .18s ease, border-color .18s ease;
 }
-
-.resource-heading p {
-  max-width: 750px;
-  color: #aeb5c5;
+.cn-area:hover, .cn-tab:hover { border-color: var(--accent); color: #fff; }
+.cn-area[aria-selected="true"], .cn-tab[aria-selected="true"] { border-color: var(--fill); background: var(--fill); color: #fff; }
+.cn-topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 10px; }
+.cn-topics details { border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.cn-topics details[open] { border-color: #5a6cb8; }
+.cn-topics summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 16px; border-radius: 12px; color: var(--text); cursor: pointer;
+  font-size: 16px; font-weight: 600; line-height: 1.4; list-style: none;
 }
-
-/* Tabs */
-.neuro-tabs {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 30px;
-  padding-bottom: 12px;
-  overflow-x: auto;
-  scrollbar-width: thin;
+.cn-topics summary::-webkit-details-marker { display: none; }
+.cn-topics summary:hover { background: #18213a; }
+.cn-topics summary::after {
+  content: ""; flex: 0 0 8px; height: 8px; margin: 0 3px 4px 0;
+  border: solid var(--accent); border-width: 0 2px 2px 0;
+  transform: rotate(45deg); transition: transform .18s ease;
 }
+.cn-topics details[open] summary::after { margin-bottom: -4px; transform: rotate(225deg); }
+.cn-topics details p { margin: 0; padding: 0 16px 16px; color: var(--soft); font-size: 15px; line-height: 1.6; }
 
-.neuro-resources .resource-tab {
-  flex: 0 0 auto;
-  padding: 10px 16px;
-  color: #aeb9d5;
-  font-size: 14px;
-  cursor: pointer;
-  border: 1px solid #343c51;
-  border-radius: 30px;
-  background: #111725;
-  transition: all 0.25s ease;
+/* ---------- Resource hub ---------- */
+.cn-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+.cn-tab {
+  padding: 10px 15px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: #cbd5ea; font-size: 15px; font-weight: 500;
+  transition: background .18s ease, border-color .18s ease;
 }
-
-.neuro-resources .resource-tab:hover {
-  color: white;
-  border-color: #6685ff;
+.cn-panel h3 + .cn-grid { margin-top: 20px; }
+.cn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+.cn-card {
+  position: relative; display: flex; align-items: flex-start; gap: 14px; margin: 0; padding: 18px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+  transition: border-color .18s ease, background .18s ease;
 }
-
-.neuro-resources .resource-tab.active {
-  color: white;
-  border-color: #526fff;
-  background: #526fff;
-  box-shadow: 0 0 18px rgba(82, 111, 255, 0.35);
+.cn-card:hover, .cn-card:focus-within { border-color: #7288e8; background: #16203a; }
+.cn-card > div { min-width: 0; }
+.cn-icon {
+  display: grid; place-items: center; flex: 0 0 42px; height: 42px;
+  border-radius: 10px; background: #1c2742; color: #fff; font-size: 21px; line-height: 1;
 }
+.cn-card-link, .cn-card strong { display: block; color: #fff; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.cn-card-link:hover { color: var(--accent); text-decoration: none; }
+/* Makes the whole card clickable */
+.cn-card-link::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.cn .cn-card p { margin: 5px 0 0; color: var(--soft); font-size: 14.5px; line-height: 1.5; }
+.cn .cn-card small { display: block; margin-top: 7px; color: var(--accent); font-size: 13.5px; line-height: 1.5; }
+.cn .cn-card small a { color: var(--accent); }
+.cn .cn-card .cn-tags { margin-top: 12px; }
 
-.neuro-resources .resource-panel {
-  display: none;
-  animation: resourceFade 0.3s ease;
+/* ---------- Smaller screens ---------- */
+@media (max-width: 900px) {
+  .cn-hero { grid-template-columns: minmax(0, 1fr); }
+  .cn-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
-.neuro-resources .resource-panel.active:not([hidden]) {
-  display: block;
+@media (max-width: 640px) {
+  .cn-topics, .cn-grid { grid-template-columns: minmax(0, 1fr); }
+  .cn-hero, .cn-section { border-radius: 16px; }
+  .cn-section { padding: 22px 16px; }
+  .cn-area { padding: 12px; font-size: 14px; }
+  .cn-tab { padding: 10px 12px; font-size: 14px; }
 }
-
-.neuro-resources .resource-panel h3 {
-  margin-bottom: 22px;
-  color: white;
-}
-
-/* Resource cards */
-.resource-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 14px;
-}
-
-.resource-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  padding: 18px;
-  text-decoration: none !important;
-  border: 1px solid #262e40;
-  border-radius: 12px;
-  background: #0e1420;
-  transition:
-    transform 0.2s ease,
-    border-color 0.2s ease,
-    background 0.2s ease;
-}
-
-.resource-card:hover {
-  transform: translateY(-3px);
-  border-color: #5d7cff;
-  background: #111a2b;
-}
-
-.resource-card strong {
-  color: #8fa8ff;
-  font-size: 15px;
-}
-
-.resource-card p {
-  margin: 5px 0 0;
-  color: #9da7ba;
-  font-size: 13px;
-  line-height: 1.55;
-}
-
-.resource-icon {
-  font-size: 22px;
-}
-
-/* People */
-.people-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 14px;
-}
-
-.person {
-  padding: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 10px;
-}
-
-.people-list a {
-  color: #91a8ff;
-  text-decoration: none !important;
-}
-
-.people-list a:hover {
-  color: white;
-}
-
-/* =========================
-   Animations
-========================= */
-@keyframes nodePulse {
-  0%,
-  100% {
-    opacity: 0.45;
-    transform: scale(0.85);
-  }
-
-  50% {
-    opacity: 1;
-    transform: scale(1.3);
-  }
-}
-
-@keyframes connectionBreath {
-  0%,
-  100% {
-    opacity: 0.35;
-  }
-
-  50% {
-    opacity: 0.8;
-  }
-}
-
-@keyframes brainOutlinePulse {
-  0%,
-  100% {
-    opacity: 0.55;
-  }
-
-  50% {
-    opacity: 0.95;
-  }
-}
-
-@keyframes resourceFade {
-  from {
-    opacity: 0;
-    transform: translateY(5px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* =========================
-   Responsive
-========================= */
-@media (max-width: 800px) {
-  .compneuro-hero,
-  .research-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .compneuro-hero {
-    min-height: auto;
-  }
-
-  .neuron-container {
-    margin-top: 20px;
-  }
-}
-
-@media (max-width: 600px) {
-  .neuro-resources {
-    padding: 22px 16px;
-  }
-
-  .resource-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .side-brain-outline,
-  .brain-connections path,
-  .brain-nodes circle {
-    animation: none;
-  }
-
-  .brain-signal {
-    display: none;
-  }
-  .neuro-resources .resource-panel { animation: none; }
+  .cn * { transition: none !important; }
 }
 
-.neuro-resources .resource-panel[hidden] { display: none !important; }
-.neuro-resources .resource-tab:focus-visible { outline: 2px solid #9ab0ff; outline-offset: 3px; }
-.neuro-resources .resource-tab { font-family: inherit; }
-.neuro-resources .resource-panel .person span,
-.neuro-resources .resource-panel .person small { display: block; margin-top: 6px; color: #aeb9d5; line-height: 1.5; }
-</style>
-
-<script>
-(function () {
-  function initializeResourceHub() {
-    const hub = document.querySelector('.neuro-resources');
-    if (!hub) return;
-
-    const tabs = Array.from(hub.querySelectorAll('.resource-tab'));
-    const panels = Array.from(hub.querySelectorAll('.resource-panel'));
-
-    function activate(tab, focus) {
-      const target = tab.dataset.tab;
-      tabs.forEach(function (item) {
-        const selected = item === tab;
-        item.classList.toggle('active', selected);
-        item.setAttribute('aria-selected', String(selected));
-        item.tabIndex = selected ? 0 : -1;
-      });
-      panels.forEach(function (panel) {
-        const selected = panel.id === target;
-        panel.classList.toggle('active', selected);
-        panel.hidden = !selected;
-      });
-      if (focus) tab.focus();
-    }
-
-    tabs.forEach(function (tab, index) {
-      tab.addEventListener('click', function () { activate(tab, false); });
-      tab.addEventListener('keydown', function (event) {
-        let next;
-        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-        else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
-        else if (event.key === 'Home') next = 0;
-        else if (event.key === 'End') next = tabs.length - 1;
-        else return;
-        event.preventDefault();
-        activate(tabs[next], true);
-      });
-    });
-
-    /* Lets a link such as /neuroscience/#ai-people open that tab */
-    function openFromHash() {
-      const wanted = tabs.find(function (tab) {
-        return '#' + tab.dataset.tab === window.location.hash;
-      });
-      if (!wanted) return false;
-      activate(wanted, false);
-      hub.scrollIntoView();
-      return true;
-    }
-    window.addEventListener('hashchange', openFromHash);
-    if (tabs.length && !openFromHash()) activate(tabs[0], false);
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initializeResourceHub);
-  } else {
-    initializeResourceHub();
-  }
-})();
-</script>
-
-<!-- =====================================================
-     PEOPLE IN AI: STYLES
-====================================================== -->
-
-<style>
-.neuro-resources .aimap-intro {
-  max-width: 820px; margin: -8px 0 20px; color: #aeb5c5;
-  font-size: 15px; line-height: 1.65;
-}
+/* ---------- People in AI map ---------- */
 .aimap {
   --field: #9aa5b8; color: #e6ebf5; font-size: 14px; line-height: 1.5;
 }
@@ -2208,8 +1122,7 @@ author_profile: true
 .aimap-win { margin-top: 5px; color: #ffd977; font-size: 14px; line-height: 1.35; }
 
 /* Detail box and full list */
-.aimap-detail { min-height: 64px; margin-top: 14px; }
-.aimap .aimap-hint { margin: 0; padding: 18px; border: 1px dashed #343c51; border-radius: 12px; color: #aeb5c5; font-size: 14px; }
+.aimap-detail:not(:empty) { margin-top: 14px; }
 .aimap-card {
   padding: 18px; border: 1px solid #262e40; border-left: 5px solid var(--field);
   border-radius: 12px; background: #0e1420;
@@ -2223,10 +1136,6 @@ author_profile: true
 .aimap-card dd { margin: 0; color: #dfe5f1; font-size: 14px; font-style: normal; }
 .aimap-card dd div + div { margin-top: 3px; }
 .aimap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
-.aimap-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 28px; margin-top: 24px; }
-.aimap-notes strong { color: #fff; font-size: 14px; }
-.aimap .aimap-notes p { margin: 4px 0 0; color: #aeb5c5; font-size: 14px; line-height: 1.6; }
-.aimap .aimap-foot { margin: 20px 0 0; color: #8f9bb3; font-size: 13px; }
 
 .aimap:fullscreen { overflow: auto; padding: 18px 22px; background: #080b13; }
 @media (max-width: 600px) {
@@ -2240,25 +1149,83 @@ author_profile: true
 }
 </style>
 
-<!-- =====================================================
-     PEOPLE IN AI: DATA AND SCRIPT
-====================================================== -->
+<!-- TABS: one script runs both sets of tabs -->
+
+<script>
+(function () {
+  "use strict";
+  function start() {
+    var groups = Array.from(document.querySelectorAll(".cn [data-tabs]")).map(function (section) {
+      var tabs = Array.from(section.querySelectorAll('[role="tab"]'));
+
+      function open(tab, focus) {
+        tabs.forEach(function (item) {
+          var on = item === tab;
+          item.setAttribute("aria-selected", String(on));
+          item.tabIndex = on ? 0 : -1;
+          document.getElementById(item.getAttribute("aria-controls")).hidden = !on;
+        });
+        if (focus) { tab.focus(); }
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () { open(tab, false); });
+        tab.addEventListener("keydown", function (event) {
+          var last = tabs.length - 1;
+          var next = { ArrowRight: i === last ? 0 : i + 1, ArrowLeft: i ? i - 1 : last, Home: 0, End: last }[event.key];
+          if (next === undefined) { return; }
+          event.preventDefault();
+          open(tabs[next], true);
+        });
+      });
+      return { section: section, tabs: tabs, open: open };
+    });
+
+    /* A link such as /neuroscience/#ai-people opens that tab */
+    function openHash(hash) {
+      return groups.some(function (group) {
+        var tab = group.tabs.find(function (t) { return "#" + t.getAttribute("aria-controls") === hash; });
+        if (!tab) { return false; }
+        group.open(tab, false);
+        group.section.scrollIntoView();
+        return true;
+      });
+    }
+    document.querySelectorAll(".cn-jump a").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        var hash = link.getAttribute("href");
+        if (openHash(hash)) {
+          event.preventDefault();
+          history.replaceState(null, "", hash);
+        }
+      });
+    });
+    window.addEventListener("hashchange", function () { openHash(window.location.hash); });
+    openHash(window.location.hash);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+</script>
+
+<!-- PEOPLE IN AI: to update the map, change the two lists marked EDIT HERE -->
 
 <script>
 (function () {
   "use strict";
 
   /* =====================================================
-     EDIT HERE (1 of 3): THE BOXES
+     EDIT HERE (1 of 2): THE BOXES
      id      short name used by the connections list below
      col,row place on the map: columns 0 to 4, rows 0 to 4
      field   pioneer, neural, reward, both or org
      role    short line on the map
      Every other line shows in the details. Leave one out
-     and it is not shown. "asOf" is the date in the footer.
+     and it is not shown.
   ====================================================== */
-  var asOf = "December 2026";
-
   var people = [
     { id: "shazeer", col: 0, row: 0, field: "neural", icon: "attention",
       name: "Noam Shazeer", url: "https://noamshazeer.com",
@@ -2425,7 +1392,7 @@ author_profile: true
   ];
 
   /* =====================================================
-     EDIT HERE (2 of 3): THE CONNECTIONS
+     EDIT HERE (2 of 2): THE CONNECTIONS
      from, to  ids from the list above
      type      phd (arrow), postdoc (dashed arrow),
                arrow, or link (plain line)
@@ -2460,17 +1427,8 @@ author_profile: true
     { from: "silver", to: "deepmind", type: "link", label: "led RL team", fromSays: "Led its reinforcement learning team", toSays: "Led its reinforcement learning team" },
     { from: "sutskever", to: "openai", type: "arrow", label: "co-founder" },
     { from: "altman", to: "openai", type: "arrow", label: "co-founder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" },
-    { from: "openai", to: "amodei", type: "arrow", label: "staff, 2016\u20132020", fromSays: "Staff, 2016\u20132020; VP of Research", toSays: "Worked here, 2016\u20132020; VP of Research" },
+    { from: "openai", to: "amodei", type: "arrow", label: "staff, 2016 to 2020", fromSays: "Staff, 2016 to 2020; VP of Research", toSays: "Worked here, 2016 to 2020; VP of Research" },
     { from: "amodei", to: "anthropic", type: "arrow", label: "co-founder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" }
-  ];
-
-  /* =====================================================
-     EDIT HERE (3 of 3): THE NOTES UNDER THE MAP
-  ====================================================== */
-  var notes = [
-    { title: "2024 was their year", text: "Six people here won 2024 prizes: Hopfield, Hinton and Hassabis (Nobel), Sejnowski (Brain Prize), and Barto and Sutton (Turing)." },
-    { title: "Why Gatsby matters", text: "Hinton founded this UCL unit, Dayan later ran it, Hassabis was a fellow there and Guez did his PhD there." },
-    { title: "The Princeton link", text: "Amodei's PhD measured how networks of real neurons behave. He did it at Princeton, where Hopfield had supervised Sejnowski about 30 years earlier. Same university, different supervisors." }
   ];
 
   /* ============ Nothing below needs editing ============ */
@@ -2647,7 +1605,7 @@ author_profile: true
         el.classList.toggle("is-off", !!id && !near[el.dataset.id]);
         el.querySelector(".aimap-hit").setAttribute("aria-pressed", String(own));
       });
-      detail.innerHTML = id ? card(byId[id], true) : '<p class="aimap-hint">Select any box on the map to see that person\'s details and connections here.</p>';
+      detail.innerHTML = id ? card(byId[id], true) : "";
     }
 
     /* Zoom */
@@ -2736,11 +1694,6 @@ author_profile: true
       viewport.classList.remove("is-dragging");
     });
     viewport.addEventListener("dragstart", function (event) { event.preventDefault(); });
-
-    root.querySelector(".aimap-notes").innerHTML = notes.map(function (n) {
-      return "<div><strong>" + esc(n.title) + "</strong><p>" + esc(n.text) + "</p></div>";
-    }).join("");
-    root.querySelector(".aimap-foot").textContent = "Positions as of " + asOf + ". Icons are original drawings, not company logos.";
 
     /* The tab starts hidden, so size the map when it first gets a width.
        Small screens open on the full details, which read better there. */
