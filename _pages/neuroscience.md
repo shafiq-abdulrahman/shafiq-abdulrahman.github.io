@@ -645,38 +645,24 @@ author_profile: true
   <!-- THE PEOPLE OF MODERN AI, AND HOW THEY CONNECT -->
 
   <div class="cn-panel" id="ai-people" role="tabpanel" aria-labelledby="tab-ai-people" hidden>
-    <h3>The People of Modern AI, and How They Connect</h3>
-    <p class="cn-question">
-      John Hopfield and Geoffrey Hinton pioneered neural networks; Andrew Barto and
-      Richard Sutton pioneered reinforcement learning. Their students and colleagues
-      lead to OpenAI, Anthropic and Google DeepMind.
-    </p>
-
     <div class="aimap" id="aimap">
       <div class="aimap-bar">
+        <h3>The People of Modern AI</h3>
         <div class="aimap-group" role="group" aria-label="View">
           <button type="button" data-aimap-view="map" aria-pressed="true">Map</button>
-          <button type="button" data-aimap-view="list" aria-pressed="false">Full details</button>
-        </div>
-        <div class="aimap-group aimap-zoom" role="group" aria-label="Map zoom">
-          <button type="button" data-aimap-zoom="out" aria-label="Zoom out">&minus;</button>
-          <button type="button" data-aimap-zoom="fit">Fit</button>
-          <button type="button" data-aimap-zoom="in" aria-label="Zoom in">+</button>
-          <button type="button" data-aimap-zoom="full">Full screen</button>
+          <button type="button" data-aimap-view="list" aria-pressed="false">List</button>
+          <button type="button" data-aimap-full>Full screen</button>
         </div>
       </div>
 
-      <ul class="aimap-key" aria-label="Color key"></ul>
-
       <div class="aimap-mapview">
-        <div class="aimap-viewport" tabindex="0" role="region" aria-label="Map of people in AI. Scroll or drag to move around.">
+        <div class="aimap-viewport" tabindex="0" role="region" aria-label="Map of the people of modern AI">
           <div class="aimap-sizer"><div class="aimap-stage"></div></div>
         </div>
         <div class="aimap-detail" aria-live="polite"></div>
       </div>
 
       <div class="aimap-list" hidden></div>
-
       <noscript><p>This map needs JavaScript to be shown.</p></noscript>
     </div>
   </div>
@@ -1042,111 +1028,96 @@ author_profile: true
 }
 
 /* ---------- People in AI map ---------- */
-.aimap {
-  --field: #9aa5b8; color: #e6ebf5; font-size: 14px; line-height: 1.5;
-}
-.aimap *, .aimap *::before, .aimap *::after { box-sizing: border-box; }
-.aimap [hidden] { display: none !important; }
-.aimap a { color: #a9bcff; text-decoration: underline; text-decoration-color: rgba(143, 168, 255, .45); text-underline-offset: 3px; }
-.aimap a:hover { color: #fff; text-decoration-color: currentColor; }
-.aimap button {
-  margin: 0; font-family: inherit; line-height: 1.3; cursor: pointer;
-}
-.aimap a:focus-visible, .aimap button:focus-visible, .aimap-viewport:focus-visible {
-  outline: 2px solid #9ab0ff; outline-offset: 2px;
-}
+#ai-people { scroll-margin-top: 16px; }
+.aimap { --field: #a7b1c6; --tint: #171e2e; color: #e6ebf5; font-size: 14px; line-height: 1.5; }
+.aimap a { color: #fff; text-decoration: none; }
+.aimap a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.aimap .f-pioneer { --field: #ff9f55; --tint: #38240f; }
+.aimap .f-neural { --field: #7ea6ff; --tint: #15233f; }
+.aimap .f-reward { --field: #4fd3a0; --tint: #0f2c25; }
+.aimap .f-both { --field: #f3cf55; --tint: #302a10; }
+.aimap .f-org { --field: #a7b1c6; --tint: #1b2334; }
 
-/* Field colors, used by the key, the boxes and the detail cards */
-.aimap .f-pioneer { --field: #f39a4d; }
-.aimap .f-neural { --field: #6f9bff; }
-.aimap .f-reward { --field: #46c795; }
-.aimap .f-both { --field: #ecc94b; }
-.aimap .f-org { --field: #9aa5b8; }
-
-/* Toolbar */
-.aimap-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+/* Title and buttons */
+.aimap-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 10px; }
+.aimap .aimap-bar h3 { margin: 0; }
 .aimap-group { display: flex; gap: 6px; }
-.aimap-group button {
-  min-height: 38px; padding: 7px 14px; border: 1px solid #343c51; border-radius: 9px;
-  background: #111725; color: #c3ccdf; font-size: 13px; font-weight: 500;
+.aimap-group button, .aimap-close {
+  padding: 7px 14px; border: 1px solid #38435f; border-radius: 999px;
+  background: #111829; color: #cbd5ea; font-size: 13px; font-weight: 600;
 }
-.aimap-group button:hover { color: #fff; border-color: #6685ff; }
-.aimap-group button[aria-pressed="true"] { color: #fff; border-color: #6685ff; background: #263569; }
-.aimap .aimap-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 12px; padding: 0; list-style: none; }
-.aimap .aimap-key li { display: flex; align-items: center; gap: 7px; margin: 0; color: #aeb9d5; font-size: 13px; }
-.aimap-key i { width: 12px; height: 12px; border-radius: 3px; background: var(--field); }
-.aimap-key svg { width: 30px; height: 8px; }
+.aimap-group button:hover, .aimap-close:hover { border-color: #9db2ff; color: #fff; }
+.aimap-group button[aria-pressed="true"] { border-color: #4a63e6; background: #4a63e6; color: #fff; }
 
 /* Map */
-.aimap-viewport {
-  overflow: auto; max-height: 82vh; border: 1px solid #262e40; border-radius: 12px;
-  background: #0a0f19; cursor: grab; scrollbar-width: thin; scrollbar-color: #343c51 transparent;
-}
-.aimap-viewport.is-fit { max-height: none; }
-.aimap-viewport.is-dragging { cursor: grabbing; user-select: none; }
+.aimap-mapview { position: relative; }
+.aimap-viewport { overflow: auto; border-radius: 18px; background: #0c1220; scrollbar-width: thin; }
 .aimap-sizer { position: relative; overflow: hidden; margin: 0 auto; }
 .aimap-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
-.aimap-lines { position: absolute; top: 0; left: 0; overflow: visible; }
-.aimap-lines path { fill: none; stroke: #66738f; stroke-width: 2; }
-.aimap-lines path.is-dashed { stroke-dasharray: 7 6; }
-.aimap-lines .aimap-tip { fill: #66738f; stroke: none; }
-.aimap-edge { transition: opacity .18s ease; }
-.aimap-edge.is-on path { stroke: #a9bcff; stroke-width: 3; }
-.aimap-edge.is-on .aimap-tip { fill: #a9bcff; stroke: none; }
-.aimap-edge.is-off { opacity: .16; }
+.aimap-lines { position: absolute; top: 0; left: 0; }
+.aimap-lines path { fill: none; stroke: #7583a3; stroke-width: 2; stroke-linejoin: round; }
+.aimap-lines .is-dashed { stroke-dasharray: 5 5; }
+.aimap-lines .aimap-tip { fill: #7583a3; stroke: none; }
+.aimap-edge, .aimap-label, .aimap-node { transition: opacity .18s ease; }
+.aimap-edge.is-on path { stroke: #b9c8ff; stroke-width: 3; }
+.aimap-edge.is-on .aimap-tip { fill: #b9c8ff; stroke: none; }
+.aimap-edge.is-off, .aimap-label.is-off { opacity: .12; }
 .aimap-label {
-  position: absolute; transform: translate(-50%, -50%); padding: 1px 6px; border-radius: 6px;
-  background: #0a0f19; color: #b9c4dc; font-size: 13px; line-height: 1.3; white-space: nowrap;
-  pointer-events: none; transition: opacity .18s ease;
+  position: absolute; transform: translate(-50%, -50%); padding: 0 5px;
+  background: #0c1220; color: #c3cde3; font-size: 12px; line-height: 17px;
+  text-align: center; white-space: nowrap; pointer-events: none;
 }
-.aimap-label.is-on { color: #fff; background: #263569; }
-.aimap-label.is-off { opacity: .16; }
+/* Beside a box: one word above the line and one below it */
+.aimap-label.is-split { padding: 0; background: none; line-height: 18px; }
+.aimap-label.is-on { color: #fff; }
 .aimap-node {
-  position: absolute; display: flex; flex-direction: column; justify-content: center;
-  padding: 8px 8px 8px 11px; border: 1px solid #2c3650; border-left: 5px solid var(--field);
-  border-radius: 10px; background: #131b2b; transition: opacity .18s ease, border-color .18s ease;
+  position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 4px 7px; border: 1.5px solid var(--field); border-radius: 16px; background: var(--tint); text-align: center;
 }
-.aimap-node.f-pioneer { background: #2b2018; border-color: var(--field); }
-.aimap-node:hover { border-color: var(--field); }
-.aimap-node.is-on { border-color: #a9bcff; box-shadow: 0 0 0 2px #6685ff; }
-.aimap-node.is-off { opacity: .28; }
-.aimap-hit {
-  position: absolute; inset: 0; width: 100%; height: 100%; padding: 0;
-  border: 0; border-radius: 10px; background: transparent;
-}
-.aimap-top { display: flex; align-items: center; gap: 9px; }
-.aimap-icon { flex: 0 0 38px; width: 38px; height: 38px; }
+.aimap-node.f-pioneer { box-shadow: 0 0 0 3px rgba(255, 159, 85, .22); }
+.aimap-node.is-on { box-shadow: 0 0 0 3px #9db2ff; }
+.aimap-node.is-off { opacity: .22; }
+.aimap-hit { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 15px; background: transparent; }
+.aimap-hit:hover { background: rgba(255, 255, 255, .07); }
 .aimap-icon svg { display: block; width: 100%; height: 100%; }
-.aimap-node .aimap-name { position: relative; z-index: 1; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.2; }
-.aimap-role { margin-top: 7px; color: #cdd5e4; font-size: 14.5px; line-height: 1.35; }
-.aimap-win { margin-top: 5px; color: #ffd977; font-size: 14px; line-height: 1.35; }
+.aimap-node .aimap-icon { position: absolute; top: -14px; left: -13px; width: 29px; height: 29px; pointer-events: none; }
+.aimap-node .aimap-name { position: relative; z-index: 1; font-size: 15px; font-weight: 700; line-height: 18px; white-space: nowrap; }
+.aimap-fact { color: #d3dbeb; font-size: 12px; line-height: 15px; }
+.aimap-win { color: #ffdc82; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; }
 
-/* Detail box and full list */
-.aimap-detail:not(:empty) { margin-top: 14px; }
-.aimap-card {
-  padding: 18px; border: 1px solid #262e40; border-left: 5px solid var(--field);
-  border-radius: 12px; background: #0e1420;
+/* Color key, inside the map */
+.aimap .aimap-key {
+  position: absolute; display: grid; grid-template-columns: auto auto; align-content: center; justify-content: end;
+  gap: 1px 20px; margin: 0; padding: 0; list-style: none;
 }
-.aimap-card .aimap-top { margin-bottom: 12px; }
-.aimap-card .aimap-name { font-size: 18px; font-weight: 700; line-height: 1.25; }
-.aimap-close { margin-left: auto !important; padding: 7px 12px; border: 1px solid #343c51; border-radius: 9px; background: #111725; color: #c3ccdf; font-size: 13px; }
-.aimap-close:hover { color: #fff; border-color: #6685ff; }
-.aimap-card dl { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 6px 12px; margin: 0; font-size: 14px; }
-.aimap-card dt { margin: 0; color: #8f9bb3; font-size: 14px; font-weight: 400; }
-.aimap-card dd { margin: 0; color: #dfe5f1; font-size: 14px; font-style: normal; }
-.aimap-card dd div + div { margin-top: 3px; }
-.aimap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+.aimap .aimap-key li { display: flex; align-items: center; gap: 7px; margin: 0; color: #c3cde3; font-size: 12px; line-height: 18px; }
+.aimap-key i { flex: 0 0 12px; height: 12px; margin: 0 8px; border: 1.5px solid var(--field); border-radius: 4px; background: var(--tint); }
+.aimap-key svg { flex: 0 0 28px; height: 8px; }
 
-.aimap:fullscreen { overflow: auto; padding: 18px 22px; background: #080b13; }
-@media (max-width: 600px) {
-  .aimap-list { grid-template-columns: 1fr; }
-  .aimap-card { padding: 15px; }
-  .aimap-card dl { grid-template-columns: 1fr; gap: 1px; }
-  .aimap-card dd { margin-bottom: 8px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .aimap-edge, .aimap-label, .aimap-node { transition: none; }
-}
+/* Timeline, inside the map */
+.aimap .aimap-time { position: absolute; display: flex; justify-content: space-between; margin: 0; padding: 0; border-top: 2px solid #38435f; list-style: none; }
+.aimap .aimap-time li { position: relative; margin: 0; padding-top: 7px; color: #c3cde3; font-size: 11.5px; line-height: 14px; text-align: center; white-space: pre-line; }
+.aimap-time li::before { content: ""; position: absolute; top: -6px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: #9db2ff; }
+.aimap-time b { display: block; color: #fff; font-size: 12px; }
+
+/* Card that opens over the map, and the list */
+.aimap-detail:not(:empty) { position: absolute; z-index: 3; top: 10px; width: min(350px, calc(100% - 20px)); max-height: calc(100% - 20px); overflow: auto; border-radius: 16px; box-shadow: 0 12px 40px rgba(0, 0, 0, .6); }
+.aimap-detail.on-right { right: 10px; }
+.aimap-detail.on-left { left: 10px; }
+.aimap-card { padding: 16px; border: 1.5px solid var(--field); border-radius: 16px; background: #101727; }
+.aimap-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.aimap-top .aimap-icon { flex: 0 0 34px; height: 34px; }
+.aimap-top .aimap-name { font-size: 17px; font-weight: 700; line-height: 1.25; }
+.aimap-close { margin-left: auto !important; }
+.aimap-card dl { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 5px 10px; margin: 0; }
+.aimap-card dt, .aimap-card dd { margin: 0; font-size: 13.5px; font-style: normal; font-weight: 400; line-height: 1.45; }
+.aimap-card dt { color: #9aa6c0; }
+.aimap-card dd { color: #e3e9f5; }
+.aimap-card dd a { text-decoration: underline; text-underline-offset: 3px; }
+.aimap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+
+.aimap:fullscreen { overflow: auto; padding: 14px 20px; background: #090d18; }
+@media (prefers-reduced-motion: reduce) { .aimap-edge, .aimap-label, .aimap-node { transition: none; } }
 </style>
 
 <!-- TABS: one script runs both sets of tabs -->
@@ -1187,7 +1158,7 @@ author_profile: true
         var tab = group.tabs.find(function (t) { return "#" + t.getAttribute("aria-controls") === hash; });
         if (!tab) { return false; }
         group.open(tab, false);
-        group.section.scrollIntoView();
+        (hash === "#ai-people" ? document.getElementById("ai-people") : group.section).scrollIntoView();
         return true;
       });
     }
@@ -1211,233 +1182,272 @@ author_profile: true
 })();
 </script>
 
-<!-- PEOPLE IN AI: to update the map, change the two lists marked EDIT HERE -->
+<!-- PEOPLE IN AI: to update the map, change the three lists marked EDIT HERE -->
 
 <script>
 (function () {
   "use strict";
 
   /* =====================================================
-     EDIT HERE (1 of 2): THE BOXES
-     id      short name used by the connections list below
-     col,row place on the map: columns 0 to 4, rows 0 to 4
-     field   pioneer, neural, reward, both or org
-     role    short line on the map
-     Every other line shows in the details. Leave one out
-     and it is not shown.
+     EDIT HERE (1 of 3): THE BOXES
+     id       short name used by the connections below
+     col,row  place on the map: columns 0 to 5, rows 0 to 4
+     field    pioneer, neural, reward, both or org
+     fact     short line on the map
+     win      prize line on the map
+     Every other line shows in the card that opens. Leave
+     one out and it is not shown.
   ====================================================== */
   var people = [
-    { id: "shazeer", col: 0, row: 0, field: "neural", icon: "attention",
-      name: "Noam Shazeer", url: "https://noamshazeer.com",
-      role: "AI architecture lead, OpenAI",
-      now: "Lead for AI architecture research, OpenAI (since June 2026)",
-      phd: "No PhD; BS from Duke",
-      start: "Maths and computing",
-      known: "Transformer and mixture-of-experts (both 2017)",
-      founded: "Character.AI (2021)" },
+    { id: "bengio", col: 0, row: 0, field: "neural", icon: "focus",
+      name: "Yoshua Bengio", url: "https://yoshuabengio.org",
+      fact: "Attention, 2014", win: "Turing 2018",
+      now: "Professor, Universit\u00e9 de Montr\u00e9al; Co-President and Scientific Director, LawZero",
+      known: "Attention in translation, with Dzmitry Bahdanau and Kyunghyun Cho (2014)",
+      founded: "Mila, Montreal",
+      prizes: ["Turing Award 2018, with Geoffrey Hinton and Yann LeCun"] },
 
-    { id: "hopfield", col: 2, row: 0, field: "pioneer", icon: "hopfield",
-      name: "John Hopfield", url: "https://ias.edu/node/39386",
-      role: "Professor Emeritus, Princeton",
-      now: "Professor Emeritus, Princeton University",
-      phd: "1958, Cornell, with Albert Overhauser",
-      start: "Physics",
-      known: "Hopfield network (1982)",
-      founded: "Caltech's Computation and Neural Systems PhD program (1986, co-founder)",
-      prizes: ["Nobel Prize in Physics 2024, with Geoffrey Hinton"], win: ["Nobel 2024"] },
-
-    { id: "barto", col: 4, row: 0, field: "reward", icon: "star",
-      name: "Andrew Barto", url: "https://people.cs.umass.edu/~barto/",
-      role: "Professor Emeritus, UMass",
-      now: "Professor Emeritus, UMass Amherst",
-      phd: "1975, Michigan, with Bernard Zeigler",
-      start: "Mathematics",
-      known: "Founding modern reinforcement learning with Sutton (1980s), and their textbook (1998)",
-      prizes: ["Turing Award 2024, with Richard Sutton"], win: ["Turing 2024"] },
-
-    { id: "gomez", col: 0, row: 1, field: "neural", icon: "layers",
-      name: "Aidan Gomez", url: "https://aidangomez.ca",
-      role: "CEO, Cohere",
-      now: "CEO, Cohere",
-      phd: "Oxford (began 2018), with Yarin Gal and Yee Whye Teh",
-      start: "Computer science",
-      known: "Transformer (2017), with Shazeer and others",
-      founded: "Cohere (2019, co-founder)" },
-
-    { id: "hinton", col: 1, row: 1, field: "pioneer", icon: "network",
+    { id: "hinton", col: 1, row: 0, field: "pioneer", icon: "network",
       name: "Geoffrey Hinton", url: "https://www.cs.toronto.edu/~hinton/",
-      role: "Professor Emeritus, Toronto",
+      fact: "Backpropagation, 1986", win: "Nobel '24, Turing '18",
       now: "Professor Emeritus, University of Toronto",
-      phd: "1978, Edinburgh, with Christopher Longuet-Higgins",
-      start: "Psychology",
+      phd: "1978, Edinburgh, with Christopher Longuet-Higgins", start: "Psychology",
       known: "Boltzmann machine (1985) and backpropagation (1986)",
       founded: "Gatsby Unit, UCL (1998); DNNresearch (2012)",
-      prizes: ["Nobel Prize in Physics 2024, with John Hopfield", "Turing Award 2018, with Yann LeCun and Yoshua Bengio"],
-      win: ["Nobel 2024", "Turing 2018"] },
+      prizes: ["Nobel Prize in Physics 2024, with John Hopfield", "Turing Award 2018, with Yann LeCun and Yoshua Bengio"] },
 
-    { id: "sejnowski", col: 2, row: 1, field: "neural", icon: "signals",
+    { id: "sejnowski", col: 2, row: 0, field: "neural", icon: "signals",
       name: "Terry Sejnowski", url: "https://www.salk.edu/scientist/terrence-sejnowski/",
-      role: "Professor, Salk and UCSD",
+      fact: "Boltzmann machine", win: "Brain Prize 2024",
       now: "Professor, Salk Institute and UC San Diego",
-      phd: "1978, Princeton, with John Hopfield",
-      start: "Physics",
-      known: "Boltzmann machine (1985) and ICA signal separation (1995)",
+      phd: "1978, Princeton, with John Hopfield", start: "Physics",
+      known: "Boltzmann machine, with David Ackley and Geoffrey Hinton (1985); ICA signal separation (1995)",
       founded: "The journal Neural Computation (1989)",
-      prizes: ["Brain Prize 2024, with Larry Abbott and Haim Sompolinsky"], win: ["Brain Prize 2024"] },
+      prizes: ["Brain Prize 2024, with Larry Abbott and Haim Sompolinsky"] },
 
-    { id: "sutton", col: 4, row: 1, field: "reward", icon: "bars",
-      name: "Richard Sutton", url: "https://apps.ualberta.ca/directory/person/rsutton",
-      role: "Professor, Alberta; Oak Lab",
-      now: "Professor, University of Alberta; co-founder, Oak Lab",
-      phd: "1984, UMass Amherst, with Andrew Barto",
-      start: "Psychology",
-      known: "Temporal-difference learning (1988)",
-      founded: "Oak Lab (2026, co-founder)",
-      prizes: ["Turing Award 2024, with Andrew Barto"], win: ["Turing 2024"] },
+    { id: "hopfield", col: 3, row: 0, field: "pioneer", icon: "hopfield",
+      name: "John Hopfield", url: "https://ias.edu/node/39386",
+      fact: "Hopfield network, 1982", win: "Nobel 2024",
+      now: "Professor Emeritus, Princeton University",
+      phd: "1958, Cornell, with Albert Overhauser", start: "Physics",
+      known: "Hopfield network (1982)",
+      founded: "Caltech's Computation and Neural Systems PhD program (1986, co-founder)",
+      prizes: ["Nobel Prize in Physics 2024, with Geoffrey Hinton"] },
 
-    { id: "lecun", col: 0, row: 2, field: "neural", icon: "grid",
+    { id: "barto", col: 5, row: 0, field: "reward", icon: "star",
+      name: "Andrew Barto", url: "https://people.cs.umass.edu/~barto/",
+      fact: "Reinforcement learning", win: "Turing 2024",
+      now: "Professor Emeritus, UMass Amherst",
+      phd: "1975, Michigan, with Bernard Zeigler", start: "Mathematics",
+      known: "Founding modern reinforcement learning with Sutton (1980s), and their textbook (1998)",
+      prizes: ["Turing Award 2024, with Richard Sutton"] },
+
+    { id: "lecun", col: 0, row: 1, field: "neural", icon: "grid",
       name: "Yann LeCun", url: "https://yann.lecun.com",
-      role: "Executive Chairman, AMI Labs",
+      fact: "Convolutional nets, 1989", win: "Turing 2018",
       now: "Executive Chairman, AMI Labs; Professor, NYU",
-      phd: "1987, Pierre and Marie Curie University, Paris",
-      start: "Engineering",
+      phd: "1987, Pierre and Marie Curie University, Paris", start: "Engineering",
       known: "Convolutional networks (1989)",
       founded: "Facebook AI Research (2013); AMI Labs (2025, co-founder)",
-      prizes: ["Turing Award 2018, with Geoffrey Hinton and Yoshua Bengio"], win: ["Turing 2018"] },
+      prizes: ["Turing Award 2018, with Geoffrey Hinton and Yoshua Bengio"] },
 
-    { id: "sutskever", col: 1, row: 2, field: "neural", icon: "photo",
+    { id: "sutskever", col: 1, row: 1, field: "neural", icon: "photo",
       name: "Ilya Sutskever", url: "https://www.cs.toronto.edu/~ilya/",
-      role: "CEO, Safe Superintelligence",
+      fact: "AlexNet, 2012\nseq2seq, 2014",
       now: "CEO, Safe Superintelligence",
-      phd: "2013, Toronto, with Geoffrey Hinton",
-      start: "Mathematics",
-      known: "AlexNet (2012) and sequence-to-sequence learning (2014)",
-      founded: "OpenAI (2015, co-founder); Safe Superintelligence (2024, co-founder)" },
+      phd: "2013, Toronto, with Geoffrey Hinton", start: "Mathematics",
+      known: "AlexNet (2012) and sequence-to-sequence learning (2014). Worked at Google Brain from 2013, then OpenAI",
+      founded: "DNNresearch (2012), OpenAI (2015) and Safe Superintelligence (2024), as co-founder" },
 
-    { id: "dayan", col: 2, row: 2, field: "both", icon: "spikes",
+    { id: "krizhevsky", col: 2, row: 1, field: "neural", icon: "chip",
+      name: "Alex Krizhevsky", url: "https://www.cs.toronto.edu/~kriz/",
+      fact: "AlexNet, 2012",
+      known: "AlexNet (2012), with Ilya Sutskever and Geoffrey Hinton",
+      founded: "DNNresearch (2012), with Hinton and Sutskever. Google bought it in March 2013" },
+
+    { id: "gatsby", col: 3, row: 1, field: "org", icon: "flask",
+      name: "Gatsby Unit, UCL", url: "https://www.ucl.ac.uk/life-sciences/gatsby",
+      fact: "London, 1998\nBrains and machines",
+      about: "Founded in 1998 at University College London. Early members: Geoffrey Hinton (founding director), Peter Dayan (director 2002 to 2017), Zoubin Ghahramani and Li Zhaoping." },
+
+    { id: "dayan", col: 4, row: 1, field: "both", icon: "spikes",
       name: "Peter Dayan", url: "https://www.kyb.tuebingen.mpg.de/person/95844/251691",
-      role: "Director, Max Planck Institute",
+      fact: "Dopamine and reward", win: "Brain Prize 2017",
       now: "Director, Max Planck Institute for Biological Cybernetics",
-      phd: "1991, Edinburgh, with David Willshaw",
-      start: "Mathematics",
+      phd: "1991, Edinburgh, with David Willshaw", start: "Mathematics",
       known: "Q-learning convergence proof (1992) and dopamine as reward prediction error (1997)",
-      founded: "Gatsby Unit, UCL (1998, helped found it)",
-      prizes: ["Brain Prize 2017, with Ray Dolan and Wolfram Schultz"], win: ["Brain Prize 2017"] },
+      founded: "Gatsby Unit, UCL (1998, helped found it; director 2002 to 2017)",
+      prizes: ["Brain Prize 2017, with Ray Dolan and Wolfram Schultz"] },
+
+    { id: "sutton", col: 5, row: 1, field: "reward", icon: "bars",
+      name: "Richard Sutton", url: "https://apps.ualberta.ca/directory/person/rsutton",
+      fact: "TD learning, 1988", win: "Turing 2024",
+      now: "Professor, University of Alberta; co-founder, Oak Lab",
+      phd: "1984, UMass Amherst, with Andrew Barto", start: "Psychology",
+      known: "Temporal-difference (TD) learning (1988)",
+      founded: "Oak Lab (2026, co-founder)",
+      prizes: ["Turing Award 2024, with Andrew Barto"] },
+
+    { id: "altman", col: 0, row: 2, field: "org", icon: "rocket",
+      name: "Sam Altman", url: "https://blog.samaltman.com",
+      fact: "with Musk, Brockman,\nSchulman and others",
+      now: "CEO, OpenAI (since 2019)",
+      phd: "No PhD; left Stanford early", start: "Computer science, then startups",
+      known: "Running Y Combinator, then OpenAI",
+      founded: "Loopt (2005, co-founder); OpenAI (2015, co-founder)",
+      about: "OpenAI's other co-founders include Elon Musk, Greg Brockman, John Schulman, Ilya Sutskever, Andrej Karpathy and Wojciech Zaremba." },
+
+    { id: "openai", col: 1, row: 2, field: "org", icon: "chat",
+      name: "OpenAI, 2015", url: "https://openai.com",
+      fact: "GPT-1 to GPT-3\nChatGPT, 2022",
+      about: "Founded in December 2015, with Altman and Musk as first co-chairs and Sutskever as research director. Made GPT-1 (2018), GPT-2 (2019), GPT-3 (2020), InstructGPT and ChatGPT (2022)." },
+
+    { id: "brain", col: 2, row: 2, field: "org", icon: "cubes",
+      name: "Google Brain, 2011", url: "https://en.wikipedia.org/wiki/Google_Brain",
+      fact: "Jeff Dean, Andrew Ng,\nGreg Corrado",
+      about: "Started in 2011 by Jeff Dean, Andrew Ng and Greg Corrado, who has a PhD in neuroscience. Hinton, Sutskever and Krizhevsky joined Google in 2013. Merged with DeepMind in 2023." },
 
     { id: "hassabis", col: 3, row: 2, field: "both", icon: "protein",
       name: "Demis Hassabis", url: "https://www.demishassabis.com",
-      role: "Chair, Google DeepMind",
+      fact: "AlphaFold 2, 2020", win: "Nobel 2024",
       now: "Chair, Google DeepMind; Chief Scientist, Alphabet; CEO, Isomorphic Labs",
-      phd: "2009, UCL, with Eleanor Maguire",
-      start: "Computer science",
+      phd: "2009, UCL, with Eleanor Maguire", start: "Computer science",
       known: "AlphaFold 2 (2020)",
       founded: "Elixir Studios (1998); DeepMind (2010, co-founder); Isomorphic Labs (2021)",
-      prizes: ["Nobel Prize in Chemistry 2024, with John Jumper and David Baker"], win: ["Nobel 2024"] },
+      prizes: ["Nobel Prize in Chemistry 2024, with John Jumper and David Baker"] },
 
-    { id: "silver", col: 4, row: 2, field: "reward", icon: "stones",
-      name: "David Silver", url: "https://davidstarsilver.wordpress.com/",
-      role: "CEO, Ineffable Intelligence",
-      now: "CEO, Ineffable Intelligence; Professor, UCL",
-      phd: "2009, Alberta, with Richard Sutton",
-      start: "Computer science",
-      known: "AlphaGo (2016) and AlphaZero (2017)",
-      founded: "Elixir Studios (1998, co-founder); Ineffable Intelligence (2025)",
-      prizes: ["ACM Prize in Computing 2019"], win: ["ACM Prize 2019"] },
-
-    { id: "altman", col: 0, row: 3, field: "org", icon: "rocket",
-      name: "Sam Altman", url: "https://blog.samaltman.com",
-      role: "CEO, OpenAI",
-      now: "CEO, OpenAI (since 2019)",
-      phd: "No PhD; left Stanford early",
-      start: "Computer science, then startups",
-      known: "Running Y Combinator, then OpenAI",
-      founded: "Loopt (2005, co-founder); OpenAI (2015, co-founder)" },
-
-    { id: "openai", col: 1, row: 3, field: "org", icon: "chat",
-      name: "OpenAI", url: "https://openai.com",
-      role: "Founded 2015. Makes ChatGPT",
-      about: "Founded in December 2015. Co-founders include Sam Altman, Ilya Sutskever, Greg Brockman and Elon Musk. Makes ChatGPT (2022)." },
-
-    { id: "guez", col: 2, row: 3, field: "both", icon: "tree",
+    { id: "guez", col: 4, row: 2, field: "both", icon: "tree",
       name: "Arthur Guez", url: "https://acguez.github.io/",
-      role: "Researcher, Periodic Labs",
+      fact: "Bayes-adaptive\nplanning, 2012",
       now: "Member of Technical Staff, Periodic Labs",
-      phd: "2015, Gatsby Unit, UCL, with Peter Dayan (first supervisor) and David Silver (second)",
-      start: "Computer science",
+      phd: "2015, Gatsby Unit, UCL, with Peter Dayan (first supervisor) and David Silver (second)", start: "Computer science",
       known: "Bayes-adaptive planning (2012)" },
 
-    { id: "alphago", col: 3, row: 3, field: "org", icon: "board",
-      name: "AlphaGo paper", url: "https://doi.org/10.1038/nature16961",
-      role: "Nature, 2016",
+    { id: "silver", col: 5, row: 2, field: "reward", icon: "stones",
+      name: "David Silver", url: "https://davidstarsilver.wordpress.com/",
+      fact: "AlphaGo, AlphaZero", win: "ACM Prize 2019",
+      now: "CEO, Ineffable Intelligence; Professor, UCL",
+      phd: "2009, Alberta, with Richard Sutton", start: "Computer science",
+      known: "AlphaGo (2016) and AlphaZero (2017). Advised DeepMind from 2010 and joined full time in 2013",
+      founded: "Elixir Studios (1998, co-founder); Ineffable Intelligence (2025)",
+      prizes: ["ACM Prize in Computing 2019"] },
+
+    { id: "brown", col: 0, row: 3, field: "neural", icon: "scale",
+      name: "Tom Brown", url: "https://www.alphaxiv.org/@tom-b-brown",
+      fact: "GPT-3, 2020",
+      now: "Chief Compute Officer, Anthropic",
+      known: "Leading the engineering of GPT-3, and first author of its paper (2020)",
+      founded: "Anthropic (2021, co-founder)" },
+
+    { id: "radford", col: 1, row: 3, field: "neural", icon: "typing",
+      name: "Alec Radford", url: "https://en.wikipedia.org/wiki/Alec_Radford",
+      fact: "DCGAN, 2015\nGPT-1 and GPT-2",
+      known: "DCGAN, with Luke Metz and Soumith Chintala (2015); sentiment neuron (2017); first author of GPT-1 (2018) and GPT-2 (2019)",
+      about: "At OpenAI from 2016 to December 2024." },
+
+    { id: "transformer", col: 2, row: 3, field: "org", icon: "attention",
+      name: "Transformer, 2017", url: "https://arxiv.org/abs/1706.03762",
+      fact: "Vaswani, Shazeer,\nGomez and 5 others",
+      about: "The paper \"Attention Is All You Need\". Its eight authors went on to very different places.",
+      authors: [["Ashish Vaswani"], ["Noam Shazeer", "https://noamshazeer.com"], ["Niki Parmar"], ["Jakob Uszkoreit"], ["Llion Jones"], ["Aidan Gomez", "https://aidangomez.ca"], ["\u0141ukasz Kaiser"], ["Illia Polosukhin"]] },
+
+    { id: "deepmind", col: 3, row: 3, field: "org", icon: "joystick",
+      name: "DeepMind, 2010", url: "https://en.wikipedia.org/wiki/Google_DeepMind",
+      fact: "with Shane Legg,\nMustafa Suleyman",
+      about: "Founded in 2010 by Demis Hassabis, Shane Legg and Mustafa Suleyman. Bought by Google in 2014. Made DQN (2013, 2015), AlphaGo (2016), AlphaZero (2017) and AlphaFold 2 (2020)." },
+
+    { id: "alphago", col: 4, row: 3, field: "org", icon: "board",
+      name: "AlphaGo, 2016", url: "https://doi.org/10.1038/nature16961",
+      fact: "Both fields meet here",
       about: "Published in Nature in January 2016. Four people on this map are co-authors: David Silver, Arthur Guez, Ilya Sutskever and Demis Hassabis." },
 
-    { id: "deepmind", col: 4, row: 3, field: "org", icon: "joystick",
-      name: "Google DeepMind", url: "https://deepmind.google",
-      role: "Founded 2010 as DeepMind",
-      about: "Founded as DeepMind in 2010 by Demis Hassabis, Shane Legg and Mustafa Suleyman. Bought by Google in 2014." },
+    { id: "anthropic", col: 0, row: 4, field: "org", icon: "shield",
+      name: "Anthropic, 2021", url: "https://www.anthropic.com",
+      fact: "Claude, 2023",
+      about: "Founded in 2021 by seven former OpenAI staff, including Dario Amodei, his sister Daniela Amodei and Tom Brown. Makes Claude (2023)." },
 
     { id: "amodei", col: 1, row: 4, field: "neural", icon: "chart",
       name: "Dario Amodei", url: "https://darioamodei.com/",
-      role: "CEO, Anthropic",
+      fact: "GPT-2 and GPT-3",
       now: "CEO, Anthropic",
-      phd: "2011, Princeton (biophysics), with Michael Berry and William Bialek; postdoc at Stanford",
-      start: "Physics",
-      known: "Leading the GPT-2 and GPT-3 work at OpenAI",
+      phd: "2011, Princeton (biophysics), with Michael Berry and William Bialek; postdoc at Stanford", start: "Physics",
+      known: "Leading the GPT-2 and GPT-3 work at OpenAI, where he was VP of Research",
       founded: "Anthropic (2021, co-founder)" },
 
-    { id: "anthropic", col: 2, row: 4, field: "org", icon: "shield",
-      name: "Anthropic", url: "https://www.anthropic.com",
-      role: "Founded 2021. Makes Claude",
-      about: "Founded in 2021 by Dario Amodei, his sister Daniela Amodei and other former OpenAI staff. Makes Claude (2023)." }
+    { id: "gdm", col: 3, row: 4, field: "org", icon: "merge",
+      name: "Google DeepMind", url: "https://deepmind.google",
+      fact: "Gemini, 2023",
+      about: "Formed in April 2023 from Google Brain and DeepMind. Makes Gemini (December 2023)." }
   ];
 
   /* =====================================================
-     EDIT HERE (2 of 2): THE CONNECTIONS
+     EDIT HERE (2 of 3): THE CONNECTIONS
      from, to  ids from the list above
      type      phd (arrow), postdoc (dashed arrow),
                arrow, or link (plain line)
-     label     words on the line
-     fromSays, toSays  words in the details, seen from the
+     label     words on the line; between two boxes in a row,
+               \n puts one word above the line and one below
+     fromSays, toSays  words in the card, seen from the
                "from" box and from the "to" box (optional)
-     Neighbors join up by themselves. The other settings
-     (path, a, b, lane, at) only move a line or its label
-     so that lines do not cross boxes.
+     Boxes next to each other join up by themselves. The
+     other settings (path, a, b, dx, dy) only move a line or
+     its label so that lines do not cross boxes.
   ====================================================== */
   var links = [
-    { from: "hopfield", to: "hinton", type: "link", label: "shared 2024 Nobel", path: "side-top", b: 48 },
-    { from: "shazeer", to: "hinton", type: "link", label: "co-authors, 2017", path: "side-top", b: -48 },
-    { from: "hopfield", to: "sejnowski", type: "phd" },
-    { from: "hinton", to: "sejnowski", type: "link", label: "co-authors", toSays: "Co-author, Boltzmann machine (1985)", fromSays: "Co-author, Boltzmann machine (1985)" },
-    { from: "hinton", to: "gomez", type: "arrow", label: "intern", fromSays: "Intern, Google Brain", toSays: "Mentor, Google Brain" },
+    { from: "hinton", to: "bengio", type: "link", label: "Turing\n2018", fromSays: "Shared the 2018 Turing Award", toSays: "Shared the 2018 Turing Award" },
+    { from: "hinton", to: "sejnowski", type: "link", label: "1985\npaper", fromSays: "Co-author, Boltzmann machine (1985)", toSays: "Co-author, Boltzmann machine (1985)" },
+    { from: "hopfield", to: "sejnowski", type: "phd", label: "PhD\nstudent" },
+    { from: "sejnowski", to: "dayan", type: "postdoc", label: "postdoc, Sejnowski", path: "over", lane: 19, b: -14, dy: -11 },
+    { from: "hinton", to: "dayan", type: "postdoc", label: "then with Hinton", path: "over", lane: 8, b: 14, dy: 11 },
+    { from: "hinton", to: "lecun", type: "postdoc", dx: -4 },
     { from: "hinton", to: "sutskever", type: "phd" },
-    { from: "hinton", to: "lecun", type: "postdoc", a: -48 },
-    { from: "hinton", to: "dayan", type: "postdoc", a: 48, b: -48 },
-    { from: "sejnowski", to: "dayan", type: "postdoc" },
-    { from: "dayan", to: "hassabis", type: "postdoc", fromSays: "Postdoctoral fellow, Gatsby Unit (2009)" },
-    { from: "hassabis", to: "silver", type: "link", label: "friends", fromSays: "Friend since Cambridge", toSays: "Friend since Cambridge" },
+    { from: "hinton", to: "krizhevsky", type: "phd", dx: 18 },
+    { from: "hinton", to: "gatsby", type: "arrow", label: "founding director", b: -52, dx: 122, fromSays: "Founding director, 1998 to 2001", toSays: "Founding director, 1998 to 2001" },
+    { from: "hopfield", to: "gatsby", type: "arrow", label: "founding adviser", dx: 14, fromSays: "Founding adviser", toSays: "Founding adviser" },
+    { from: "dayan", to: "gatsby", type: "arrow", label: "first\nteam", fromSays: "Founding member, later director", toSays: "Founding member, later director" },
     { from: "barto", to: "sutton", type: "phd" },
     { from: "sutton", to: "silver", type: "phd" },
+    { from: "sutskever", to: "openai", type: "arrow", label: "co-founder", fromSays: "Co-founder and research director", toSays: "Co-founder and research director" },
+    { from: "altman", to: "openai", type: "arrow", label: "co-\nfounder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" },
+    { from: "krizhevsky", to: "brain", type: "arrow", label: "joined 2013", fromSays: "Joined Google in 2013", toSays: "Joined Google in 2013" },
+    { from: "gatsby", to: "hassabis", type: "postdoc", fromSays: "Postdoc here", toSays: "Postdoc here; met Shane Legg" },
     { from: "dayan", to: "guez", type: "phd", fromSays: "PhD student (first supervisor)", toSays: "PhD supervisor (first)" },
-    { from: "silver", to: "guez", type: "phd", label: "PhD, 2nd supervisor", a: -48, b: 48, lane: 0.72, at: 0.27,
-      fromSays: "PhD student (second supervisor)", toSays: "PhD supervisor (second)" },
-    { from: "sutskever", to: "alphago", type: "link", label: "co-author", a: 48, b: -48, lane: 0.28, at: 0.2 },
-    { from: "hassabis", to: "alphago", type: "link", label: "co-author" },
+    { from: "silver", to: "guez", type: "phd", label: "2nd PhD\nadvisor", fromSays: "PhD student (second supervisor)", toSays: "PhD supervisor (second)" },
+    { from: "openai", to: "radford", type: "arrow", label: "hired 2016", fromSays: "Hired in 2016", toSays: "Joined in 2016" },
+    { from: "openai", to: "brown", type: "arrow", label: "GPT-3 lead", a: -48, dx: -4, fromSays: "Led GPT-3 engineering", toSays: "Led GPT-3 engineering here" },
+    { from: "brain", to: "transformer", type: "arrow", label: "made here", fromSays: "Made here and at Google Research", toSays: "Made here and at Google Research" },
+    { from: "transformer", to: "radford", type: "arrow", label: "used in\nGPT", fromSays: "Used it to build GPT-1", toSays: "Used for GPT-1" },
+    { from: "hassabis", to: "deepmind", type: "arrow", label: "co-founder" },
     { from: "guez", to: "alphago", type: "link", label: "co-author" },
-    { from: "alphago", to: "deepmind", type: "link", label: "made at", fromSays: "Made here", toSays: "Made here" },
-    { from: "silver", to: "deepmind", type: "link", label: "led RL team", fromSays: "Led its reinforcement learning team", toSays: "Led its reinforcement learning team" },
-    { from: "sutskever", to: "openai", type: "arrow", label: "co-founder" },
-    { from: "altman", to: "openai", type: "arrow", label: "co-founder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" },
-    { from: "openai", to: "amodei", type: "arrow", label: "staff, 2016 to 2020", fromSays: "Staff, 2016 to 2020; VP of Research", toSays: "Worked here, 2016 to 2020; VP of Research" },
-    { from: "amodei", to: "anthropic", type: "arrow", label: "co-founder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" }
+    { from: "silver", to: "alphago", type: "arrow", label: "led the project", path: "down-side", fromSays: "Led the project", toSays: "Led the project" },
+    { from: "deepmind", to: "alphago", type: "arrow", label: "made\nhere", fromSays: "Made here", toSays: "Made here" },
+    { from: "radford", to: "amodei", type: "link", label: "wrote GPT-2 together", fromSays: "Co-author, GPT-2 and GPT-3", toSays: "Co-author, GPT-2 and GPT-3" },
+    { from: "brown", to: "anthropic", type: "arrow", label: "co-founder", fromSays: "Co-founder", toSays: "Co-founder" },
+    { from: "amodei", to: "anthropic", type: "arrow", label: "co-\nfounder", fromSays: "Co-founder and CEO", toSays: "Co-founder and CEO" },
+    { from: "deepmind", to: "gdm", type: "arrow", label: "merged 2023", dx: 16, fromSays: "Merged into it, 2023", toSays: "Merged into it, 2023" },
+    { from: "brain", to: "gdm", type: "arrow", label: "merged 2023", path: "side-side", fromSays: "Merged into it, 2023", toSays: "Merged into it, 2023" }
+  ];
+
+  /* =====================================================
+     EDIT HERE (3 of 3): THE TIMELINE (\n starts a new line)
+  ====================================================== */
+  var timeline = [
+    ["1952", "Hodgkin-\nHuxley"], ["1982", "Hopfield\nnetwork"], ["1985", "Boltzmann\nmachine"], ["1986", "Backprop"],
+    ["1998", "Gatsby\nUnit"], ["2010", "DeepMind"], ["2011", "Google\nBrain"], ["2012", "AlexNet"], ["2014", "Attention\nseq2seq"],
+    ["2015", "OpenAI\nDCGAN"], ["2016", "AlphaGo"], ["2017", "Transformer"], ["2018", "GPT-1\nBERT"], ["2019", "GPT-2"],
+    ["2020", "GPT-3\nAlphaFold 2"], ["2021", "Anthropic"], ["2022", "ChatGPT"], ["2023", "Claude\nGemini"], ["2024", "Nobel\nPrizes"]
   ];
 
   /* ============ Nothing below needs editing ============ */
 
   var fields = [
     ["pioneer", "Pioneers of neural networks"], ["neural", "Neural networks"],
-    ["reward", "Reinforcement learning"], ["both", "Links both fields"],
-    ["org", "Company, paper or business leader"]
+    ["reward", "Reinforcement learning"], ["both", "Links both fields"], ["org", "Company, unit or paper"]
   ];
+  var typeWords = {
+    phd: ["PhD student", "PhD student", "PhD supervisor"],
+    postdoc: ["postdoc", "Postdoc", "Postdoc supervisor"]
+  };
 
   var ring = '<circle cx="50" cy="50" r="46" fill="#fff"/>';
   var icons = {
@@ -1445,7 +1455,6 @@ author_profile: true
     network: ring + '<path d="M22 36 50 26 78 50 M22 36 50 50 78 50 M22 36 50 74 78 50 M22 64 50 26 M22 64 50 50 M22 64 50 74" stroke-width="2"/><g fill="#4a7fb5"><circle cx="22" cy="36" r="7"/><circle cx="22" cy="64" r="7"/></g><g fill="#d9772b"><circle cx="50" cy="26" r="7"/><circle cx="50" cy="50" r="7"/><circle cx="50" cy="74" r="7"/></g><circle cx="78" cy="50" r="7" fill="#2f7d6b"/>',
     star: ring + '<path d="M50 20 59 40 80 42 64 56 69 77 50 66 31 77 36 56 20 42 41 40Z" fill="#e8b437"/>',
     attention: ring + '<path d="M24 58Q50 14 76 58 M24 58Q37 38 50 58 M50 58Q63 38 76 58" stroke="#c8553d"/><g fill="#4a7fb5"><rect x="15" y="60" width="18" height="12"/><rect x="41" y="60" width="18" height="12"/><rect x="67" y="60" width="18" height="12"/></g>',
-    layers: ring + '<rect x="28" y="66" width="44" height="12" fill="#4a7fb5"/><rect x="28" y="51" width="44" height="12" fill="#2f7d6b"/><rect x="28" y="36" width="44" height="12" fill="#e8b437"/><rect x="28" y="21" width="44" height="12" fill="#c8553d"/>',
     signals: ring + '<path d="M18 38Q26 18 34 38 42 58 50 38 58 18 66 38 74 58 82 38" stroke="#4a7fb5" stroke-width="5"/><path d="M22 74V60H36V74H50V60H64V74H78" stroke="#c8553d" stroke-width="5"/>',
     bars: ring + '<rect x="22" y="60" width="12" height="16" fill="#9ccfb8"/><rect x="37" y="48" width="12" height="28" fill="#68b392"/><rect x="52" y="38" width="12" height="38" fill="#448f70"/><rect x="67" y="30" width="12" height="46" fill="#2f7d6b"/><path d="M20 25H80" stroke="#c8553d"/>',
     grid: ring + '<rect x="24" y="24" width="52" height="52" fill="#cfe0f0"/><path d="M37 24V76M50 24V76M63 24V76M24 37H76M24 50H76M24 63H76" stroke-width="1.5"/><rect x="37" y="37" width="26" height="26" fill="#d9772b"/>',
@@ -1459,111 +1468,109 @@ author_profile: true
     chat: '<path d="M20 16H80Q90 16 90 26V60Q90 70 80 70H48L30 88V70H20Q10 70 10 60V26Q10 16 20 16Z" fill="#fff"/><circle cx="32" cy="43" r="6" fill="#2f7d6b"/><circle cx="50" cy="43" r="6" fill="#e0a030"/><circle cx="68" cy="43" r="6" fill="#c8553d"/>',
     shield: '<path d="M50 8 84 20V48Q84 76 50 92 16 76 16 48V20Z" fill="#4a7fb5"/><path d="M34 50 46 62 68 36" stroke="#fff" stroke-width="8"/>',
     joystick: '<path d="M46 34H54V64H46Z" fill="#bbb"/><circle cx="50" cy="24" r="14" fill="#c8553d"/><path d="M18 64H82L90 88H10Z" fill="#6b7fa6"/><ellipse cx="72" cy="75" rx="7" ry="4" fill="#e0a030"/>',
-    board: '<rect x="8" y="8" width="84" height="84" fill="#e3b566"/><path d="M20 20H80M20 40H80M20 60H80M20 80H80M20 20V80M40 20V80M60 20V80M80 20V80" stroke-width="1.5"/><g fill="#222"><circle cx="40" cy="40" r="9"/><circle cx="60" cy="60" r="9"/><circle cx="80" cy="60" r="9"/></g><g fill="#fff"><circle cx="60" cy="40" r="9"/><circle cx="40" cy="60" r="9"/></g>'
+    board: '<rect x="8" y="8" width="84" height="84" fill="#e3b566"/><path d="M20 20H80M20 40H80M20 60H80M20 80H80M20 20V80M40 20V80M60 20V80M80 20V80" stroke-width="1.5"/><g fill="#222"><circle cx="40" cy="40" r="9"/><circle cx="60" cy="60" r="9"/><circle cx="80" cy="60" r="9"/></g><g fill="#fff"><circle cx="60" cy="40" r="9"/><circle cx="40" cy="60" r="9"/></g>',
+    focus: ring + '<path d="M24 34H76M24 66H76" stroke="#9fb3cc" stroke-width="6"/><rect x="20" y="42" width="60" height="16" rx="6" fill="#e8b437"/><path d="M30 50H58" stroke-width="5"/>',
+    chip: ring + '<path d="M38 20V80M50 20V80M62 20V80M20 38H80M20 50H80M20 62H80" stroke-width="4"/><rect x="30" y="30" width="40" height="40" rx="5" fill="#2f7d6b"/><rect x="41" y="41" width="18" height="18" fill="#e8b437"/>',
+    flask: ring + '<path d="M42 20H58M45 20V42L27 74Q25 80 32 80H68Q75 80 73 74L55 42V20" fill="#eef4fb"/><path d="M36 60H64L71 76H29Z" fill="#c8553d"/><circle cx="46" cy="68" r="3" fill="#fff"/><circle cx="57" cy="71" r="4" fill="#fff"/>',
+    cubes: ring + '<rect x="24" y="24" width="24" height="24" rx="4" fill="#4a7fb5"/><rect x="52" y="24" width="24" height="24" rx="4" fill="#e8b437"/><rect x="24" y="52" width="24" height="24" rx="4" fill="#2f7d6b"/><rect x="52" y="52" width="24" height="24" rx="4" fill="#c8553d"/>',
+    scale: ring + '<circle cx="26" cy="64" r="6" fill="#9ccfb8"/><circle cx="43" cy="58" r="10" fill="#4a7fb5"/><circle cx="68" cy="46" r="16" fill="#d9772b"/>',
+    typing: ring + '<rect x="18" y="30" width="64" height="40" rx="8" fill="#eef4fb"/><path d="M28 44H50M28 56H42" stroke="#4a7fb5" stroke-width="5"/><path d="M60 40V60" stroke="#c8553d" stroke-width="6"/>',
+    merge: ring + '<path d="M28 24V36Q28 50 50 52V76" stroke="#4a7fb5" stroke-width="8"/><path d="M72 24V36Q72 50 50 52" stroke="#d9772b" stroke-width="8"/><path d="M38 66 50 80 62 66" stroke="#4a7fb5" stroke-width="8"/>'
   };
 
-  var typeWords = {
-    phd: ["PhD student", "PhD student", "PhD supervisor"],
-    postdoc: ["postdoc", "Postdoc", "Postdoc supervisor"]
-  };
-
-  var boxW = 194, boxH = 150, gapX = 72, gapY = 84, edge = 8;
+  var boxW = 154, boxH = 72, gapX = 50, gapY = 38, padX = 18, padTop = 36;
   var byId = {};
   people.forEach(function (p) {
-    p.x = edge + p.col * (boxW + gapX);
-    p.y = edge + p.row * (boxH + gapY);
+    p.x = padX + p.col * (boxW + gapX);
+    p.y = padTop + p.row * (boxH + gapY);
     p.cx = p.x + boxW / 2;
     p.cy = p.y + boxH / 2;
     byId[p.id] = p;
   });
-  var stageW = Math.max.apply(null, people.map(function (p) { return p.x + boxW; })) + edge;
-  var stageH = Math.max.apply(null, people.map(function (p) { return p.y + boxH; })) + edge;
+  var stageW = 2 * padX + 6 * boxW + 5 * gapX;
+  var mapEnd = padTop + 5 * boxH + 4 * gapY;
+  var stageH = mapEnd + 76;
 
   function esc(text) {
     return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
+  function lineBreaks(text) { return esc(text).replace(/\n/g, "<br>"); }
   function iconSvg(name) {
     return '<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' + (icons[name] || ring) + '</svg>';
   }
-  function nameLink(p) {
-    return '<a class="aimap-name" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(p.name) + '</a>';
+  function link(text, url, cls) {
+    return '<a' + (cls ? ' class="' + cls + '"' : "") + ' href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(text) + '</a>';
   }
 
   /* Works out the corner points of one line and where its label sits */
-  function route(link) {
-    var f = byId[link.from], t = byId[link.to];
-    var a = link.a || 0, b = link.b || 0, points, label;
-    var side;
-    if (link.path === "side-top") {
-      side = t.cx > f.cx ? 1 : -1;
-      points = [[f.cx + side * boxW / 2, f.cy], [t.cx + b, f.cy], [t.cx + b, t.y]];
-      label = [(points[0][0] + points[1][0]) / 2, f.cy];
+  function route(l) {
+    var f = byId[l.from], t = byId[l.to], a = l.a || 0, b = l.b || 0;
+    var side = t.cx > f.cx ? 1 : -1, points, label, split = false, x, y;
+    if (l.path === "over") {
+      points = [[f.cx, f.y], [f.cx, l.lane], [t.cx + b, l.lane], [t.cx + b, t.y]];
+      label = [t.cx, byId.hopfield.cy];
+    } else if (l.path === "down-side") {
+      points = [[f.cx, f.y + boxH], [f.cx, t.cy], [t.cx - side * boxW / 2, t.cy]];
+      label = [(f.cx + t.cx - side * boxW / 2) / 2 + 4, t.cy];
+    } else if (l.path === "side-side") {
+      x = f.x + boxW + gapX / 2 - 4;
+      points = [[f.x + boxW, f.cy], [x, f.cy], [x, t.cy], [t.x, t.cy]];
+      label = [x, t.y - gapY / 2];
     } else if (f.row === t.row) {
-      side = t.cx > f.cx ? 1 : -1;
       points = [[f.cx + side * boxW / 2, f.cy], [t.cx - side * boxW / 2, t.cy]];
-      label = [(points[0][0] + points[1][0]) / 2, f.cy - 13];
+      label = [(points[0][0] + points[1][0]) / 2, f.cy];
+      split = true;
     } else {
-      var down = t.row > f.row;
-      var y1 = down ? f.y + boxH : f.y, y2 = down ? t.y : t.y + boxH;
-      if (f.col === t.col && a === b) {
-        points = [[f.cx + a, y1], [t.cx + b, y2]];
-        label = [f.cx + a, (y1 + y2) / 2];
-      } else {
-        var y = y1 + (y2 - y1) * (link.lane || 0.5);
-        points = [[f.cx + a, y1], [f.cx + a, y], [t.cx + b, y], [t.cx + b, y2]];
-        label = [points[1][0] + (points[2][0] - points[1][0]) * (link.at || 0.5), y];
-      }
+      y = f.y + boxH + gapY / 2;
+      points = f.col === t.col ? [[f.cx, f.y + boxH], [t.cx, t.y]] :
+        [[f.cx + a, f.y + boxH], [f.cx + a, y], [t.cx + b, y], [t.cx + b, t.y]];
+      label = [(f.cx + a + t.cx + b) / 2, y - (f.col === t.col ? 2 : 0)];
     }
-    return { points: points, label: label };
+    return { points: points, label: [label[0] + (l.dx || 0), label[1] + (l.dy || 0)], split: split };
   }
 
   function start() {
     var root = document.getElementById("aimap");
     if (!root) { return; }
-    var viewport = root.querySelector(".aimap-viewport");
-    var sizer = root.querySelector(".aimap-sizer");
-    var stage = root.querySelector(".aimap-stage");
-    var detail = root.querySelector(".aimap-detail");
-    var list = root.querySelector(".aimap-list");
-    var mapView = root.querySelector(".aimap-mapview");
-    var zoomBar = root.querySelector(".aimap-zoom");
-    var scale = 1, fitted = true, selected = null, viewChosen = false;
+    var viewport = root.querySelector(".aimap-viewport"), sizer = root.querySelector(".aimap-sizer");
+    var stage = root.querySelector(".aimap-stage"), detail = root.querySelector(".aimap-detail");
+    var list = root.querySelector(".aimap-list"), mapView = root.querySelector(".aimap-mapview");
+    var full = root.querySelector("[data-aimap-full]");
+    var selected = null, viewChosen = false;
 
-    root.querySelector(".aimap-key").innerHTML = fields.map(function (f) {
-      return '<li class="f-' + f[0] + '"><i></i>' + f[1] + '</li>';
-    }).join("") +
-      '<li><svg viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4H22" stroke="#aeb9d5" stroke-width="2"/><path d="M21 0 30 4 21 8Z" fill="#aeb9d5"/></svg>PhD or role</li>' +
-      '<li><svg viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4H22" stroke="#aeb9d5" stroke-width="2" stroke-dasharray="5 4"/><path d="M21 0 30 4 21 8Z" fill="#aeb9d5"/></svg>Postdoc</li>' +
-      '<li><svg viewBox="0 0 30 8" aria-hidden="true"><path d="M0 4H30" stroke="#aeb9d5" stroke-width="2"/></svg>Worked together or shared</li>';
-
-    /* Lines, labels and boxes */
+    /* Lines, labels, boxes, color key and timeline */
     var lines = "", labels = "";
-    links.forEach(function (link, i) {
-      var r = route(link), p = r.points, n = p.length;
-      var end = p[n - 1], before = p[n - 2], tip = "";
-      var dx = Math.sign(end[0] - before[0]), dy = Math.sign(end[1] - before[1]);
-      var words = link.label || typeWords[link.type][0];
-      var drawn = p.slice();
-      if (link.type !== "link") {
-        var bx = end[0] - dx * 11, by = end[1] - dy * 11;
-        tip = '<path class="aimap-tip" d="M' + end[0] + " " + end[1] + "L" + (bx - dy * 6) + " " + (by - dx * 6) + "L" + (bx + dy * 6) + " " + (by + dx * 6) + 'Z"/>';
-        drawn[n - 1] = [end[0] - dx * 8, end[1] - dy * 8];
+    links.forEach(function (l, i) {
+      var r = route(l), p = r.points, n = p.length, end = p[n - 1], before = p[n - 2], tip = "";
+      var dx = Math.sign(end[0] - before[0]), dy = Math.sign(end[1] - before[1]), drawn = p.slice();
+      if (l.type !== "link") {
+        var bx = end[0] - dx * 9, by = end[1] - dy * 9;
+        tip = '<path class="aimap-tip" d="M' + end[0] + " " + end[1] + "L" + (bx - dy * 5) + " " + (by - dx * 5) + "L" + (bx + dy * 5) + " " + (by + dx * 5) + 'Z"/>';
+        drawn[n - 1] = [end[0] - dx * 7, end[1] - dy * 7];
       }
-      lines += '<g class="aimap-edge" data-link="' + i + '"><path' + (link.type === "postdoc" ? ' class="is-dashed"' : "") + ' d="M' + drawn.map(function (q) { return q[0] + " " + q[1]; }).join("L") + '"/>' + tip + '</g>';
-      labels += '<span class="aimap-label" data-link="' + i + '" style="left:' + r.label[0] + 'px;top:' + r.label[1] + 'px">' + esc(words) + '</span>';
+      lines += '<g class="aimap-edge" data-link="' + i + '"><path' + (l.type === "postdoc" ? ' class="is-dashed"' : "") + ' d="M' + drawn.map(function (q) { return q[0] + " " + q[1]; }).join("L") + '"/>' + tip + '</g>';
+      labels += '<span class="aimap-label' + (r.split ? " is-split" : "") + '" data-link="' + i + '" style="left:' + r.label[0] + 'px;top:' + r.label[1] + 'px">' + lineBreaks(l.label || typeWords[l.type][0]) + '</span>';
     });
     var boxes = people.map(function (p) {
       return '<div class="aimap-node f-' + p.field + '" data-id="' + p.id + '" style="left:' + p.x + 'px;top:' + p.y + 'px;width:' + boxW + 'px;height:' + boxH + 'px">' +
-        '<button type="button" class="aimap-hit" aria-pressed="false" aria-label="Show connections of ' + esc(p.name) + '"></button>' +
-        '<div class="aimap-top"><span class="aimap-icon">' + iconSvg(p.icon) + '</span>' + nameLink(p) + '</div>' +
-        '<div class="aimap-role">' + esc(p.role) + '</div>' +
-        (p.win ? '<div class="aimap-win">\uD83C\uDFC6 ' + p.win.map(esc).join(" \u00B7 ") + '</div>' : "") + '</div>';
+        '<button type="button" class="aimap-hit" aria-pressed="false" aria-label="Show details of ' + esc(p.name) + '"></button>' +
+        '<span class="aimap-icon">' + iconSvg(p.icon) + '</span>' + link(p.name, p.url, "aimap-name") +
+        '<div class="aimap-fact">' + lineBreaks(p.fact) + '</div>' +
+        (p.win ? '<div class="aimap-win">\uD83C\uDFC6 ' + esc(p.win) + '</div>' : "") + '</div>';
     }).join("");
+    function sample(dash, head) {
+      return '<svg viewBox="0 0 28 8" aria-hidden="true"><path d="M0 4H' + (head ? 21 : 28) + '" stroke="#c3cde3" stroke-width="2"' + (dash ? ' stroke-dasharray="4 4"' : "") + '/>' + (head ? '<path d="M20 0 28 4 20 8Z" fill="#c3cde3"/>' : "") + '</svg>';
+    }
+    var key = '<ul class="aimap-key" aria-label="Color key" style="right:' + padX + 'px;top:' + (mapEnd - boxH) + 'px;height:' + boxH + 'px">' +
+      fields.map(function (f) { return '<li class="f-' + f[0] + '"><i></i>' + f[1] + '</li>'; }).join("") +
+      '<li>' + sample(false, true) + 'Student, founder or role</li><li>' + sample(true, true) + 'Postdoc</li><li>' + sample(false, false) + 'Worked together</li></ul>';
+    var time = '<ul class="aimap-time" aria-label="Timeline" style="left:' + padX + 'px;top:' + (mapEnd + 18) + 'px;width:' + (stageW - 2 * padX) + 'px">' +
+      timeline.map(function (t) { return "<li><b>" + esc(t[0]) + "</b>" + esc(t[1]) + "</li>"; }).join("") + "</ul>";
     stage.style.width = stageW + "px";
     stage.style.height = stageH + "px";
-    stage.innerHTML = '<svg class="aimap-lines" width="' + stageW + '" height="' + stageH + '" aria-hidden="true">' + lines + '</svg>' + labels + boxes;
+    stage.innerHTML = '<svg class="aimap-lines" width="' + stageW + '" height="' + stageH + '" aria-hidden="true">' + lines + '</svg>' + labels + boxes + key + time;
 
-    /* One full card: used under the map and in the full list */
+    /* One full card: opens over the map, and fills the list */
     function card(p, closable) {
       var rows = "";
       function row(title, value) {
@@ -1576,26 +1583,26 @@ author_profile: true
       row("Founded", p.founded && esc(p.founded));
       row("Prizes", p.prizes && p.prizes.map(function (z) { return "<div>\uD83C\uDFC6 " + esc(z) + "</div>"; }).join(""));
       row("About", p.about && esc(p.about));
-      var ties = links.filter(function (l) { return l.from === p.id || l.to === p.id; }).map(function (l) {
-        var out = l.from === p.id, other = byId[out ? l.to : l.from], w = typeWords[l.type];
-        var says = out ? (l.fromSays || (w ? w[1] : l.label)) : (l.toSays || (w ? w[2] : l.label));
-        return "<div>" + esc(other.name) + ": " + esc(says.charAt(0).toLowerCase() === says.charAt(0) ? says.charAt(0).toUpperCase() + says.slice(1) : says) + "</div>";
-      }).join("");
-      row("Connections", ties);
-      return '<article class="aimap-card f-' + p.field + '"><div class="aimap-top"><span class="aimap-icon">' + iconSvg(p.icon) + '</span>' + nameLink(p) +
-        (closable ? '<button type="button" class="aimap-close">Clear</button>' : "") + '</div><dl>' + rows + '</dl></article>';
+      row("Authors", p.authors && p.authors.map(function (z) { return z[1] ? link(z[0], z[1]) : esc(z[0]); }).join(", "));
+      row("Links", links.filter(function (l) { return l.from === p.id || l.to === p.id; }).map(function (l) {
+        var out = l.from === p.id, w = typeWords[l.type];
+        var says = (out ? l.fromSays : l.toSays) || (w ? w[out ? 1 : 2] : l.label);
+        return "<div>" + esc(byId[out ? l.to : l.from].name) + ": " + esc(says.charAt(0).toUpperCase() + says.slice(1)) + "</div>";
+      }).join(""));
+      return '<article class="aimap-card f-' + p.field + '"><div class="aimap-top"><span class="aimap-icon">' + iconSvg(p.icon) + '</span>' + link(p.name, p.url, "aimap-name") +
+        (closable ? '<button type="button" class="aimap-close">Close</button>' : "") + '</div><dl>' + rows + '</dl></article>';
     }
     list.innerHTML = people.map(function (p) { return card(p, false); }).join("");
 
     function select(id) {
       selected = id;
       var near = {};
-      if (id) { near[id] = true; }
+      near[id] = true;
       links.forEach(function (l, i) {
-        var on = id && (l.from === id || l.to === id);
+        var on = !!id && (l.from === id || l.to === id);
         if (on) { near[l.from] = true; near[l.to] = true; }
         stage.querySelectorAll('[data-link="' + i + '"]').forEach(function (el) {
-          el.classList.toggle("is-on", !!on);
+          el.classList.toggle("is-on", on);
           el.classList.toggle("is-off", !!id && !on);
         });
       });
@@ -1605,109 +1612,73 @@ author_profile: true
         el.classList.toggle("is-off", !!id && !near[el.dataset.id]);
         el.querySelector(".aimap-hit").setAttribute("aria-pressed", String(own));
       });
+      detail.className = "aimap-detail " + (id && byId[id].col > 2 ? "on-left" : "on-right");
       detail.innerHTML = id ? card(byId[id], true) : "";
+      detail.scrollTop = 0;
+    }
+    function close() {
+      var hit = selected && stage.querySelector('[data-id="' + selected + '"] .aimap-hit');
+      select(null);
+      if (hit) { hit.focus({ preventScroll: true }); }
     }
 
-    /* Zoom */
-    function fitScale() { return Math.max(0.62, Math.min(1.5, viewport.clientWidth / stageW)); }
-    function setScale(next, keepCenter) {
-      var old = scale;
-      var mx = viewport.scrollLeft + viewport.clientWidth / 2, my = viewport.scrollTop + viewport.clientHeight / 2;
-      scale = Math.max(0.4, Math.min(2.5, next));
-      sizer.style.width = Math.floor(stageW * scale) + "px";
-      sizer.style.height = Math.ceil(stageH * scale) + "px";
-      stage.style.transform = "scale(" + scale + ")";
-      viewport.classList.toggle("is-fit", fitted);
-      if (keepCenter) {
-        viewport.scrollLeft = mx * scale / old - viewport.clientWidth / 2;
-        viewport.scrollTop = my * scale / old - viewport.clientHeight / 2;
-      }
-    }
+    /* Makes the whole map fit the window, but never so small that it cannot be read */
     function fit() {
       if (!viewport.clientWidth) { return; }
-      fitted = true;
-      setScale(fitScale(), false);
+      var isFull = document.fullscreenElement === root;
+      var above = viewport.getBoundingClientRect().top - root.getBoundingClientRect().top;
+      var room = window.innerHeight - above - (isFull ? 16 : 32);
+      var scale = Math.min(mapView.clientWidth / stageW, room / stageH);
+      scale = Math.max(0.8, Math.min(isFull ? 2.5 : 1.25, scale));
+      sizer.style.width = Math.floor(stageW * scale) + "px";
+      sizer.style.height = Math.floor(stageH * scale) + "px";
+      stage.style.transform = "scale(" + scale + ")";
     }
-
     function showView(view) {
-      var isMap = view === "map";
-      mapView.hidden = !isMap;
-      zoomBar.hidden = !isMap;
-      list.hidden = isMap;
+      mapView.hidden = view !== "map";
+      list.hidden = view === "map";
       root.querySelectorAll("[data-aimap-view]").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b.dataset.aimapView === view));
       });
-      if (isMap && fitted) { fit(); }
+      fit();
     }
 
     stage.addEventListener("click", function (event) {
-      if (moved || event.target.closest("a")) { return; }
-      var node = event.target.closest(".aimap-node");
-      var id = node ? node.dataset.id : null;
+      if (event.target.closest("a")) { return; }
+      var node = event.target.closest(".aimap-node"), id = node ? node.dataset.id : null;
       select(id && id !== selected ? id : null);
     });
     detail.addEventListener("click", function (event) {
-      if (!event.target.closest(".aimap-close")) { return; }
-      var hit = stage.querySelector('[data-id="' + selected + '"] .aimap-hit');
-      select(null);
-      if (hit) { hit.focus({ preventScroll: true }); }
+      if (event.target.closest(".aimap-close")) { close(); }
     });
-    root.querySelector(".aimap-bar").addEventListener("click", function (event) {
-      var button = event.target.closest("button");
-      if (!button) { return; }
-      if (button.dataset.aimapView) { viewChosen = true; showView(button.dataset.aimapView); return; }
-      var action = button.dataset.aimapZoom;
-      if (action === "fit") { fit(); }
-      if (action === "in" || action === "out") {
-        fitted = false;
-        setScale(scale * (action === "in" ? 1.25 : 0.8), true);
-      }
-      if (action === "full") {
-        if (document.fullscreenElement) { document.exitFullscreen(); } else { root.requestFullscreen(); }
-      }
+    root.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && selected) { close(); }
     });
-
-    var fullButton = root.querySelector('[data-aimap-zoom="full"]');
-    if (!root.requestFullscreen) { fullButton.hidden = true; }
+    root.querySelectorAll("[data-aimap-view]").forEach(function (b) {
+      b.addEventListener("click", function () { viewChosen = true; showView(b.dataset.aimapView); });
+    });
+    if (!root.requestFullscreen) { full.hidden = true; }
+    full.addEventListener("click", function () {
+      if (document.fullscreenElement) { document.exitFullscreen(); return; }
+      showView("map");
+      root.requestFullscreen();
+    });
     document.addEventListener("fullscreenchange", function () {
-      fullButton.textContent = document.fullscreenElement === root ? "Exit full screen" : "Full screen";
+      full.textContent = document.fullscreenElement === root ? "Exit full screen" : "Full screen";
+      fit();
     });
-
-    /* Drag with a mouse; touch screens already scroll by finger */
-    var drag = null, moved = false;
-    viewport.addEventListener("pointerdown", function (event) {
-      moved = false;
-      if (event.pointerType !== "mouse" || event.button !== 0) { return; }
-      drag = { x: event.clientX, y: event.clientY, left: viewport.scrollLeft, top: viewport.scrollTop };
-    });
-    window.addEventListener("pointermove", function (event) {
-      if (!drag) { return; }
-      var dx = event.clientX - drag.x, dy = event.clientY - drag.y;
-      if (!moved && Math.abs(dx) + Math.abs(dy) < 6) { return; }
-      moved = true;
-      viewport.classList.add("is-dragging");
-      viewport.scrollLeft = drag.left - dx;
-      viewport.scrollTop = drag.top - dy;
-    });
-    window.addEventListener("pointerup", function () {
-      drag = null;
-      viewport.classList.remove("is-dragging");
-    });
-    viewport.addEventListener("dragstart", function (event) { event.preventDefault(); });
 
     /* The tab starts hidden, so size the map when it first gets a width.
-       Small screens open on the full details, which read better there. */
+       Phones open on the list, which reads better there. */
     var lastWidth = 0;
     function resized() {
       var width = root.clientWidth;
       if (!width || width === lastWidth) { return; }
       lastWidth = width;
-      if (!viewChosen) { showView(width < 640 ? "list" : "map"); }
-      if (fitted) { fit(); }
+      if (!viewChosen) { showView(width < 640 ? "list" : "map"); } else { fit(); }
     }
     if ("ResizeObserver" in window) { new ResizeObserver(resized).observe(root); }
-    window.addEventListener("resize", resized);
-    select(null);
+    window.addEventListener("resize", function () { resized(); fit(); });
     resized();
   }
 
