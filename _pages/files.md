@@ -486,6 +486,23 @@ body{
       </div>
     </a>
 
+        <a
+      class="note-card"
+      href="https://uofh-my.sharepoint.com/:b:/g/personal/arahmans_cougarnet_uh_edu/IQCebPqlcG6pRYtiSBpQUfHCAargrfaZG0lwif6iQztLDF8?e=hRt6cD"
+      target="_blank"
+      rel="noopener"
+    >
+      <img
+        src="{{ '/images/cats.png' | relative_url }}"
+        alt="Perceptron to LLM's"
+      >
+
+      <div class="note-info">
+        <h3>Perceptron to LLM's</h3>
+      </div>
+    </a>
+
+
   </div>
 </section>
 
