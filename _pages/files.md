@@ -493,7 +493,7 @@ body{
       rel="noopener"
     >
       <img
-        src="{{ '/images/cats.png' | relative_url }}"
+        src="{{ '/images/ainotes.png' | relative_url }}"
         alt="Perceptron to LLM's"
       >
 
