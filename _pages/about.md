@@ -355,7 +355,7 @@ redirect_from:
         <img src="{{ '/images/n1.png' | relative_url }}" alt="" class="ab-research-icon" loading="lazy">
         <div class="ab-research-content">
           <h3>Machine Learning &amp; AI</h3>
-          <p>Artificial intelligence and neural computation</p>
+          <p>Artificial intelligence , neural embeddings, deep learning</p>
         </div>
       </article>
     </div>
