@@ -47,13 +47,6 @@ body {
 
 <p class="teaching-eyebrow">TEACHING & MENTORING</p>
 
-<h1>Teaching Experience</h1>
-
-<p class="teaching-intro">
-Teaching mathematics through problem solving, intuition, and clear mathematical reasoning.
-My experience includes undergraduate teaching assistance, academic tutoring, mentoring,
-and supporting students across mathematics, probability, statistics, and mathematical finance.
-</p>
 
 <p class="teaching-quote">
 “A teacher is never a giver of truth — he is a guide, a pointer to the truth that each student must find for himself.”
