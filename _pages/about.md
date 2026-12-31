@@ -397,7 +397,6 @@ redirect_from:
   Before beginning my PhD, I completed my Master's in Mathematics at
   <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a>.
   My earlier research interests included limit-order-book modelling, 
-  stochastic processes, machine learning, agent-based simulations, 
   reinforcement learning, and time-series analysis in financial markets.
 </p>
 
@@ -406,12 +405,12 @@ redirect_from:
   Along the way, I realized that financial gain alone was not what I wanted 
   to dedicate my career to. I wanted my research to serve a larger purpose 
   and contribute, even in a small way, to easing human suffering. 
-  To me, research is more than a job: it’s a human imperative.
+  To me, research is more than a job. it’s a human imperative.
 </p>
 
 <p>
   Sounds a little nerdy, perhaps? But I have a life outside research too 
-  (my brain deserves a break sometimes!). I enjoy photography, fitness, 
+  (my brain deserves a break sometimes! ). I enjoy photography, fitness, 
   football, chess, occasional drawing, and watching movies that make me 
   think or laugh.
 </p>
