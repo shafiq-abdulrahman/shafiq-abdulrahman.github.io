@@ -394,7 +394,7 @@ redirect_from:
 </p>
 
 <p>
-  Before beginning my PhD, I completed an M.Sc. in Mathematics at
+  Before beginning my PhD, I completed my Master's in Mathematics at
   <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a>.
   My earlier research interests included limit-order-book modelling, 
   stochastic processes, machine learning, agent-based simulations, 
