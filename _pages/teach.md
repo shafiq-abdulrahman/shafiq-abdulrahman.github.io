@@ -49,7 +49,7 @@ body {
 
 
 <p class="teaching-quote">
-“A teacher is never a giver of truth — he is a guide, a pointer to the truth that each student must find for himself.”
+“A teacher is never a giver of truth , he is a guide, a pointer to the truth that each student must find for himself.”
 <span> - Bruce Lee</span>
 </p>
 
