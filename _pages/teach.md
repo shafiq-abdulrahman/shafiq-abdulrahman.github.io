@@ -898,11 +898,6 @@ target.classList.add("active");
   <div class="materials-heading">
     <p class="materials-kicker">MATH RESOURCE LIBRARY</p>
     <h2>Math Materials</h2>
-    <p>
-      A curated collection of notes, books, references, computational tools,
-      learning paths, and resources that I have found useful while studying
-      mathematics and related areas.
-    </p>
   </div>
 
   <div class="materials-toolbar">
