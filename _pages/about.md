@@ -386,23 +386,41 @@ redirect_from:
   </p>
 
   <p>
-  I’m an applied math and neuroscience enthusiast. My interests lie at the intersection of neural dynamics, stochastic processes, Bayesian inference, neural representations, and neural data analysis. Simple.  I enjoy applying mathematics to understand how the brain works. 
-  </p>
+  I’m an applied mathematics and neuroscience enthusiast. My interests lie 
+  at the intersection of neural representation, stochastic processes, Bayesian 
+  inference, neural dynamics, neural data analysis, and deep learning.
+  Simply put, I enjoy using mathematics and computation to understand how 
+  the brain works.
+</p>
 
-  <p>
-    Before beginning my PhD, I completed an M.Sc. in Mathematics at
-    <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a>.
-    My earlier research interests included limit-order-book modelling, stochastic
-    processes, machine learning, agent-based simulation, reinforcement learning,
-    and time-series methods in financial markets.
-  </p>
+<p>
+  Before beginning my PhD, I completed an M.Sc. in Mathematics at
+  <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a>.
+  My earlier research interests included limit-order-book modelling, 
+  stochastic processes, machine learning, agent-based simulations, 
+  reinforcement learning, and time-series analysis in financial markets.
+</p>
 
-  <p>
-    Outside academia, I enjoy painting, photography, fitness, football, chess, and watching movies that make me think or laugh (but my brain deserves a break sometimes too!).
-  </p>
-  <p>
-    Always happy to connect, exchange ideas, or collaborate, especially if you’re into math, tech, finance, neuro, or interesting problems worth thinking about :)
-  </p>
+<p>
+  Yes, I transitioned from quantitative finance to neuroscience research.
+  Along the way, I realized that financial gain alone was not what I wanted 
+  to dedicate my career to. I wanted my research to serve a larger purpose 
+  and contribute, even in a small way, to easing human suffering. 
+  To me, research is more than a job: it’s a human imperative.
+</p>
+
+<p>
+  Sounds a little nerdy, perhaps? But I have a life outside research too 
+  (my brain deserves a break sometimes!). I enjoy photography, fitness, 
+  football, chess, occasional drawing, and watching movies that make me 
+  think or laugh.
+</p>
+
+<p>
+  Always happy to connect, exchange ideas, or collaborate, especially 
+  if you’re into math, tech, neuroscience, or interesting problems 
+  worth thinking about :)
+</p>
 
 </section>
 
