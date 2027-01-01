@@ -677,7 +677,7 @@ author_profile: false
   <div class="project-image-container">
 
     <img
-      src="/images/1.gif"
+      src="{{ '/images/1.gif' | relative_url }}"
       alt="AI Snake Game"
       class="project-image">
 
@@ -775,7 +775,7 @@ author_profile: false
   <div class="project-image-container">
 
     <img
-      src="/images/fl.png"
+      src="{{ '/images/fl.png' | relative_url }}"
       alt="AI Flashcard Study App"
       class="project-image">
 
@@ -870,7 +870,7 @@ author_profile: false
   <div class="project-image-container">
 
     <img
-      src="/images/7.gif"
+      src="{{ '/images/7.gif' | relative_url }}"
       alt="Supertrend Grid Search Optimization"
       class="project-image">
 
@@ -969,7 +969,7 @@ author_profile: false
   <div class="project-image-container">
 
     <img
-      src="/images/8.gif"
+      src="{{ '/images/8.gif' | relative_url }}"
       alt="Linear Algebra for Machine Learning"
       class="project-image">
 
