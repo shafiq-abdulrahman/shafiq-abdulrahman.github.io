@@ -350,7 +350,7 @@ body{
 </style>
 
 <div class="files-hero">
-  <img src="/images/neww.png" alt="My Files">
+  <img src="{{ '/images/neww.png' | relative_url }}" alt="My Files">
 </div>
 
 <div class="files-shell">
