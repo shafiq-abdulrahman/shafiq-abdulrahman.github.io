@@ -1,0 +1,72 @@
+name: Deploy website to UH Math
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview upload without changing UH files
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uh-math-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ github.ref == 'refs/heads/master' && (github.event_name == 'workflow_dispatch' || vars.UH_DEPLOY_ENABLED == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      UH_USERNAME: ${{ vars.UH_USERNAME }}
+      JEKYLL_ENV: production
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Ruby and Jekyll dependencies
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+
+      - name: Build for UH personal web space
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$UH_USERNAME" =~ ^[a-zA-Z0-9_][a-zA-Z0-9_-]*$ ]] || { echo 'Set a valid UH_USERNAME repository variable.'; exit 1; }
+          override="$RUNNER_TEMP/uh-jekyll.yml"
+          printf 'url: "https://www.math.uh.edu"\nbaseurl: "/~%s"\n' "$UH_USERNAME" > "$override"
+          bundle exec jekyll build --config "_config.yml,$override" --destination "$RUNNER_TEMP/uh-site"
+          test -s "$RUNNER_TEMP/uh-site/index.html"
+          grep -Fq "https://www.math.uh.edu/~$UH_USERNAME/" "$RUNNER_TEMP/uh-site/index.html"
+
+      - name: Preview or upload to UH
+        shell: bash
+        env:
+          UH_SSH_KEY: ${{ secrets.UH_SSH_KEY }}
+          UH_KNOWN_HOSTS: ${{ secrets.UH_KNOWN_HOSTS }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          : "${UH_SSH_KEY:?Missing UH_SSH_KEY}"
+          : "${UH_KNOWN_HOSTS:?Missing UH_KNOWN_HOSTS}"
+          umask 077
+          ssh_dir=$(mktemp -d)
+          trap 'rm -rf "$ssh_dir"' EXIT
+          printf '%s\n' "$UH_SSH_KEY" > "$ssh_dir/key"
+          printf '%s\n' "$UH_KNOWN_HOSTS" > "$ssh_dir/known_hosts"
+          ssh_cmd="ssh -i $ssh_dir/key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o ConnectTimeout=15"
+          options=(-rtv --itemize-changes --chmod=D755,F644 --exclude='.htaccess' --exclude='.git' --exclude='.github')
+          if [[ "$DRY_RUN" == 'true' ]]; then
+            options+=(--dry-run)
+          fi
+          # rrsync maps ./ to the restricted UH web root; no shell commands allowed.
+          rsync "${options[@]}" -e "$ssh_cmd" "$RUNNER_TEMP/uh-site/" "$UH_USERNAME@ssh.math.uh.edu:./"
