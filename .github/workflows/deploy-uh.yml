@@ -76,14 +76,14 @@ jobs:
         shell: bash
 
         env:
-          UH_SSH_KEY: ${{ secrets.UH_SSH_KEY }}
+          UH_SSH_KEY_B64: ${{ secrets.UH_SSH_KEY_B64 }}
           UH_KNOWN_HOSTS: ${{ secrets.UH_KNOWN_HOSTS }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
 
         run: |
           set -euo pipefail
 
-          : "${UH_SSH_KEY:?Missing UH_SSH_KEY}"
+          : "${UH_SSH_KEY_B64:?Missing UH_SSH_KEY_B64}"
           : "${UH_KNOWN_HOSTS:?Missing UH_KNOWN_HOSTS}"
 
           umask 077
@@ -91,11 +91,24 @@ jobs:
           ssh_dir=$(mktemp -d)
           trap 'rm -rf "$ssh_dir"' EXIT
 
-          printf '%s\n' "$UH_SSH_KEY" > "$ssh_dir/key"
-          printf '%s\n' "$UH_KNOWN_HOSTS" > "$ssh_dir/known_hosts"
+          # Decode the private key and normalize line endings.
+          key_content=$(printf '%s' "$UH_SSH_KEY_B64" | base64 --decode | tr -d '\r')
+          printf '%s\n' "$key_content" > "$ssh_dir/key"
+          unset key_content
+
+          # Configure trusted UH server host keys.
+          printf '%s\n' "$UH_KNOWN_HOSTS" | tr -d '\r' > "$ssh_dir/known_hosts"
 
           chmod 600 "$ssh_dir/key"
           chmod 600 "$ssh_dir/known_hosts"
+
+          # Validate the private key before connecting.
+          if ! ssh-keygen -y -P '' -f "$ssh_dir/key" > /dev/null; then
+            echo "ERROR: SSH private key validation failed."
+            exit 1
+          fi
+
+          echo "SSH private key validation successful."
 
           ssh_cmd="ssh -i $ssh_dir/key \
             -o IdentitiesOnly=yes \
@@ -120,6 +133,7 @@ jobs:
             echo "Deploying website to UH Math."
           fi
 
+          # Restricted rsync maps ./ to the UH website directory.
           rsync "${options[@]}" \
             -e "$ssh_cmd" \
             "$RUNNER_TEMP/uh-site/" \
