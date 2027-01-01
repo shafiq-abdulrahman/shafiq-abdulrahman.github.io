@@ -325,7 +325,7 @@ redirect_from:
     <div class="ab-section-head">
       <h2 class="ab-section-title" id="ab-research-title">Research Interests</h2>
       <p class="ab-section-note">
-        My research interests connect mathematical modelling with neural computation, population-level representations, and data-driven analysis.
+        My research interests connect mathematical modelling with neural computation, neural population representations, and data-driven analysis.
       </p>
     </div>
 
